@@ -48,6 +48,7 @@
       el.querySelectorAll('[data-count]').forEach(function (c) {
         if (c._done) return; c._done = true;
         var end = parseFloat(c.getAttribute('data-count')), pre = c.getAttribute('data-pre') || '', suf = c.getAttribute('data-suf') || '', dec = (c.getAttribute('data-count').split('.')[1] || '').length;
+        if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { c.textContent = pre + end.toFixed(dec) + suf; return; }
         var t0 = performance.now();
         (function step(t) { var k = Math.max(0, Math.min(1, (t - t0) / 900)); k = 1 - Math.pow(1 - k, 3); c.textContent = pre + (end * k).toFixed(dec) + suf; if (k < 1) requestAnimationFrame(step); })(t0);
       });
