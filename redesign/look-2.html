@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<!-- Look 2: modern fintech. Fonts: Avenir Next -> free web match Figtree (or Nunito Sans); Menlo -> JetBrains Mono. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Briefly</title><link rel="icon" href="data:,">
+<style>
+:root{--ink:#0B0D12;--ink2:#4A5160;--ink3:#5F6777;--line:#E4E7EC;--line2:#D3D8E0;--bg:#FAFBFC;--acc:#4338D8;--acc-t:#EEEEFC;--pos:#08794F;--neg:#C2362B;
+--sans:"Avenir Next","Avenir","Figtree","Nunito Sans","Helvetica Neue",Arial,sans-serif;--mono:Menlo,"JetBrains Mono",ui-monospace,Consolas,monospace;--ease:cubic-bezier(.22,.7,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg)}
+body{font-family:var(--sans);color:var(--ink);background:linear-gradient(#fff,var(--bg) 900px);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;background-image:linear-gradient(#fff,var(--bg) 900px),linear-gradient(90deg,transparent calc(100% - 1px),rgba(11,13,18,.035) 0);background-size:100% 100%,120px 100%;min-height:100vh}
+a{color:inherit;text-decoration:none}
+.nav{max-width:1280px;margin:0 auto;height:72px;padding:0 40px;display:flex;align-items:center;gap:48px}
+.brand{font-weight:600;font-size:19px;letter-spacing:-.03em}
+.nav nav{display:flex;gap:28px;margin-right:auto;font-size:14px;color:var(--ink2)}
+.nav nav a{padding:6px 0}.nav nav a:hover{color:var(--ink)}
+.cta-sm{font-size:14px;font-weight:500;padding:8px 14px;border:1px solid var(--line2);border-radius:7px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.cta-sm:hover{border-color:var(--ink);box-shadow:0 1px 0 var(--ink)}
+.hero{max-width:1280px;margin:0 auto;padding:44px 40px 60px;display:grid;grid-template-columns:minmax(0,1fr) 620px;gap:72px;align-items:center;min-height:min(calc(100vh - 72px),840px)}
+.kicker{font-family:var(--mono);font-size:13px;letter-spacing:.04em;color:var(--acc);text-transform:uppercase;margin-bottom:22px}
+h1{font-weight:500;font-size:50px;line-height:1.06;letter-spacing:-.035em}
+.lede{margin-top:24px;font-size:17px;line-height:1.55;color:var(--ink2);max-width:480px}
+.ctas{margin-top:34px;display:flex;align-items:center;gap:22px}
+.cta{background:var(--ink);color:#fff;font-weight:500;font-size:15px;padding:13px 20px;border-radius:8px;box-shadow:0 1px 0 rgba(255,255,255,.18) inset,0 1px 2px rgba(11,13,18,.3);transition:background .2s,transform .3s var(--ease)}
+.cta:hover{background:var(--acc);transform:translateY(-1px)}
+.cta-2{font-size:15px;font-weight:500;border-bottom:1px solid var(--line2);padding-bottom:2px;transition:border-color .2s,color .2s}
+.cta-2:hover{color:var(--acc);border-color:var(--acc)}
+.proof{margin-top:34px;font-family:var(--mono);font-size:12.5px;color:var(--ink3)}
+/* app window */
+.tryit{background:#fff;border:1px solid var(--line2);border-radius:12px;padding:0 20px 14px;box-shadow:0 0 0 4px rgba(11,13,18,.025),0 1px 1px rgba(11,13,18,.05),0 10px 18px -8px rgba(11,13,18,.12),0 32px 60px -28px rgba(67,56,216,.28);position:relative}
+.ti-chrome{height:38px;margin:0 -20px 14px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:6px;padding:0 16px;background:linear-gradient(#fff,#F7F8FA);border-radius:12px 12px 0 0}
+.ti-chrome i{width:8px;height:8px;border-radius:50%;border:1px solid var(--line2);background:#fff}
+.ti-label{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink3);margin-bottom:9px}
+.ti-clients{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;padding:3px;background:#F1F3F6;border:1px solid var(--line);border-radius:9px;margin-bottom:16px}
+.ti-clients button{font:500 14px/1 var(--sans);letter-spacing:-.01em;color:var(--ink2);background:transparent;border:1px solid transparent;border-radius:6px;padding:10px 4px;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,box-shadow .2s}
+.ti-clients button:hover{color:var(--ink)}
+.ti-clients button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:var(--line2);box-shadow:0 1px 2px rgba(11,13,18,.08)}
+.ti-clients button:focus-visible,.ti-qs button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.ti-panel{margin-bottom:18px}
+.ti-on .ti-panel{min-height:176px}
+.ti-alert{background:var(--acc-t);border:1px solid #D9D8F7;border-radius:9px;padding:14px 16px;font-size:17px;line-height:1.35;font-weight:500;letter-spacing:-.015em;color:var(--ink)}
+.ti-tag{display:inline-block;font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--acc);color:#fff;padding:3px 7px;border-radius:4px;margin-right:8px;vertical-align:2px}
+.ti-brief{list-style:none;padding:0;margin-top:10px}
+.ti-brief li{font-size:13.5px;line-height:1.45;color:var(--ink2);padding:7px 0;border-bottom:1px solid var(--line)}
+.ti-brief li:last-child{border:0}
+cite{display:block;font:12px/1.4 var(--mono);color:var(--ink3);font-style:normal;margin-top:2px}
+.ti-panel.ti-in .ti-alert,.ti-panel.ti-in .ti-brief li{animation:up .55s var(--ease) both}
+.ti-panel.ti-in .ti-brief li:nth-child(2){animation-delay:.08s}.ti-panel.ti-in .ti-brief li:nth-child(3){animation-delay:.16s}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ti-qs{border:1px solid var(--line2);border-radius:9px;overflow:hidden;margin-bottom:12px;background:#fff}
+.ti-qs button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;font:400 14px/1.3 var(--sans);color:var(--ink);background:#fff;border:0;border-bottom:1px solid var(--line);padding:11px 14px;cursor:pointer;transition:background .15s,color .15s}
+.ti-qs button:last-child{border-bottom:0}
+.ti-qs button::before{content:"";flex:none;width:6px;height:6px;border-top:1.5px solid var(--ink3);border-right:1.5px solid var(--ink3);transform:rotate(45deg);transition:border-color .15s,transform .3s var(--ease)}
+.ti-qs button:hover{background:#F6F7FB}
+.ti-qs button:hover::before{border-color:var(--acc);transform:rotate(45deg) translate(2px,-2px)}
+.ti-qs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.ti-qs button[aria-pressed=true]::before{border-color:#fff}
+.ti-answer{font-size:14px;line-height:1.5;color:var(--ink);padding:2px 2px 0}
+.ti-answer.ti-in{animation:up .45s var(--ease) both}
+.ti-answer p[data-type]{min-height:63px}
+.ti-on .ti-answer:not(.ti-done) p[data-type]::after{content:"";display:inline-block;width:7px;height:14px;margin-left:2px;background:var(--acc);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.ti-src{font:11.5px/1.5 var(--mono);color:var(--ink3);margin-top:6px;letter-spacing:-.01em}
+.ti-on .ti-answer:not(.ti-done) .ti-src{opacity:0}
+.ti-answer .ti-src{transition:opacity .5s}
+.ti-note{font-family:var(--mono);font-size:11.5px;color:var(--ink3);margin-top:12px}
+/* moves */
+.moves{max-width:1280px;margin:0 auto;padding:80px 40px 130px}
+.moves h2{font-weight:500;font-size:42px;line-height:1.12;letter-spacing:-.03em;max-width:720px}
+.moves h2 span{font-family:var(--mono);font-weight:500;color:var(--acc);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.lede-2{margin-top:18px;font-size:17px;color:var(--ink2);max-width:520px}
+.mv-list{list-style:none;padding:0;margin-top:56px;background:#fff;border:1px solid var(--line2);border-radius:12px;overflow:hidden;box-shadow:0 0 0 4px rgba(11,13,18,.025),0 20px 40px -24px rgba(11,13,18,.18)}
+.mv-list li{display:grid;grid-template-columns:110px 100px minmax(0,1fr) 170px 100px;align-items:center;gap:24px;padding:24px 32px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums;transition:background .2s}
+.mv-list li:last-child{border:0}
+.mv-list li:hover{background:#F8F9FC}
+.mv-t{font-weight:700;letter-spacing:.02em;font-size:15px}
+.mv-pos{color:var(--pos)}.mv-neg{color:var(--neg)}
+.mv-bar{height:8px;background:#EEF0F4;border-radius:2px;overflow:hidden;display:block}
+.mv-bar i{display:block;height:100%;width:var(--w0);background:var(--acc);border-radius:2px}
+.mv-list li:nth-child(1){--w0:100%}.mv-list li:nth-child(2){--w0:63%}.mv-list li:nth-child(3){--w0:34%}.mv-list li:nth-child(4){--w0:31%}
+.mv-h{color:var(--ink2);font-size:13.5px}
+.mv-d{text-align:right;font-weight:700;font-size:15px}
+.rv-on .mv-bar i{width:var(--w,0);transition:width 900ms var(--ease) .25s}
+.rv-on .moves:not(.rv-in) .mv-list li{opacity:0;transform:translateY(10px)}
+.rv-on .moves .mv-list li{transition:opacity .6s var(--ease),transform .6s var(--ease),background .2s}
+.rv-on .moves.rv-in .mv-list li:nth-child(1){transition-delay:.05s,.05s,0s}.rv-on .moves.rv-in .mv-list li:nth-child(2){transition-delay:.15s,.15s,0s}.rv-on .moves.rv-in .mv-list li:nth-child(3){transition-delay:.25s,.25s,0s}.rv-on .moves.rv-in .mv-list li:nth-child(4){transition-delay:.35s,.35s,0s}
+.rv-on .moves:not(.rv-in) h2,.rv-on .moves:not(.rv-in) .lede-2,.rv-on .moves:not(.rv-in) .kicker{opacity:0;transform:translateY(8px)}
+.rv-on .moves h2,.rv-on .moves .lede-2,.rv-on .moves .kicker{transition:opacity .7s var(--ease),transform .7s var(--ease)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:900px){
+.nav{padding:0 20px;gap:16px}.nav nav{display:none}.nav .cta-sm{margin-left:auto}
+.hero{grid-template-columns:1fr;gap:40px;padding:24px 20px 40px;min-height:0}
+h1{font-size:34px}.ctas{flex-wrap:wrap}
+.ti-clients{grid-template-columns:1fr 1fr}
+.moves{padding:50px 20px 80px}.moves h2{font-size:28px}
+.mv-list li{grid-template-columns:70px 1fr 90px;gap:8px 12px;padding:16px}
+.mv-bar{grid-column:1/-1;order:5}.mv-h{grid-column:1/3}
+}
+</style>
+<script src="/redesign/tryit.js" defer></script></head>
+<body>
+<header class="nav">
+  <a class="brand" href="/">Briefly</a>
+  <nav><a href="/security">Security</a><a href="/ai-assistants-for-financial-advisors">Compare</a><a href="/about">About</a></nav>
+  <a class="cta-sm" href="/#contact">Book a demo</a>
+</header>
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker">AI software for independent wealth advisors</p>
+    <h1>Briefly watches every client and gets every meeting ready.</h1>
+    <p class="lede">Briefly reads your email, notes, statements and Orion data. It flags the clients who need you today and answers any question about your book, with the source on every line.</p>
+    <div class="ctas"><a class="cta" href="/#contact">Book a demo</a><a class="cta-2" href="#try">Try it on a sample book</a></div>
+    <p class="proof">Used every day by advisors managing over $1B.</p>
+  </div>
+
+  <div class="tryit" id="try" data-tryit>
+    <div class="ti-chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="ti-label">Sample book. Pick a client.</p>
+    <div class="ti-clients" role="group" aria-label="Sample clients">
+      <button type="button" data-client="whitfield" aria-pressed="false">Margaret Whitfield</button>
+      <button type="button" data-client="patel" aria-pressed="false">Raj Patel</button>
+      <button type="button" data-client="brennan" aria-pressed="false">Tom Brennan</button>
+      <button type="button" data-client="alvarez" aria-pressed="false">Maria Alvarez</button>
+    </div>
+
+    <div class="ti-panel" data-panel="whitfield">
+      <p class="ti-alert"><span class="ti-tag">Drift</span> Bonds at 22% against the firm's 35% target.</p>
+      <ul class="ti-brief">
+        <li>Her $1.2M Fidelity account finished moving over on Sep 24, in kind, with nothing sold. <cite>Transfer record, Sep 24</cite></li>
+        <li>You agreed to convert $40,000 to the Roth this year and open a 529 for Nora at $500 a month. <cite>Follow-up email</cite></li>
+        <li>The trust question from the last meeting is still open. <cite>Whitfield transcript, filed 7/24/2026</cite></li>
+      </ul>
+    </div>
+    <div class="ti-panel" data-panel="patel">
+      <p class="ti-alert"><span class="ti-tag">Concentration</span> 31% of the household sits in employer stock.</p>
+      <ul class="ti-brief">
+        <li>The largest single-stock position in the book. Okafor is next at 24%. <cite>Patel Q2 statement, filed 7/8/2026</cite></li>
+      </ul>
+    </div>
+    <div class="ti-panel" data-panel="brennan">
+      <p class="ti-alert"><span class="ti-tag">Required withdrawal</span> $21,500 left to take from his IRA this year. Cash covers it.</p>
+      <ul class="ti-brief">
+        <li>The account holds enough cash, so nothing needs to be sold. <cite>Portfolio data</cite></li>
+      </ul>
+    </div>
+    <div class="ti-panel" data-panel="alvarez">
+      <p class="ti-alert"><span class="ti-tag">Before the 2:00 call</span> Her daughter's tuition starts this fall and the 529 is short of the plan.</p>
+      <ul class="ti-brief">
+        <li>Maria sounded frustrated about paperwork at the last visit. <cite>Call notes, filed 7/17/2026</cite></li>
+        <li>The prepared brief covers both. <cite>Alvarez pre-call brief, prepared today</cite></li>
+      </ul>
+    </div>
+
+    <p class="ti-label">Ask about the whole book.</p>
+    <div class="ti-qs" role="group" aria-label="Sample questions">
+      <button type="button" data-q="conc" aria-pressed="false">Which clients hold a concentrated position above 20%?</button>
+      <button type="button" data-q="retire" aria-pressed="false">Who mentioned wanting to retire in the next three years?</button>
+      <button type="button" data-q="open" aria-pressed="false">What's still open from last week's client meetings?</button>
+    </div>
+    <div class="ti-answer" data-a="conc"><p data-type>Three households. Patel at 31% in employer stock, Okafor at 24%, and Lindqvist at 22%, each read from the latest statement on file.</p><p class="ti-src">Patel Q2 statement · Okafor Q2 statement · Lindqvist Q1 statement</p></div>
+    <div class="ti-answer" data-a="retire"><p data-type>Four clients, each tied to the conversation where they said it. Two of them also asked about pension timing, which is noted in their files.</p><p class="ti-src">Meeting transcript, Doyle · Meeting transcript, Chen · 2 more</p></div>
+    <div class="ti-answer" data-a="open"><p data-type>Five follow-ups across four households, from a missing insurance rider to the Whitfield trust question. Each one names the meeting it came from.</p><p class="ti-src">Whitfield transcript · 4 more items</p></div>
+    <p class="ti-note">Illustrative sample book, not real client data.</p>
+  </div>
+</section>
+
+<section class="moves" data-reveal>
+  <p class="kicker">This week in your book</p>
+  <h2><span data-count="4.3" data-pre="$" data-suf="M">$4.3M</span> moved across your clients' holdings.</h2>
+  <p class="lede-2">Four stocks drove it. Briefly shows how many households hold each one, so you know who to call first.</p>
+  <ol class="mv-list">
+    <li><span class="mv-t">NVDA</span><span class="mv-p mv-neg">−8.4%</span><span class="mv-bar"><i data-bar="100"></i></span><span class="mv-h">23 households</span><span class="mv-d">$1.9M</span></li>
+    <li><span class="mv-t">AAPL</span><span class="mv-p mv-pos">+5.1%</span><span class="mv-bar"><i data-bar="63"></i></span><span class="mv-h">41 households</span><span class="mv-d">$1.2M</span></li>
+    <li><span class="mv-t">XOM</span><span class="mv-p mv-neg">−4.7%</span><span class="mv-bar"><i data-bar="34"></i></span><span class="mv-h">17 households</span><span class="mv-d">$640K</span></li>
+    <li><span class="mv-t">MSFT</span><span class="mv-p mv-pos">+3.2%</span><span class="mv-bar"><i data-bar="31"></i></span><span class="mv-h">38 households</span><span class="mv-d">$590K</span></li>
+  </ol>
+</section>
+</body></html>
