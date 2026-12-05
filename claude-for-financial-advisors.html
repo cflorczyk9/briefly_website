@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Claude for Financial Advisors: What the Plugin Does | Briefly</title>
-    <meta name="description" content="What Anthropic's Claude for Financial Advisors plugin does, which systems it connects to, what a firm pays, and how Briefly works alongside it.">
+    <title>Claude for Financial Advisors: Cost, Schwab and Connectors</title>
+    <meta name="description" content="Claude for Financial Advisors is Anthropic's free plugin that needs a paid Claude plan. See what it costs, how it connects to Schwab, and what it can't do.">
     <link rel="canonical" href="https://www.brieflywealth.com/claude-for-financial-advisors">
     <link rel="icon" type="image/png" sizes="32x32" href="images/briefly_logo_favicon.png?v=2">
     <link rel="icon" type="image/png" sizes="16x16" href="images/briefly_logo_favicon.png?v=2">
     <link rel="apple-touch-icon" sizes="180x180" href="images/briefly_logo_favicon.png?v=2">
-    <meta property="og:title" content="Claude for Financial Advisors">
-    <meta property="og:description" content="What Anthropic's Claude for Financial Advisors plugin does, which systems it connects to, what a firm pays, and how Briefly works alongside it.">
+    <meta property="og:title" content="Claude for Financial Advisors: Cost, Schwab and Connectors">
+    <meta property="og:description" content="Claude for Financial Advisors is Anthropic's free plugin that needs a paid Claude plan. See what it costs, how it connects to Schwab, and what it can't do.">
     <meta property="og:image" content="https://www.brieflywealth.com/images/briefly-og-main.png?v=5">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -18,8 +18,8 @@
     <meta property="og:url" content="https://www.brieflywealth.com/claude-for-financial-advisors">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Claude for Financial Advisors">
-    <meta name="twitter:description" content="What Anthropic's Claude for Financial Advisors plugin does, which systems it connects to, what a firm pays, and how Briefly works alongside it.">
+    <meta name="twitter:title" content="Claude for Financial Advisors: Cost, Schwab and Connectors">
+    <meta name="twitter:description" content="Claude for Financial Advisors is Anthropic's free plugin that needs a paid Claude plan. See what it costs, how it connects to Schwab, and what it can't do.">
     <meta name="twitter:image" content="https://www.brieflywealth.com/images/briefly-og-main.png?v=5">
     <meta name="author" content="Briefly Wealth LLC">
     <!-- Google Analytics -->
@@ -53,7 +53,12 @@
   "name": "Connor Florczyk",
   "url": "https://www.brieflywealth.com/about",
   "jobTitle": "Founder",
-  "worksFor": { "@id": "https://www.brieflywealth.com/#org" },
+  "worksFor": {
+    "@type": "Organization",
+    "@id": "https://www.brieflywealth.com/#org",
+    "name": "Briefly",
+    "url": "https://www.brieflywealth.com"
+  },
   "sameAs": ["https://www.linkedin.com/in/connor-florczyk"]
 }
 </script>
@@ -61,17 +66,17 @@
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "Claude for Financial Advisors",
-        "description": "What Anthropic's Claude for Financial Advisors plugin does, which systems it connects to, what a firm pays, and how Briefly works alongside it.",
+        "headline": "Claude for Financial Advisors: Cost, Schwab and Connectors",
+        "description": "Claude for Financial Advisors is Anthropic's free plugin that needs a paid Claude plan. See what it costs, how it connects to Schwab, and what it can't do.",
         "image": "https://www.brieflywealth.com/images/briefly-og-main.png?v=5",
         "datePublished": "2026-07-23",
-        "dateModified": "2026-10-02",
+        "dateModified": "2026-12-04",
         "author": { "@id": "https://www.brieflywealth.com/#founder" },
         "publisher": {
           "@type": "Organization",
           "@id": "https://www.brieflywealth.com/#org",
           "name": "Briefly",
-          "url": "https://www.brieflywealth.com/",
+          "url": "https://www.brieflywealth.com",
           "description": "Briefly gives each advisor their own analyst, one who knows their whole book. It preps each meeting before anyone asks, and once Orion is linked it tells advisors when a client's cash sits idle or money starts to move. It also drafts agendas, follow-ups, market briefs and prospect analyses, with a source on every line.",
           "logo": { "@type": "ImageObject", "url": "https://www.brieflywealth.com/images/briefly_logo_favicon.png" }
         },
@@ -80,75 +85,99 @@
     </script>
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Can I use Claude for financial advisor work today?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Since September 14, 2026, Anthropic has offered a Claude for Financial Advisors plugin with eight workflow skills, including meeting prep, follow-up and rebalance review, plus connectors to systems such as Orion, Schwab and Wealthbox. Anthropic recommends its Enterprise plan for advisory firms because of its audit logs."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What can Claude do without any extra setup?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Draft client communication, summarize a document you paste in, check math, explain a concept in plain language, and help write compliance-reviewed marketing copy. All of this works inside a plain Claude account. None of it involves Claude reading anything from your computer or your CRM on its own."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Claude see my client files automatically?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Only what you connect. Claude does not browse your computer or your email on its own. With the advisor plugin it reads the systems an advisor turns on during setup, like a CRM or portfolio platform, and anything else it knows about a client came from a chat, its memory feature, or another approved connector."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is a Claude connector?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A Claude connector is a small program that lets Claude read and act on a firm's own systems and files, whether that's a calendar, a CRM, or a program running on your own computer. You don't need to understand how it works under the hood. What matters is where the other end of the connector lives, a vendor's server or your own machine."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is it safe to paste client information directly into Claude?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It depends on your plan. On Claude for Work, Enterprise, and API accounts, Anthropic's commercial terms bar training on customer content. A personal account trains on conversations unless you opt out in settings, and safety-flagged chats can be used even then. There's also a recordkeeping question, since what you paste may count as business correspondence under your firm's own rules, which is worth confirming with your compliance officer."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What's the difference between Claude's built-in connectors and a vendor's own connector?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Claude's built-in connectors, like Google Drive or Gmail, route through Anthropic's own infrastructure to reach an app you already use. A vendor's own connector works differently, and it often means the vendor has copied your data onto their servers so there's something for Claude to read."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does Claude remember a client from one conversation to the next?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Partly. Claude's memory is on by default now and carries context between conversations, so a client you discussed last week can come up again. That memory lives in one person's account though, where the firm can't review it, correct it, or cite it, and nobody else on the team inherits it. Briefly keeps what gets learned about a client in a record your firm owns, so every advisor's next conversation starts from the same place, with citations."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is Briefly different from just using Claude on its own?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Briefly is AI software for wealth advisors. Advisors sign into a web app, link Salesforce and Outlook, and it keeps a current picture of each client with every line linked back to its source. It drafts client briefs, agendas, follow-ups, market briefs and prospect analyses, and sends approved updates to your CRM. Briefly also comes as a connector for Claude."
-          }
-        }
-      ]
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Claude for Financial Advisors cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The plugin is free, but it needs a paid Claude plan. Anthropic recommends Enterprise for advisory firms, which costs $20 per seat per month billed annually with a 20 seat minimum, plus usage billed at API rates. Team costs $20 per seat per month billed annually, and Pro costs $17 per month billed annually. Prices last checked December 4, 2026 on Anthropic's pricing page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Claude for Financial Advisors connect to Schwab?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Charles Schwab is one of the launch connectors. It connects Claude to Schwab Advisor Services custodial data, including balances, positions, transactions, cost basis, alerts and money-movement status. Last checked December 4, 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Claude for Financial Advisors free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The plugin has no separate fee, but it runs on a paid Claude plan, so a firm pays for the plan and the usage. A free Claude account does not include it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use Claude for financial advisor work today?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Since September 14, 2026, Anthropic has offered a Claude for Financial Advisors plugin with eight workflow skills, including meeting prep, follow-up and rebalance review, plus connectors to systems such as Orion, Schwab and Wealthbox. Anthropic recommends its Enterprise plan for advisory firms because of its audit logs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can Claude do without any extra setup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Draft client communication, summarize a document you paste in, check math, explain a concept in plain language, and help write compliance-reviewed marketing copy. All of this works inside a plain Claude account. None of it involves Claude reading anything from your computer or your CRM on its own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Claude see my client files automatically?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only what you connect. Claude does not browse your computer or your email on its own. With the advisor plugin it reads the systems an advisor turns on during setup, like a CRM or portfolio platform, and anything else it knows about a client came from a chat, its memory feature, or another approved connector."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a Claude connector?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Claude connector is a small program that lets Claude read and act on a firm's own systems and files, whether that's a calendar, a CRM, or a program running on your own computer. You don't need to understand how it works under the hood. What matters is where the other end of the connector lives, a vendor's server or your own machine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it safe to paste client information directly into Claude?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your plan. On Claude for Work, Enterprise, and API accounts, Anthropic's commercial terms bar training on customer content. A personal account trains on conversations unless you opt out in settings, and safety-flagged chats can be used even then. There's also a recordkeeping question, since what you paste may count as business correspondence under your firm's own rules, which is worth confirming with your compliance officer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between Claude's built-in connectors and a vendor's own connector?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude's built-in connectors, like Google Drive or Gmail, route through Anthropic's own infrastructure to reach an app you already use. A vendor's own connector works differently, and it often means the vendor has copied your data onto their servers so there's something for Claude to read."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Claude remember a client from one conversation to the next?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Partly. Claude's memory is on by default now and carries context between conversations, so a client you discussed last week can come up again. That memory lives in one person's account though, where the firm can't review it, correct it, or cite it, and nobody else on the team inherits it. Briefly keeps what gets learned about a client in a record your firm owns, so every advisor's next conversation starts from the same place, with citations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is Briefly different from just using Claude on its own?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Briefly is AI software for wealth advisors. Advisors sign into a web app, link Salesforce and Outlook, and it keeps a current picture of each client with every line linked back to its source. It drafts client briefs, agendas, follow-ups, market briefs and prospect analyses, and sends approved updates to your CRM. Briefly also comes as a connector for Claude."
+      }
     }
+  ]
+}
     </script>
     <link rel="stylesheet" href="/assets/site.css">
     <script>document.documentElement.classList.add('js')</script>
@@ -276,7 +305,6 @@
       <div class="nav-panel" id="navPanel">
         <div class="nav-links">
           <a href="/#how">How it works</a>
-          <a href="/sample-deliverables">Samples</a>
           <a href="/security">Security</a>
           <a href="/about">About</a>
         </div>
@@ -292,12 +320,12 @@
 <section class="hero hero-wide">
     <div class="hero-inner">
         <span class="eyebrow">Claude for Financial Advisors</span>
-        <h1>What Claude can do for financial advisors since the advisor plugin.</h1>
-        <p>Anthropic released Claude for Financial Advisors on September 14, 2026, with eight workflow skills and connectors to Orion, Schwab, Wealthbox and six other systems. Below is what it does and what a firm pays for it, then how Briefly works next to it.</p>
+        <h1>Claude for Financial Advisors: what it does and what it costs</h1>
+        <p>Claude for Financial Advisors is Anthropic's plugin that connects Claude to the custodians, CRMs and planning tools advisors use. Anthropic launched it on September 14, 2026. The plugin is free, but it needs a paid Claude plan, and Anthropic recommends Enterprise at $20 per seat per month plus usage.</p>
         <div class="page-meta">
           <span class="byline">Connor Florczyk</span>
           <span>Published July 23, 2026</span>
-          <span>Updated October 2, 2026</span>
+          <span>Updated December 4, 2026</span>
         </div>
     </div>
 </section>
@@ -312,17 +340,51 @@
         <nav class="card toc" aria-label="On this page">
           <p class="toc-label">On this page</p>
           <ol>
+            <li><a href="#cost">What it costs</a></li>
+            <li><a href="#schwab">Schwab</a></li>
+            <li><a href="#connectors-list">Which connectors it has</a></li>
             <li><a href="#why-this-matters">Why this question keeps coming up</a></li>
             <li><a href="#what-claude-can-do">What the advisor plugin does</a></li>
-            <li><a href="#what-claude-cant-see">Where Briefly fits</a></li>
+            <li><a href="#cant-do">What Claude can't do</a></li>
+            <li><a href="#what-claude-cant-see">How Briefly works with Claude</a></li>
             <li><a href="#claude-connectors">Claude connectors, in plain English</a></li>
-            <li><a href="#comparison">Claude, ChatGPT and Briefly side by side</a></li>
+            <li><a href="#comparison">Claude vs ChatGPT</a></li>
             <li><a href="#access-methods">How to give Claude access securely</a></li>
             <li><a href="#practical-workflows">What Claude handles well once it can see your files</a></li>
             <li><a href="#getting-started">Getting started</a></li>
             <li><a href="#faq">Frequently asked questions</a></li>
           </ol>
         </nav>
+
+        </div>
+        <div class="reveal">
+        <h2 id="cost">How much does Claude for Financial Advisors cost?</h2>
+        <p>The plugin itself has no separate price. You pay for the Claude plan it runs on. Anthropic says the plugin works on paid Claude plans and recommends Enterprise for registered investment advisers, because only Enterprise includes audit logs. Its install page describes the Cowork route as needing an Enterprise license.</p>
+        <ul>
+          <li>Enterprise costs $20 per seat per month, billed annually, with a 20 seat minimum. Usage is billed on top at API rates, so the final bill depends on how much your team uses it.</li>
+          <li>Team costs $20 per seat per month billed annually, or $25 billed monthly, with pooled usage credits included.</li>
+          <li>Pro costs $17 per month billed annually, or $20 billed monthly. Max starts at $100 per month.</li>
+        </ul>
+        <p>Source: <a href="https://claude.com/pricing" target="_blank" rel="noopener">Anthropic's pricing page</a> and <a href="https://claude.com/solutions/financial-advisors" target="_blank" rel="noopener">the Claude for Financial Advisors page</a>, last checked December 4, 2026. Connectors from other companies may carry their own fees, so ask each vendor.</p>
+
+        </div>
+        <div class="reveal">
+        <h2 id="schwab">Does Claude for Financial Advisors connect to Schwab?</h2>
+        <p>Yes. Charles Schwab is one of the launch connectors. <a href="https://claude.com/blog/claude-for-financial-advisors" target="_blank" rel="noopener">Anthropic's announcement</a> says it connects Claude to Schwab Advisor Services custodial data, including balances, positions, transactions, cost basis, alerts and money-movement status. An advisor can use it to review a client, find clients who need attention and prepare for a review.</p>
+        <p>Your firm still has to be set up with Schwab Advisor Services, and Claude only sees what your own access allows. Last checked December 4, 2026.</p>
+
+        </div>
+        <div class="reveal">
+        <h2 id="connectors-list">Which connectors does Claude for Financial Advisors have?</h2>
+        <p>Anthropic lists these partner connectors on its launch page. Advisors pick which ones to turn on during setup.</p>
+        <ul>
+          <li>Custodians and portfolio systems include Charles Schwab, Orion, Addepar, Envestnet and SS&amp;C Black Diamond.</li>
+          <li>Asset managers include BlackRock, Vanguard, Franklin Templeton, Invesco, J.P. Morgan Asset Management and iCapital.</li>
+          <li>Planning, CRM and other tools include Wealthbox, Wealth.com, Zocks, Jump, Conquest Planning, Nevis, FINNY and Flourish.</li>
+          <li>Data and research include FactSet, MSCI, CAIS, S&amp;P Global and Morningstar.</li>
+          <li>Everyday tools include Microsoft 365, Salesforce, DocuSign and Box.</li>
+        </ul>
+        <p>Source: <a href="https://claude.com/blog/claude-for-financial-advisors" target="_blank" rel="noopener">Anthropic</a>, last checked December 4, 2026. Availability varies by partner. For how connectors work, see <a href="#claude-connectors">Claude connectors in plain English</a> below, and for other tools in this space see <a href="/ai-assistants-for-financial-advisors">AI assistants for financial advisors</a> and <a href="/best-ai-tools-for-financial-advisors">the best AI tools for financial advisors</a>. If you only want to start with prompts, try <a href="/chatgpt-prompts-for-financial-advisors">these prompts for financial advisors</a>.</p>
 
         </div>
         <div class="reveal">
@@ -371,10 +433,22 @@
 
         </div>
         <div class="reveal">
-        <h2 id="what-claude-cant-see">Where Briefly fits</h2>
-        <p>Anthropic's announcement doesn't describe a client record that the whole firm keeps and corrects together, and it doesn't mention scheduled reports or a source next to every line of an advisor's brief.</p>
+        <h2 id="cant-do">What can't Claude do for advisors?</h2>
+        <p>Claude with the plugin covers a lot of the work around a meeting. Based on Anthropic's pages, these are the gaps, last checked December 4, 2026.</p>
+        <ul>
+          <li>It records only Google Meet calls, and that recording is in beta. Other meetings need a pasted transcript or notes.</li>
+          <li>It does not keep records for you. Enterprise audit logs support your recordkeeping, but Claude is not a compliance archive.</li>
+          <li>It does not open accounts or fill in account forms.</li>
+          <li>It does not send stock alerts or required withdrawal (RMD) alerts across your book.</li>
+          <li>It holds every CRM update and client email for your approval. That is a safeguard, and it also means an advisor reviews each one.</li>
+        </ul>
+
+        </div>
+        <div class="reveal">
+        <h2 id="what-claude-cant-see">How Briefly works with Claude</h2>
+        <p>Briefly runs as a Claude add-on (a Claude connector), so an advisor can ask Claude about a client and get Briefly's answer, with a source on every line. It adds what Claude does not cover, which is stock and required withdrawal alerts and a full client picture. Anthropic's pages do not describe a client record that the whole firm keeps and corrects together.</p>
         <p>Briefly keeps a current picture of each client from statements, inboxes, meeting notes and Salesforce. When one advisor corrects a fact, the whole team's next brief follows the fix. Briefly reviews the whole book on a schedule and flags idle cash and money movement from Orion, and each client's brief is ready before the meeting without anyone asking.</p>
-        <p>For firms that want to stay in Claude, Briefly also comes as a Claude connector for $100 per seat per month, and the <a href="/compare">compare page</a> shows how it differs from the web app.</p>
+        <p>For firms that want to stay in Claude, Briefly also comes as a Claude connector for $100 per seat per month, and the <a href="/compare">compare page</a> shows how it differs from the web app. The <a href="/ai-assistants-for-financial-advisors">assistants comparison</a> shows how it stacks up against Jump, Zocks and Hazel.</p>
 
         </div>
         <div class="reveal">
@@ -383,8 +457,8 @@
 
         </div>
         <div class="reveal">
-        <h2 id="comparison">Claude, ChatGPT and Briefly side by side</h2>
-        <p>ChatGPT on a business plan and Claude with the advisor plugin, next to the Briefly web app. Claude and ChatGPT facts come from the companies' own pages, checked in October 2026.</p>
+        <h2 id="comparison">Claude vs ChatGPT for financial advisors</h2>
+        <p>ChatGPT on a business plan and Claude with the advisor plugin, next to the Briefly web app. Claude facts come from Anthropic's pages, last checked December 4, 2026. ChatGPT facts come from OpenAI's pages, last checked October 2026. For ready-made prompts, see <a href="/chatgpt-prompts-for-financial-advisors">ChatGPT prompts for financial advisors</a>.</p>
         <ul class="ck-legend" aria-hidden="true">
           <li><span class="ck ck-yes"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.2l2.3 2.3 4.7-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="sr-only">Yes</span>Yes</li>
           <li><span class="ck ck-part"></span><span class="sr-only">Partly</span>Partly</li>
@@ -509,7 +583,7 @@
           <li>Pick a Claude plan that matches how you'll use it. Anthropic's commercial terms bar training on customer content for Work, Enterprise, and API accounts, while personal plans train on conversations unless you opt out. Many firms keep client work on a business plan for that reason, and Anthropic recommends Enterprise for the advisor plugin. Your compliance officer can weigh in on the right setup for yours.</li>
           <li>Start with pasting or a built-in connector for occasional use, methods one or two above.</li>
           <li>If you want Claude reading your files regularly, decide between a vendor's own connector and a local connector based on where you're comfortable having that data sit.</li>
-          <li>If you would rather not assemble this yourself, Briefly is AI software for wealth advisors that your firm signs into from a browser. You sign in and link Salesforce and Outlook in a few minutes. Look at <a href="/sample-deliverables">sample deliverables</a> to see what a brief looks like before deciding anything.</li>
+          <li>If you would rather not assemble this yourself, Briefly is AI software for wealth advisors that your firm signs into from a browser. You sign in and link Salesforce and Outlook in a few minutes. <a href="/#what-briefly-does">See what Briefly does</a> before deciding anything.</li>
         </ol>
         <p>Briefly also comes as a connector for Claude, for firms that want to work in Claude Desktop. The <a href="/compare">compare page</a> lists what each option includes. The web app's agents can run on a schedule and email each finished report with a PDF attached, and it adds a market brief agent, a firm view built from your CIO's notes, and your firm's logo and two colors on every agent output.</p>
 
@@ -517,6 +591,18 @@
         <div class="reveal">
         <h2 id="faq">Frequently asked questions</h2>
         <div class="faq-list">
+          <details>
+            <summary>How much does Claude for Financial Advisors cost?</summary>
+            <p>The plugin is free, but it needs a paid Claude plan. Anthropic recommends Enterprise for advisory firms, which costs $20 per seat per month billed annually with a 20 seat minimum, plus usage billed at API rates. Team costs $20 per seat per month billed annually, and Pro costs $17 per month billed annually. Prices last checked December 4, 2026 on Anthropic's pricing page.</p>
+          </details>
+          <details>
+            <summary>Does Claude for Financial Advisors connect to Schwab?</summary>
+            <p>Yes. Charles Schwab is one of the launch connectors. It connects Claude to Schwab Advisor Services custodial data, including balances, positions, transactions, cost basis, alerts and money-movement status. Last checked December 4, 2026.</p>
+          </details>
+          <details>
+            <summary>Is Claude for Financial Advisors free?</summary>
+            <p>The plugin has no separate fee, but it runs on a paid Claude plan, so a firm pays for the plan and the usage. A free Claude account does not include it.</p>
+          </details>
           <details>
             <summary>Can I use Claude for financial advisor work today?</summary>
             <p>Yes. Since September 14, 2026, Anthropic has offered a Claude for Financial Advisors plugin with eight workflow skills, including meeting prep, follow-up and rebalance review, plus connectors to systems such as Orion, Schwab and Wealthbox. Anthropic recommends its Enterprise plan for advisory firms because of its audit logs.</p>
@@ -581,7 +667,6 @@
       <h2>Product</h2>
       <a href="/#contact" onclick="openDemoModal();return false;">Book a demo</a>
       <a href="/#how">How it works</a>
-      <a href="/sample-deliverables">Sample deliverables</a>
       <a href="/security">Security</a>
       <a href="/#platform">Platform</a>
       <a href="/compare">Compare</a>
@@ -589,7 +674,11 @@
       <a href="/knowledge-base">Knowledge base</a>
       <a href="/ai-compliance-for-financial-advisors">AI compliance for advisors</a>
       <a href="/claude-for-financial-advisors">Claude for financial advisors</a>
-      <a href="/ai-assistants-for-financial-advisors">Jump vs Zocks vs Briefly</a>
+      <a href="/ai-assistants-for-financial-advisors">Jump vs Zocks vs Hazel</a>
+      <a href="/jump-ai-alternatives">Jump AI alternatives</a>
+      <a href="/best-ai-tools-for-financial-advisors">Best AI tools for advisors</a>
+      <a href="/ai-for-rias">AI for RIAs</a>
+      <a href="/chatgpt-prompts-for-financial-advisors">ChatGPT prompts for advisors</a>
     </div>
     <div>
       <h2>Company</h2>

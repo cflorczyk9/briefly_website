@@ -4,7 +4,6 @@ Disallow: /nav-
 Disallow: /swarm-
 Disallow: /diag-mob-
 Disallow: /redesign-concepts/
-Disallow: /sample-brief-email-preview.html
 
 # AI assistants and training crawlers are welcome on the public site.
 # These agents are grouped so the exclusions above apply to them too:
@@ -33,6 +32,5 @@ Disallow: /nav-
 Disallow: /swarm-
 Disallow: /diag-mob-
 Disallow: /redesign-concepts/
-Disallow: /sample-brief-email-preview.html
 
 Sitemap: https://www.brieflywealth.com/sitemap.xml

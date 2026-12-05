@@ -10,7 +10,7 @@ document.documentElement.classList.add('js');
 var POSTHOG_KEY = 'phc_BYhWN3s6h3vgmwPfSRMFACZeAiWg6LuBKzqzqvVh8ZVg';
 var GA_ID = 'G-92NXKY9W1S';
 var LIVE_HOSTS = ['brieflywealth.com', 'www.brieflywealth.com'];
-var HEATMAP_PAGES = ['/', '/start', '/sample-brief'];
+var HEATMAP_PAGES = ['/', '/start'];
 // Private link codes: /download?t= (personal download) and /unsubscribe?token=.
 var SECRET_PARAM = /([?&](?:t|token)=)[^&#"'\s]*/g;
 function scrubUrl(value) { return value.replace(SECRET_PARAM, '$1redacted'); }
