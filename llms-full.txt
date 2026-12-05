@@ -1,165 +1,214 @@
 ---
-# Briefly | AI Software for Wealth Advisors
+# AI for Financial Advisors and Wealth Management | Briefly
 Source: https://www.brieflywealth.com/
 ---
 
-**AI software for wealth advisors**
+# Know every client like they’re your only client.
 
-# Know every client like they're your only client.
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. It is AI for RIAs that preps your meetings and flags when a big holding moves.
 
-Briefly is a web app advisors sign into from a browser, and each advisor links Salesforce and Outlook in a few minutes. It keeps a current picture of each client, drafts briefs, agendas, follow-ups, market briefs and prospect analyses, flags idle cash and drift across the book, and reviews a prospect's statements before the first call. Every line links back to the document it came from. Fix something once, and it holds for the whole team from then on.
+Used every day by advisors managing over $1B.
 
-$150 per seat per month. Briefly also comes as a connector for Claude, for teams that already work there.
+Wednesday, September 30 · 14 meetings this week, 14 briefs ready to review
 
-Used by advisors managing billions in AUM.
+Click any alert or meeting to see what Briefly found. Illustrative example, not real client data.
 
-## A current picture of every client, with the source behind every line.
+Advisors use Briefly to remember a client's thoughts on NVIDIA.compare their fee to a prospective client's.create quarterly reports.find every household that mentioned selling a business.remember how a client feels about the oil industry.build the brief before a client review.read a prospect's statements before the first meeting.find the beneficiary form from last March.draft month-end commentary in the firm's voice.remember who asked about Roth conversions.
 
-The answers your firm needs are already sitting in statements, inboxes, meeting notes, and old plans. Briefly files each document into the right client's record as it arrives, and every fact keeps a link back to the page it came from. The more you add, the better every answer gets.
+## What Briefly does
 
-A Smith, John & Jane client record shows what that looks like once documents are filed. 84 documents, updated today. The 401(k) rollover completed at $412,000, cited to the Q2 statement. An open K-1 question with the CPA, cited to a June 12 email. A goal to fund the lake house by 2028, cited to a June 14 transcript. An umbrella policy renewing in September, cited to the renewal notice.
+Briefly handles the daily work around your clients, from spotting what needs attention to writing up what happened after the meeting.
 
-## What Briefly does across your firm.
+### Stock alerts
 
-### A current picture of each client
+See which holdings moved your clients’ money the most this week, and how many clients hold each one.
 
-Salesforce and Outlook are connected during setup, and documents the firm already has feed the same record. Ask about one household or the whole book and get an answer with numbered sources.
+### Required withdrawal alerts
 
-### Briefs before meetings, follow-ups after
+Briefly flags clients who still owe a required minimum distribution (RMD) and checks whether the account holds enough cash to cover it.
 
-A prepared brief is ready before every meeting. Afterward, Briefly drafts the follow-up and the next steps. Nothing goes into Salesforce until an advisor approves it.
+### Meeting prep
 
-### Idle cash and drift alerts
+A brief is ready before every meeting. Each line points back to the email, note or statement it came from.
 
-Briefly flags idle cash and allocation drift across the book. These alerts turn on once your custodian or portfolio management system is linked.
+### Meeting follow-up
 
-### Prospect analyses
+Paste in your notes or transcript. Briefly pulls out the decisions and who owes what, and drafts the recap email.
 
-Briefly reviews a prospect's statements before the first call and returns what the documents prove and what is worth asking about.
+Illustrative examples with made-up households, not real client data.
 
-### Scheduled runs and firm view
+### Ask Briefly
 
-Rules on the Agents tab run before every meeting, every week, or every month, and each finished report is emailed with a PDF attached. A market brief agent, a firm view built from the firm's CIO notes, and the firm's logo and two colors on every agent output come with it.
+Ask a question about one client or the whole book. Each answer traces back to the client’s own documents.
 
-## Sign in and link your systems.
+### Documents filed for you
 
-Your team signs in from a browser, and there is nothing for IT to install. Each advisor links Salesforce and Outlook, and Briefly builds each client's record. Your firm decides who gets a seat. The price is $150 per seat per month. Book a demo and we will show it working on your firm's own records.
+Statements, notes and emails land under the right client without anyone sorting them.
 
-## One day with Briefly open.
+### The full client picture
 
-Briefly isn't a new place to work. Your team asks questions in one place, and the firm's own records do the answering.
+Holdings, net worth, plan goals, taxes, estate documents and insurance in one place for each household.
 
-**8:55 am, before the review.** The advisor asks, "Give me the Patel file before the 9:00." Briefly returns a prepared brief, three open items, one sentiment shift since April, and the rollover question still waiting on their HR paperwork, cited to six sources.
+## Your day's client work, done before you start.
 
-**11:40 am, a client calls.** Operations asks, "Did we ever get the updated beneficiary form from the Kims?" Briefly answers yes, signed copy filed in March, primary changed to their daughter, cited to the beneficiary form filed March 19, 2026.
+Margaret's $1.2M Fidelity account finished moving over on Sep 24 with every position transferred in kind and nothing sold. Now there is a decision on where it goes.
 
-**4:15 pm, across the book.** The advisor asks, "Which households have mentioned selling a business?" Briefly finds four households, each with the conversation it came from, cited to four sources across four files. Two mentioned a timeline inside three years.
+As of the Sep 1 note
 
-## Correct it once. The whole team inherits it.
+Where this household differs. This household is at 22% bonds against the firm's 35% target.
 
-When an advisor fixes a name, a preference, or a way of phrasing things, Briefly keeps the fix as a standing rule. Next quarter's brief already follows it, for everyone. An advisor at one firm fixed a single phrase, "we call it a planning conversation, never a sales meeting." Every brief that firm has received since says it their way.
+1. They asked for safer investments, but 20% sits in one stock.On the intro call they said they want less risk. Their J.P. Morgan statement shows $324,000 in Microsoft, a fifth of their $1.62M.1,2
 
-## What Ask Briefly answers.
+2. Two layers of fees.Mutual funds carry a weighted 0.78% expense ratio, on top of an estimated J.P. Morgan advisory fee of about 1.0%. All-in is about 1.8%, or $28,800 a year.2,3
 
-The web app's Ask Briefly surface answers cross-client and single-household questions with numbered sources and a one-click receipt back to the original document. Five examples the homepage cycles through, drawn from the page's own crawlable question set.
+3. Municipal bonds sit in their IRA.The IRA holds $186,000 of municipal bonds. Their interest is tax-exempt, and inside an IRA that exemption gives no extra benefit.2
 
-Q: What changed for the Smiths since our March review?
+Hi Margaret,
 
-Two things. The 401(k) rollover completed at $412,000, and their CPA flagged an open K-1 question in June. Both are filed and linked, cited to the Smith Q2 statement (filed 6/30/2026) and a CPA email from M. Hill (filed 6/12/2026).
+We're converting $40,000 to the Roth this year.
 
-Q: Which clients hold a concentrated position above 20%?
+The 529 for Nora opens this week, $500 a month.
 
-Three households. Patel at 31% in employer stock, Okafor at 24%, and Lindqvist at 22%, each read from the latest statement on file, cited to their Q2 and Q1 statements.
+I'll send the updated IPS by Friday.
 
-Q: Who mentioned wanting to retire in the next three years?
+Delacor Industries is the largest position at 18.4% of the household, and industrial output data for September came in softer
 
-Four clients, each tied to the conversation where they said it. Two of them also asked about pension timing, noted in their files and cited to meeting transcripts for the Doyle and Chen households, plus two more conversations.
+- Every meeting prepped ahead of timeWhat's changed since you last spoke and how the portfolio did, ready that morning with a source on every line.
 
-Q: What's still open from last week's client meetings?
+- Prospects researched before the first callWhat they own, what their current firm charges them and what to ask about.
 
-Five follow-ups across four households, from a missing insurance rider to the Whitfield trust question, each naming the meeting it came from, cited to the Whitfield transcript (filed 7/24/2026) and four more items.
+- The follow-up is written when the meeting endsA recap email for the client and the to-dos from the meeting, ready for you to approve.
 
-Q: Anything I should know before the Alvarez call at 2:00?
+- A market brief for each clientWhat moved behind their largest positions, ready before the market opens.
 
-Their daughter's tuition starts this fall, the 529 is short of the plan, and Maria sounded frustrated about paperwork last visit. The prepared brief covers all three, cited to a 529 plan review (filed 6/3/2026), call notes (filed 7/17/2026), and the Alvarez pre-call brief.
+## Every line traces back to where it came from.
+
+Briefly reads your Outlook, Salesforce, transcripts, call notes, statements, Orion data and plans, and files each one under the right client. Ask about one client or the whole book, and every answer comes with its sources, so you can check it in a click.
+
+Two things. The 401(k) rollover completed at $412,000, and their CPA flagged an open K-1 question in June. Both are filed and linked below.
+
+- Smith Q2 statement (filed 6/30/2026)
+
+- CPA email, M. Hill (filed 6/12/2026)
+
+What changed for the Smiths since our March review?
+
+Smith Q2 statement (filed 6/30/2026) | CPA email, M. Hill (filed 6/12/2026)
+
+Which clients hold a concentrated position above 20%?
+
+Three households. Patel at 31% in employer stock, Okafor at 24%, and Lindqvist at 22%, each read from the latest statement on file.
+
+Patel Q2 statement (filed 7/8/2026) | Okafor Q2 statement (filed 7/2/2026) | Lindqvist Q1 statement (filed 4/14/2026)
+
+Who mentioned wanting to retire in the next three years?
+
+Four clients, each tied to the conversation where they said it. Two of them also asked about pension timing, which is noted in their files.
+
+Meeting transcript, Doyle (filed 5/22/2026) | Meeting transcript, Chen (filed 6/9/2026) | + 2 more conversations
+
+What's still open from last week's client meetings?
+
+Five follow-ups across four households, from a missing insurance rider to the Whitfield trust question. Each one names the meeting it came from.
+
+Whitfield transcript (filed 7/24/2026) | + 4 more items
+
+Anything I should know before the Alvarez call at 2:00?
+
+Their daughter's tuition starts this fall, the 529 is short of the plan, and Maria sounded frustrated about paperwork last visit. The prepared brief covers all three.
+
+529 plan review (filed 6/3/2026) | Call notes (filed 7/17/2026) | Alvarez pre-call brief (prepared today)
+
+Illustrative example, not real client data.
+
+## Grow your book faster than your headcount.
+
+Briefly is set up around your clients and the way you work, so you can say yes to new clients without falling behind on the ones you have.
+
+Each advisor on your team gets the full app.
+
+- Link Salesforce and Outlook in a few minutes
+
+- Every meeting prepped before anyone asks
+
+- Idle cash and drift alerts across your book (turned on once your custodian or portfolio management system is linked)
+
+- Prospect analyses before the first call
+
+- Follow-ups and tasks that go to Salesforce once you approve them
+
+- Sign in from a browser, nothing for IT to install
+
+Your client data stays in a private environment for your firm on AWS. The AI models that read it run on zero-retention terms and never train on it. Nothing goes into Salesforce until an advisor approves it. Briefly makes suggestions for the advisor to review. The advisor makes every decision and every recommendation. Security
+
+Briefly also comes as a connector for Claude.
 
 ## What advisors ask us first.
 
-Q: Is my client data safe?
+### Is my client data safe?
 
-Your client data stays in a private environment for your firm on AWS. The AI models that read it run on zero-retention terms and never train on it. Nothing goes into Salesforce until an advisor approves it. Our security page breaks down the full data path if you want more detail.
+Your firm's data lives in an environment we secure and control, hosted on AWS with access scoped to your firm, and the firm decides who signs in. Every model call that carries client data uses zero-retention routing, and nothing reaches Salesforce until an advisor approves it. Our security page breaks down the full data path if you want more detail.
 
-Q: Do you train AI models on my client data?
+### Do you train AI models on my client data?
 
-No. The AI models that read your client data run on zero-retention terms and never train on it. Any pattern-level learning runs through a de-identified layer with no client name or account number attached.
+We don't use client data to train AI models, and any pattern-level learning runs through a de-identified layer with no client name or account number attached. Model calls that carry client data use zero-retention routing, with a fallback model on the same terms. Our security page covers the details.
 
-Q: Can the AI make decisions for my advisors?
+### Do model providers see my client files?
 
-No. Briefly makes suggestions for the advisor to review. The advisor makes every decision and every recommendation.
+Briefly sends client data to a model only to answer a question or write a report. Every one of those calls runs on zero-retention terms, and the model providers never train on it. Our security page lays out the full data path.
 
-Q: Can I put client data into ChatGPT or Claude directly?
+### Can I put client data into ChatGPT or Claude directly?
 
-Pasting client details into a personal AI chat window sends them to the vendor's servers under consumer terms your firm never reviewed. The SEC's amended Reg S-P rule requires firms to oversee the service providers that handle customer information, which is why compliance teams are asking about AI chat tools. Briefly is a vendor your firm can review like any other, with the data path written down on the security page.
+Pasting client details into a personal AI chat window sends them to the vendor's servers under consumer terms your firm never reviewed. The SEC's amended Reg S-P rule requires firms to oversee the service providers that handle customer information, which is why compliance teams are asking about AI chat tools. Briefly runs as a web app your firm signs into, with zero-retention routing on every model call that carries client data, so your firm has one vendor to review.
 
-Q: Why not just use Claude or ChatGPT on their own?
+### Why not just use Claude or ChatGPT on their own?
 
-AI models change every few months, and what a chat window learned about your firm doesn't carry over. Briefly keeps a current picture of each client in a record your firm owns, so the context you build keeps working as models improve or get swapped out. Answers draw on your whole book, corrections hold, and every claim carries a citation you can open.
+AI models change every few months, and what a chat window learned about your firm doesn't carry over. Briefly keeps one current picture of each client, built from your firm's email, notes, transcripts and statements, so the context you build keeps working as models improve or get swapped out. Answers draw on your whole book, corrections hold, and every claim carries a citation you can open.
 
-Q: Does Briefly come as a connector for Claude?
+### Can Briefly analyze a prospect before they sign on?
 
-Yes. Briefly also comes as a connector for Claude Desktop, for teams that already work there. The compare page lists what each option includes.
+Yes, and you supply everything it works from. Answer five questions about their goals and situation, then attach whatever statements they've shared. Briefly runs up to nine checks against what's actually in those documents, the allocation, the all-in fee, and concentration among them, and hands back findings it can prove alongside questions worth asking at the next meeting. It doesn't make recommendations, and every analysis ends with a plain list of what it could not verify. Book a demo to see one run on your own book.
 
-Q: How much does it cost?
-
-$150 per seat per month. Your firm decides who gets a seat.
-
-Q: What happens if I leave?
+### What happens if I leave?
 
 Your firm has ninety days after leaving to export its files in a standard format, and after that window we delete them.
 
-See it on your firm's own records. Twenty minutes, with the advisor in the room. Book a demo. Not ready? Get the Morning Brief, a daily market email for advisors.
+## See it work through your own book.
 
+Twenty minutes, with the advisor in the room. Tell us a bit about your firm and we'll set up a time to run it live.
+
+Already in touch with us? Write to contact@brieflywealth.com and skip the form.
+
+Not ready? Get the Morning Brief, our daily market email for advisors.
 
 ---
 # AI Knowledge Base for Financial Advisors | Briefly
 Source: https://www.brieflywealth.com/knowledge-base
 ---
 
-**Knowledge Base**
-
-# What an AI knowledge base for financial advisors should do.
-
-By Connor Florczyk. Updated August 5, 2026.
-
-Client documents, email, and meeting notes already sit inside your firm. Briefly turns them into one client picture that covers every account in your book. Ask which clients hold a concentrated position over $500K and get an answer with a name, a number, and the statement it came from, the same way you'd get an answer about one household.
-
-A sample cross-client query, "Which clients hold a concentrated position over $500K?" Patel, $684,300 in employer stock (31%), Q2 statement. Okafor, $558,900 in a single legacy position (24%), Q2 statement. Lindqvist, $511,000 in concentrated equity (22%), Q1 statement.
-
 Wealth firms already have plenty of data. Client facts live across CRM records, emails, meeting notes, custodial statements, financial plans, and spreadsheets, plus whatever an advisor happens to remember, and none of those systems share a model of the relationship.
 
 A knowledge base gives the firm that model. It connects people, households, entities, accounts, goals, concerns, events, tasks, and source citations, so every workflow starts from the same understanding of the client. Ask a question about one household or about every household in the book, and the answer comes from the same place.
-
-Emails, notes, meeting transcripts, PDFs, CRM records, portfolio data, and planning documents resolve into one record of people, households, entities, relationships, tasks, goals, and evidence. It shows up in the Briefly web app, and through the connector in Claude for teams that work there.
 
 ## Ask across your whole book, not one client file.
 
 Most tools answer a question about whatever client file happens to be open. Briefly checks every household in your book for the same question, then answers it the way it would answer about one client, with a name, a number, and the document behind it.
 
-Asked once, "Which clients hold a concentrated position above $500K?", Briefly checks every household in the book, not just the one open on screen, and answers. Patel holds $684,300 in employer stock, 31% of the account. Okafor holds $558,900 in a single legacy position, 24%. Lindqvist holds $511,000 in concentrated equity, 22%. Each figure links back to the document it came from, Patel's Q2 statement filed July 8, Okafor's Q2 statement filed July 2, Lindqvist's Q1 statement filed April 14.
+The same pattern holds for any cross-client question, whether it's about concentrated positions, upcoming distributions, or clients who mentioned selling a business. Briefly reads the statements, transcripts, and notes already filed for each household and answers from what's actually there, with the file it read linked under every claim.
 
-The same pattern holds for any cross-client question, whether it's about concentrated positions, upcoming distributions, or clients who mentioned selling a business. This works because every document lands in a household's own record first, then gets checked across the whole book whenever a question calls for it. Filing an email into the Patel file also becomes one of the records checked the next time someone asks about concentrated positions or anything else that spans the book, something a CRM field or a folder of PDFs can't do on its own.
+This works because every document lands in a household's own record first, then gets checked across the whole book whenever a question calls for it. Filing an email into the Patel file doesn't just help the next Patel question. It also becomes one of the records checked the next time someone asks about concentrated positions, upcoming distributions, or anything else that spans the book. A CRM field or a folder of PDFs can't do this on its own, because nothing connects the file you're looking at to the dozens of others you'd need to check by hand.
 
 ## Why this matters in wealth management.
 
-Households are becoming more complex as wealth transfers across generations.
+- Households are becoming more complex as wealth transfers across generations.
 
-Advisors are responsible for more relationships without proportional support staff.
+- Advisors are responsible for more relationships without proportional support staff.
 
-What advisors know about a client often stays in individual memory instead of firm infrastructure.
+- What advisors know about a client often stays in individual memory instead of firm infrastructure.
 
-Generic AI summaries are risky unless they are traceable to source material.
+- Generic AI summaries are risky unless they are traceable to source material.
 
-Briefly is built to answer inside that reality without asking a firm to change how it works. It is a web app the firm signs into, set up with Salesforce and Outlook connected, so the records the firm already has feed it. Your client data stays in a private environment for your firm on AWS. The AI models that read it run on zero-retention terms and never train on it. That holds whether the question comes up before a meeting or mid-call about a household nobody on the call remembers well.
+Briefly is built to answer inside that reality without asking a firm to change how it works. You sign in and link your Salesforce and Outlook, so the documents, email, and notes are already there. Your client data stays in a private environment for your firm on AWS. The AI models that read it run on zero-retention terms and never train on it. That holds whether the question comes up in the brief before a meeting or mid-call about a household nobody on the call remembers well. The advisor opens one app and doesn't wait for someone else to pull the file.
 
 ## Why CRMs are not enough.
 
@@ -167,29 +216,29 @@ CRMs are important systems of record, but they are not built to reconstruct a re
 
 Search helps when you already know what to look for. A knowledge base helps when you need the system to surface what matters before you ask.
 
-A CRM also only knows what someone typed into it. It doesn't read the email you forwarded, the PDF you saved to a folder, or the transcript from last week's call, not unless someone copies the details in by hand. Briefly reads those documents directly, so the client picture grows every time a document arrives, not every time someone remembers to update a record.
+A CRM also only knows what someone typed into it. It doesn't read the email you forwarded, the PDF you saved to a folder, or the transcript from last week's call, not unless someone copies the details in by hand. Briefly reads those files directly, so the client picture grows every time a document gets filed, not every time someone remembers to update a record.
 
 Neither one learns from being corrected. If an advisor tells a CRM once that a client goes by a nickname, or that the firm calls it a planning conversation and never a sales meeting, someone has to remember to make the same fix again the next time it comes up. Briefly keeps a correction like that as a standing rule instead. One firm did exactly this with a single phrase, telling Briefly to say planning conversation instead of sales meeting, and every brief that firm has received since has followed it, for every advisor on the team.
 
-"Your brain does not have enough RAM for this job."
-
 ## What a knowledge base should include.
 
-Family and household relationships, including heirs and decision makers.
+The concentrated-position example above pulled from one category, portfolio positions. A full client file covers more ground than that.
 
-Professional network, including CPAs, attorneys, trustees, and centers of influence.
+- Family and household relationships, including heirs and decision makers.
 
-Planning themes such as liquidity, philanthropy, estate complexity, concentrated positions, and tax deadlines.
+- Professional network, including CPAs, attorneys, trustees, and centers of influence.
 
-Open loops, follow-ups, unresolved concerns, and promises made in prior meetings.
+- Planning themes such as liquidity, philanthropy, estate complexity, concentrated positions, and tax deadlines.
 
-Source citations so advisors can verify before using anything with a client.
+- Open loops, follow-ups, unresolved concerns, and promises made in prior meetings.
+
+- Source citations so advisors can verify before using anything with a client.
 
 None of this shows up on its own. A knowledge base only holds what gets filed into it, so the categories above are really a checklist for what to point Briefly at first, statements, planning documents, and the emails and notes an advisor already has sitting in a folder.
 
 ## A meeting brief is one thing Briefly drafts.
 
-A meeting brief is useful because it gives the advisor an edge before the conversation starts, but the brief draws on the same client picture behind the whole-book questions above it. Open tasks, portfolio changes, client sentiment, life events, and the professional network around a client all come from files that were filed for other reasons first. The brief just pulls the relevant pieces together and cites where each one came from. See an actual brief, with names and firms changed, on the sample deliverables page.
+A meeting brief is useful because it gives the advisor an edge before the conversation starts, but the brief draws on the same client picture behind the whole-book questions above it. Open tasks, portfolio changes, client sentiment, life events, and the professional network around a client all come from files that were filed for other reasons first. The brief just pulls the relevant pieces together and cites where each one came from. See what Briefly does with a client picture like this.
 
 Each meeting adds more source-backed memory to the client picture, and meeting prep gets faster with every cycle because there's less new material to review each time. The client picture gets richer, and the firm becomes less dependent on any one person's memory.
 
@@ -197,86 +246,223 @@ Each meeting adds more source-backed memory to the client picture, and meeting p
 
 Briefly is AI software for wealth advisors. It turns scattered advisor documents into a living picture of each client, then drafts briefs, agendas, follow-ups, market briefs and prospect analyses from it. It keeps every fact traceable to its source, keeps outputs reviewable, and works without forcing a CRM migration.
 
-Each new document, an email forwarded from a client, a statement uploaded after it arrives, a note typed up after a call, gets filed into the household it belongs to and read into the client picture right away. Nothing has to be reformatted or copied into a separate system first.
+Each new document, an email forwarded from a client, a statement uploaded after it arrives, a note typed up after a call, gets filed into the household it belongs to and read into the client picture right away. Nothing has to be reformatted or copied into a separate system first. The picture just gets fuller and more accurate, and the next question about that household, or about the whole book, draws on it.
 
-Briefly is a web app advisors sign into, with Salesforce and Outlook linked in a few minutes. It also comes as a connector for Claude, for teams that already work there. Either way it is the same client picture underneath, with the same citations on every answer. The result is one base of firm memory. It gets better every time an advisor uses it, and it keeps working long after any single meeting ends.
+Briefly is a web app you sign into from a browser, at $150 per seat per month. Nothing goes into Salesforce until an advisor approves it. Briefly makes suggestions for the advisor to review, and the advisor makes every decision and every recommendation. Briefly also comes as a connector for Claude, built on the same client picture with the same citations on every answer.
+
+The result is one base of firm memory. It gets better every time an advisor uses it, and it keeps working long after any single meeting ends.
 
 ### Connor Florczyk
 
 Founder of Briefly. Before Briefly, he worked as a private wealth analyst on a top-performing team at Morgan Stanley, where he saw firsthand how much advisor time gets lost hunting for a client's own files.
 
+## See it answer a question about your own book.
+
+Book a demo and we will show Briefly answering a real question across a book like yours. Every answer comes back with the document it was pulled from, so you can check it before you use it with a client.
 
 ---
-# Compare the web app and the Claude connector | Briefly
+# Briefly web app and Claude connector compared | Briefly
 Source: https://www.brieflywealth.com/compare
 ---
 
-# The web app and the Claude connector, side by side.
+# The Briefly web app and the Claude connector.
 
-Both read from the same client record, cited and correctable. What changes is where the data lives, who builds it, and where you ask.
+The web app is the main product and where we recommend most firms start. The connector is for teams that already work in Claude Desktop.
 
-Choose the web app if you want the record built for you from Salesforce and Outlook. It is the main way firms use Briefly, at $150 per seat per month. Choose the connector if your team already works in Claude and wants files to stay on your own machines. A seat can move from one to the other without rebuilding anything.
+Your firm signs into the web app from a browser. You link Salesforce and Outlook in a few minutes, and it keeps a current picture of each client with every line linked to its source. Choose the connector if your team already works in Claude Desktop and wants to keep client files on your own machines. A seat can move from one to the other without rebuilding anything.
 
-## What you're comparing, row by row
+What you're comparing
 
-- Where your data lives. On the web app, in a private environment for your firm on AWS. On the connector, in a folder on your own machines.
-- Who builds the client record. On the web app, Briefly builds it from Salesforce and Outlook. On the connector, your team, working in Claude.
-- Where you ask. On the web app, any browser. On the connector, in Claude, the app your team already has open.
-- Salesforce routing. On the web app, connected during setup, along with Outlook. Nothing goes into Salesforce until an advisor approves it. On the connector, not connected, point Claude at the files you already have.
-- Scheduled runs and emailed reports. On the web app, rules on the Agents tab run before every meeting, every week, or every month, and each finished report is emailed with a PDF attached. On the connector, not listed.
-- Firm view. On the web app, your CIO's notes become a dated timeline and one shared summary for the firm, which also appears as a section in the briefs. On the connector, not listed.
-- Market brief agent. On the web app, web research with numbered sources, alongside outside house views and your firm's own. On the connector, not listed.
-- Your brand on every agent output. On the web app, your firm's logo and two colors on every agent output, on screen, in PDF, and on the clipboard. On the connector, not listed.
-- Setup effort. On the web app, Briefly connects your systems and builds the record for you. On the connector, download, sign in, point it at your folder.
-- Best for. On the web app, advisors who want it running from a browser. On the connector, teams that already live in Claude.
+The Briefly web app
 
-## Everything each option includes.
+The Claude connector
 
-Both read and write the same client record. A correction made in one shows up in the other.
+Best for
+
+Most firms, and teams that want a browser app with nothing to install
+
+Teams that already work in Claude Desktop
+
+Price
+
+$150 per seat per month
+
+$100 per seat per month
+
+Where you ask
+
+The Briefly web app, from any browser
+
+Claude Desktop, the app your team already has open
+
+Who builds the client picture
+
+We build it from Salesforce and Outlook
+
+Your team builds it in Claude Desktop
+
+Salesforce and Outlook
+
+Connected during setup
+
+Not connected. Point Claude at the files you already have.
+
+Where your files live
+
+In Briefly's hosted environment
+
+In a folder on your own machines
+
+Scheduled runs and emailed reports
+
+Rules on the Agents tab run before every meeting, every week, or every month. Each finished report is emailed to you with a PDF attached.
+
+Not listed
+
+Firm view
+
+Your CIO's notes become a dated timeline and one shared summary for the firm, which also appears as a section in the briefs.
+
+Market brief agent
+
+Web research with numbered sources, alongside the outside house views and your firm's own.
+
+Your brand on every agent output
+
+Your firm's logo and two colors on every agent output, on screen, in PDF, and on the clipboard.
+
+Setup effort
+
+You link Salesforce and Outlook in a few minutes
+
+Download, sign in, point it at your folder
+
+Comparing Briefly with Jump, Zocks or Claude? See the side-by-side.
+
+## What each option includes.
+
+Both give every household one client file, and every answer cites the document it came from.
 
 ### The Briefly web app
 
-You want it handled for you. One client record per household. Every answer cites the document it came from. Briefly connects Salesforce and Outlook and builds the record for you. A prepared brief before every meeting and a follow-up after. Idle cash and drift alerts once your custodian or portfolio management system is linked. Prospect analyses. You see only your own clients. Share a client, your colleague gets everything. Quarterly reviews and month-end commentary, one click. Scheduled runs, with each finished report emailed with a PDF attached. Firm view and a market brief agent. Your firm's logo and two colors on every agent output.
+Recommended for most firms.
+
+- Link Salesforce and Outlook in a few minutes
+
+- Client briefs, agendas, follow-ups, and prospect analyses, each line linked to its source
+
+- You see only your own clients
+
+- Share a client, your colleague gets everything
+
+- Quarterly reviews and month-end commentary, one click
+
+- Scheduled runs, with each finished report emailed to you with a PDF attached
+
+- Firm view and a market brief agent
+
+- Your firm's logo and two colors on every agent output
 
 ### The Claude connector
 
-Your team already works in Claude. One client record per household. Every answer cites the document it came from. Files stay in folders on your own machines. Works inside the Claude your team already opens. Nothing new for advisors to learn. Ask about the 529 they mentioned once. Only your sign-in, a seat check, de-identified preference rules, and a short usage record for each tool call reach Briefly's servers.
+For teams that already work in Claude Desktop.
 
-## Move between them without starting over.
+- Works in the Claude Desktop your team already opens
 
-Both options read from the same client picture, and a seat can move from one to the other without rebuilding anything.
+- Files stay in folders on your own machines
 
+- Nothing new for advisors to learn
+
+- Ask about the 529 they mentioned once
+
+- Only your sign-in, a seat check, de-identified preference rules, and a short usage record for each tool call reach Briefly's servers
+
+- Share a client like any other file
+
+## Talk to us about which fits your firm.
+
+A seat can move from the connector to the web app, or back, without rebuilding anything.
 
 ---
-# Security | Briefly
+# Security and Client Data Protection | Briefly
 Source: https://www.brieflywealth.com/security
 ---
 
-**Security**
+Your client data stays in a private environment for your firm on AWS. The AI models that read it run on zero-retention terms and never train on it. Nothing goes into Salesforce until an advisor approves it. Briefly makes suggestions for the advisor to review, and the advisor makes every decision and every recommendation.
 
-# Your client data stays in a private environment for your firm.
+## Where your client data lives
 
-Briefly is AI software for wealth advisors. Advisors sign into a web app and link Salesforce and Outlook in a few minutes. This page lays out where your client data lives, what the AI models do with it, what an advisor has to approve, and what changes under the SEC rules for AI vendors. Briefly also comes as a connector for Claude Desktop, and the connector section further down covers how that path differs.
-
-Your client data stays in a private environment for your firm on AWS, with access controls scoped to your firm. The AI models that read it run on zero-retention terms and never train on it. Nothing goes into Salesforce until an advisor approves it. Briefly makes suggestions for the advisor to review. The advisor makes every decision and every recommendation.
-
-## How the web app handles your client data
+Your firm's data lives in an environment we secure and control, hosted on AWS with access scoped to your firm.
 
 ### A private environment for your firm
 
-Your firm's files live in a private environment on AWS. Per-firm access controls scope each firm to its own data, and an advisor sees only the clients they have access to.
+Your client data stays in a private environment for your firm on AWS. Access is scoped to your firm's account.
+
+### Your firm decides who signs in
+
+Staff sign in through Amazon Cognito. Every session ties back to an individual login and your firm's account, and your firm decides who gets one.
+
+### Every line links to its source
+
+Briefly keeps a current picture of each client, and every line links back to its source, so an advisor can check any statement before using it.
+
+## What reaches the AI models
+
+A careful vendor review should ask about the model providers too. Here is the data path.
+
+Briefly sends client data to a model only to answer a question or write a report. Every one of those calls runs on zero-retention terms, and the model providers never train on it.
+
+Every web app model call that carries client data asks for zero-data-retention endpoints only. Extraction has a fallback model on the same terms, so an outage at one provider does not push documents onto endpoints that keep data. A model missing from the zero-retention list is skipped.
+
+One more fact a thorough vendor review will surface. No tool built on a frontier model can honestly promise that nothing is ever retained. The useful questions for any vendor are where data is stored, which terms govern each model call, and what the vendor itself holds.
+
+## What Briefly learns, and what it does not
+
+We don't use client data to train AI models. Any pattern-level learning, such as how your firm likes its work done, runs through a de-identified, tokenized layer with no client name or account number attached.
+
+## The advisor approves before anything is written
+
+When a task is created from chat, it waits in Action items until an advisor approves it. Nothing goes into Salesforce before that. The assistant saves an advisor preference only when the advisor asks it to, and it can only run briefs for clients the advisor has access to.
+
+Briefly makes suggestions for the advisor to review. The advisor makes every decision and every recommendation.
+
+## If your firm leaves
+
+Your firm has ninety days after leaving to export its files in a standard format, and after that window we delete them.
+
+## Two ways advisors use AI on client data
+
+The difference shows up in whose terms govern the data.
+
+Pasting client details into a personal AI chat window sends them to the vendor's servers under consumer terms your firm never reviewed.
+
+Your firm signs in through a browser, and client data stays in a private environment for your firm on AWS. Model calls run on zero-retention terms, so your firm has one vendor to review.
+
+## What this means under Reg S-P
+
+SEC privacy and safeguards rules, Reg S-P among them, put the duty on advisory firms to know how their vendors handle customer information, and firms are treating AI tools as part of that vendor review. That oversight duty sits with your firm as well as with us.
+
+Both the SEC and FINRA have said publicly that they are watching how firms use and supervise AI. In practice, regulators look at the vendor relationship as well as the advisor's own desk.
+
+Because Briefly holds your firm's data, the review takes in our AWS hosting, per-firm access controls, and the terms that govern each model call. No agency certifies an AI tool as SEC-approved. That label doesn't exist. What a firm can document is how a specific tool actually handles client data, which is what this page lays out.
+
+## How we secure the account layer
 
 ### Sign-in
 
-Access runs through Amazon Cognito, the identity system a large share of the software industry runs on. Every session ties back to your individual login and your firm's account, not a shared password.
+Access runs through Amazon Cognito, the identity system a large share of the software industry runs on. Every session ties back to your individual login and your firm's account.
 
-### Models on zero-retention terms
+### Per-firm isolation
 
-Every web app model call that carries client data asks for zero-data-retention endpoints only. Extraction has a fallback model on the same terms, so an outage at one provider does not push documents onto endpoints that keep data. A model missing from the zero-retention list is skipped. These models never train on your data.
+Per-firm access controls scope each firm to its own data. Sign-in and preference records are isolated at the application level for every firm.
 
-### AI actions wait for your approval
+### Encrypted transport and vendor review
 
-When a task is created from chat, it waits in Action items until an advisor approves it, and nothing goes to Salesforce before that. The assistant saves an advisor preference only when the advisor asks it to, and it can only run briefs for clients the advisor has access to.
+Traffic between your computer and our servers runs over encrypted connections. We review the vendors behind that layer, including AWS and Cognito, the way we'd want a vendor we depend on reviewed.
+
+## Security work in September 2026
+
+We reviewed the web app's code in September and shipped the changes below.
 
 ### Uploads are checked before anything reads them
 
@@ -284,145 +470,111 @@ Each upload is signed for its exact size and capped at 50 MB, and only PDF, Word
 
 ### Connected inboxes stay inside your firm
 
-Briefly checks each mailbox with the email provider before saving the connection. It accepts your own address or a colleague's on your firm's domain, and refuses a mailbox on another domain or one that another firm has already connected.
+Briefly checks each mailbox with the email provider before saving the connection. It accepts your own address or a colleague’s on your firm’s domain, and refuses a mailbox on another domain or one that another firm has already connected.
 
-### Leaving
+### Firmer request limits and cleaner error reports
 
-Your firm has ninety days after leaving to export its files in a standard format, and after that window we delete them.
+Request limits now key on the address our load balancer sees, which a caller cannot fake. Error reports drop request bodies, cookies, and sign-in headers before they leave the server, and the admin console no longer accepts access tokens in web addresses.
 
-## Three ways advisor AI tools handle your data
+### Dependencies brought up to date
 
-Every AI tool that touches client files falls into one of three custody models.
-
-**Cloud AI tools.** Files get uploaded to the vendor's servers. From there, the vendor's privacy policy decides what happens next, including how long files sit there and who can review them. You're trusting a policy, not an architecture.
-
-**Briefly web app.** Your firm signs in through a browser, and your data lives in a private environment on AWS, with access controls scoped to your firm and models on zero-retention terms. It's server-side custody, the same category as a hosted private AI tool, with the data path written down for your vendor file.
-
-**Briefly connector.** Client files stay in a folder on the advisor's own computer. There's no upload and no server-side client-file store for connector firms.
-
-## What this means under Reg S-P
-
-SEC privacy and safeguards rules, Reg S-P among them, put the duty on advisory firms to know how their vendors handle customer information, and firms are treating AI tools as part of that vendor review. That oversight duty sits with your firm, not just with Briefly. Briefly is a service provider that holds client information for your firm, so it gets reviewed the way any hosted vendor does, covering the AWS environment, the access controls, the zero-retention model terms, and the ninety-day export window.
-
-Both the SEC and FINRA have said publicly that they are watching how firms use and supervise AI. The practical effect is that the vendor relationship gets reviewed, not only the advisor's own desk.
-
-No agency certifies an AI tool as SEC-approved. That label doesn't exist. What a firm can document is how a specific tool actually handles client data, which is what the rest of this page lays out.
-
-## Security work in September 2026
-
-We reviewed the web app's code in September and shipped changes to approvals, model routing, uploads, and connected inboxes, described above. Request limits now key on the address our load balancer sees, which a caller cannot fake. Error reports drop request bodies, cookies, and sign-in headers before they leave the server, and the admin console no longer accepts access tokens in web addresses. We updated the libraries behind the API, the web app, and the connector server. A production audit now shows no critical or high-severity known vulnerabilities in any of them. A few low and moderate findings remain on our list.
-
-## The Claude connector, a second way to run Briefly
-
-Some teams already work in Claude Desktop and want client files to stay on their own computers. For them Briefly offers a connector. During setup you pick a folder on your computer, sign in, and Claude reads those files on your machine. There's no upload step, and Briefly doesn't operate a database of client files for connector firms.
-
-Four things reach our servers when you run the connector, and none of them is a client file. Sign-in goes through Amazon Cognito. A seat check confirms your firm's account is active and your seat is licensed. De-identified preference rules are tokenized before they leave your computer, so no client name or account number is attached. A short usage record for each tool call logs the tool, the outcome, and a timestamp, with no content from your client files.
-
-When an advisor asks a question, Claude reads the parts of the client file it needs, and Anthropic processes that content under your firm's own Claude agreement. Briefly never stores it. On Claude for Work, Claude Enterprise, and the API, Anthropic's commercial terms prohibit training models on customer content, and deleted conversations purge within 30 days, except content flagged by Anthropic's safety systems. Personal Claude plans work differently, since Free, Pro, and Max conversations train Anthropic's models unless training is turned off in privacy settings. Briefly recommends firms run the connector on a business Claude plan.
+We updated the libraries behind the API, the web app, and the connector server. A production audit now shows no critical or high-severity known vulnerabilities in any of them. A few low and moderate findings remain on our list.
 
 ## Compliance officer FAQ
 
-Q: Where exactly do client files live?
+The questions we hear most from the people responsible for signing off on a vendor like Briefly.
 
-On the web app, files live in a private environment for your firm on AWS, with access scoped to your firm's account. On the connector, files stay in a folder on the advisor's own computer.
+### Where does client data live?
 
-Q: Do the AI models see client data, and do they train on it?
+Your client data stays in a private environment for your firm on AWS, with access scoped to your firm's account. Your firm decides who signs in.
 
-The AI models that read client data in the web app run on zero-retention terms and never train on it. Any pattern-level learning Briefly does runs through a de-identified, tokenized layer with no client name or account number attached.
+### What reaches the AI models?
 
-Q: What does an advisor have to approve?
+### Does Briefly train AI models on client data?
 
-Nothing goes into Salesforce until an advisor approves it. Tasks created from chat wait in Action items for approval. Briefly makes suggestions for the advisor to review, and the advisor makes every decision and every recommendation.
+No. Client data is used to run the product for your firm. Any pattern-level learning runs through a de-identified, tokenized layer with no client name or account number attached.
 
-Q: What happens if we leave?
+### Can Briefly write to Salesforce on its own?
 
-Your firm has ninety days after leaving to export its files in a standard format, and after that window we delete them.
+No. Nothing goes into Salesforce until an advisor approves it. Briefly makes suggestions for the advisor to review, and the advisor makes every decision and every recommendation.
 
-Q: How does this change our Reg S-P vendor due diligence?
+### What happens to our data if we leave?
 
-Firms generally review Briefly as a service provider under Reg S-P, the same as any vendor. For web app firms, the review takes in the AWS environment, the per-firm access controls, and the zero-retention terms on model calls. For connector firms, client files never reach our servers, so what our side holds is sign-in, seat entitlement, the preference layer, and usage records, and the model call runs under your firm's own Claude plan.
+### What happens if Briefly's servers are breached?
 
-Q: Is Briefly SEC-approved or certified compliant?
+Briefly's hosted environment holds your firm's data, so we protect it with encryption and per-firm access controls that scope each firm to its own data. Sign-in and preference records are isolated at the application level for every firm.
 
-No certification like that exists, and no agency approves an AI tool as compliant. What Briefly can show you is exactly how its architecture handles client data, which is the purpose of this page.
+### How does this change our Reg S-P vendor due diligence?
 
-This page describes Briefly's architecture and general regulatory background for information only. It is not legal or compliance advice. Review any AI tool with your own counsel or compliance officer.
+Firms generally review Briefly as a service provider under Reg S-P, the same as any vendor. Because Briefly holds your firm's data, the review takes in our AWS hosting, per-firm access controls, and the terms that govern each model call.
 
-Need a security review? Contact contact@brieflywealth.com for architecture, vendor, and data-processing questions, including security and vulnerability reports.
+### Is Briefly SEC-approved or certified compliant?
 
+No certification like that exists, and no agency approves an AI tool as compliant. What we can show you is exactly how Briefly handles client data, which is the purpose of this page.
+
+### Does Briefly also come as a Claude connector?
+
+Yes. Briefly also comes as a connector for Claude Desktop, priced separately from the web app. On the connector, client files stay in a folder on the advisor's computer. The last section of this page covers what reaches Briefly's server and what Anthropic does with it.
+
+## For firms that use the Claude connector
+
+Briefly also comes as a connector for Claude Desktop, priced and sold separately from the web app. On the connector, client files stay in a folder on the advisor's computer that Briefly reads from and writes back to, and there is no upload step.
+
+Briefly's server receives sign-in through Amazon Cognito, a seat-active check, de-identified preference rules, and a short usage record for each tool call. None of it carries client file content.
+
+When an advisor asks a question, Claude reads what it needs from the folder, and Anthropic processes that content under the firm's own Claude agreement. On Claude for Work, Claude Enterprise, and the API, Anthropic's commercial terms prohibit training on customer content. Deleted conversations purge within 30 days, except content flagged by Anthropic's safety systems. Since June 2026, even Anthropic's zero-retention API arrangements carry a 30-day retention window on its newest models for safety monitoring. We recommend firms run the connector on a business Claude plan.
 
 ---
 # About Briefly | AI Software for Wealth Advisors
 Source: https://www.brieflywealth.com/about
 ---
 
-**Our mission**
+# Every advisor should have an analyst who knows their whole book.
 
-# We exist to give advisors their time back.
-
-Briefly is the AI software we built to do it. The web app keeps a current picture of each client and links every line to its source, so advisors spend the hour on clients instead of hunting for their own records.
-
-**Our founder**
+Briefly is the AI software we built to give them one. It keeps a current picture of each client and links every line to its source, so advisors spend the hour on clients instead of hunting for their own records.
 
 ## Connor Florczyk
-
-Founder, Briefly Wealth.
 
 Connor began his career at Crescent Bay Advisors, Inc. (acquired by Evoke Advisors in 2024), a boutique multi-family office serving ultra-high-net-worth families with complex, multi-entity structures. He later joined a top-performing private wealth team at Morgan Stanley, coordinating investment execution across billions in assets for executives, multi-generational families, and family offices.
 
 At both firms he pulled data from custodians, CRMs, emails, and research platforms to build a clear picture of each client. He saw how much of an advisor's day went to stitching those records together for briefs, follow-ups, reviews, and reports. He founded Briefly to turn those scattered records into one client picture advisors can ask about, with every line linked to its source.
 
-**The moment**
-
 ## Why now?
 
-### 01. Generational Wealth Transfer
+### Generational wealth transfer
 
 Roughly $84T is set to move across generations by 2045. Advisors need systems that preserve personalization at scale.
 
-### 02. AI Built for Financial Data
+### AI built for financial data
 
 AI can finally read complex statements and filings accurately, and trace every figure back to the source it came from.
 
-### 03. RIAs Are Scaling Faster Than Ever
+### RIAs are scaling faster than ever
 
-Independent advisors need workflow tools that keep pace with their growth.
-
-**What we believe**
+As a book grows, the files pile up faster than any one advisor can track from memory.
 
 ## Our values
 
-### Nothing Unverified
+### Nothing unverified
 
 Every claim carries its source. Open the document and check it yourself.
 
-### The Advisor Approves
+### The advisor approves
 
-Briefly drafts, surfaces, and prepares the work. It never sends. Nothing reaches a client until you've reviewed and approved it.
+Briefly drafts and prepares the work, but never sends anything. Nothing reaches a client until you've reviewed and approved it.
 
-### One Client File, Not Twelve Tabs
+### One client file instead of twelve tabs
 
-Notes, emails, statements, meeting notes, and CRM data become one source-backed client record, and every answer cites exactly where it came from, no matter what the advisor asks that day.
-
-**Get started**
+Notes, emails, statements, meeting notes, and CRM data become one source-backed file, and Claude can read it and cite exactly where each answer comes from, no matter what the advisor asks that day.
 
 ## See what Briefly does for your team.
 
-Source-backed client files, built from the records you already have.
-
+A source-backed picture of each client, built from the records you already have.
 
 ---
-# ChatGPT and Claude Compliance for Financial Advisors | Briefly
+# AI Compliance for Financial Advisors: ChatGPT, SEC and FINRA
 Source: https://www.brieflywealth.com/ai-compliance-for-financial-advisors
 ---
-
-**Compliance**
-
-# Can financial advisors put client data in ChatGPT?
-
-By Connor Florczyk. Published July 23, 2026. Last verified August 5, 2026.
-
-A straight answer for advisors and compliance officers weighing ChatGPT, Claude, and the rules that actually govern where client data can go.
 
 The direct answer is yes, you can type a client's name, account number, or portfolio detail into ChatGPT's chat window, and the harder question is whether your compliance program has ever looked at where that text goes. It travels to a vendor's servers under that vendor's own policy, not your firm's, and the SEC's updated privacy rules require firms to oversee the service providers that handle customer information. Advisors can still use ChatGPT and Claude for real work. The rest of this page covers what the rules say and the setup that gets advisors the benefit of these tools while keeping their compliance program in the loop. None of it is legal advice, and your compliance officer or counsel gets the final word on your firm's own obligations.
 
@@ -434,23 +586,23 @@ Physically, yes. Nothing in ChatGPT's interface stops you from pasting a client'
 
 That text is sent to OpenAI's servers to generate a response, and from there, what happens depends on your plan and your settings rather than anything your firm controls. A Free or Plus account may use the conversation to train future models unless training is turned off in Data Controls settings. ChatGPT Team, Enterprise, and business API access don't train on your data by default. Either way, the information has left your firm's systems and landed on infrastructure your compliance program has probably never reviewed.
 
-Some firms have gone further and licensed ChatGPT Enterprise for the whole office, treating that as the fix. It solves the training question and adds admin-level retention controls, but it doesn't automatically solve the other two problems on this page. The firm still needs to review OpenAI as a vendor under Reg S-P, and it still needs a way to capture AI-assisted client communications in its own archiving system.
+Some firms have gone further and licensed ChatGPT Enterprise for the whole office, treating that as the fix. It solves the training question and adds admin-level retention controls, but it doesn't automatically solve the other two problems on this page. The firm still needs to review OpenAI as a vendor under Reg S-P, and it still needs a way to capture AI-assisted client communications in its own archiving system. Buying the enterprise tier is a start, not the finish line.
 
-This shows up in ordinary moments, not just theoretical ones. An advisor answering a quick client question from their phone, using the free ChatGPT app because it's already installed, creates the same exposure as an advisor pasting a full case file into the desktop version.
+This shows up in ordinary moments, not just theoretical ones. An advisor answering a quick client question from their phone, using the free ChatGPT app because it's already installed, creates the same exposure as an advisor pasting a full case file into the desktop version. The device doesn't change what happens to the words once they're sent.
 
-Some advisors try to soften this by stripping names and account numbers before pasting, asking about "a client with a $2 million portfolio and two grown children" instead of naming anyone. That reduces the privacy exposure meaningfully and works fine for a hypothetical research question with no real client attached. It doesn't solve the recordkeeping question in the next section on its own, and it only works if the advisor remembers to redact every single time.
+Some advisors try to soften this by stripping names and account numbers before pasting, asking about "a client with a $2 million portfolio and two grown children" instead of naming anyone. That reduces the privacy exposure meaningfully and works fine for a hypothetical research question with no real client attached. It doesn't solve the recordkeeping question in the next section on its own, and it only works if the advisor remembers to redact every single time, which is exactly the kind of manual step a compliance program should design around rather than depend on.
 
-That's the part regulators care about. Reg S-P doesn't ask whether ChatGPT is a good or bad product. It asks whether the firm knows where customer information goes and runs a real oversight process for every vendor that touches it.
+That's the part regulators care about. Reg S-P doesn't ask whether ChatGPT is a good or bad product. It asks whether the firm knows where customer information goes and runs a real oversight process for every vendor that touches it. An AI tool an advisor started using on their own, without looping in compliance, is the kind of gap the amended rule was written to surface.
 
 ## Is it safe to use ChatGPT for client emails?
 
 Client emails carry two separate risks when they run through a consumer AI tool, and most advisors only think about one of them.
 
-The first is privacy. An email to a client often names an account number, a balance, a beneficiary, or a specific holding. Pasting that email into ChatGPT to fix the tone or tighten the wording sends all of it to OpenAI's servers the moment you hit enter, the same category of exposure Reg S-P expects a firm to oversee as it would any other outside vendor.
+The first is privacy. An email to a client often names an account number, a balance, a beneficiary, or a specific holding. Pasting that email into ChatGPT to fix the tone or tighten the wording sends all of it to OpenAI's servers the moment you hit enter. Under the amended Reg S-P safeguards rule, the vendor-oversight duty covers outside providers that handle customer information, and most advisors haven't set up any review for a consumer chat tool they started using on their own.
 
-The second risk gets missed more often. A client email is a business communication. FINRA member firms have to retain and supervise those communications the same way they retain any other correspondence about a client's account, and RIAs carry a parallel recordkeeping duty under the Investment Advisers Act. A conversation that happens inside a personal ChatGPT account usually isn't captured by the firm's archiving system at all. If a client complains, or an examiner asks for the correspondence file, the AI-assisted draft is often just missing.
+The second risk gets missed more often. A client email is a business communication. FINRA member firms have to retain and supervise those communications the same way they retain any other correspondence about a client's account, and RIAs carry a parallel recordkeeping duty under the Investment Advisers Act. A conversation that happens inside a personal ChatGPT account usually isn't captured by the firm's archiving system at all. Regulators have already spent the last few years fining firms over messaging apps employees used without telling compliance, and an AI chat tool used the same way is shaping up to be the next version of that same problem. If a client complains, or an examiner asks for the correspondence file, the AI-assisted draft is often just missing.
 
-The same exposure covers more than typed text, too. Uploading a PDF statement, a screenshot of a client's account dashboard, or a scanned form into ChatGPT to summarize it sends the entire document to the vendor's servers, not just the sentence you needed answered.
+The same exposure covers more than typed text, too. Uploading a PDF statement, a screenshot of a client's account dashboard, or a scanned form into ChatGPT to summarize it sends the entire document to the vendor's servers, not just the sentence you needed answered. A one-line question can turn into a full-document upload without anyone deciding that on purpose.
 
 ## What Reg S-P, the SEC, and FINRA actually require
 
@@ -458,32 +610,53 @@ Four separate pieces of the regulatory picture apply here, and the fourth explai
 
 ### The amended Reg S-P safeguards rule
 
-The SEC adopted amendments to Regulation S-P in May 2024, extending the safeguards and disposal rules that used to apply mainly to broker-dealers to registered investment advisers, investment companies, and transfer agents as well. Larger firms had to comply by December 3, 2025, and the deadline for smaller advisory firms landed June 3, 2026, which means every RIA is now inside the rule regardless of size. Covered firms need a written incident response program, a documented process for reviewing the third-party vendors that touch customer information, and a notification clock. Firms generally have to tell affected individuals about a breach as soon as practical, and within 30 days once they learn sensitive customer information was exposed. The disposal side of the same rule matters just as much. Firms have to dispose of customer information securely once it's no longer needed, and that duty doesn't disappear just because a copy sits on a vendor's server instead of the firm's own drive. An AI vendor that receives client data now falls inside that vendor review.
+The SEC adopted amendments to Regulation S-P in May 2024, extending the safeguards and disposal rules that used to apply mainly to broker-dealers to registered investment advisers, investment companies, and transfer agents as well. Larger firms had to comply by December 3, 2025, and the deadline for smaller advisory firms landed June 3, 2026, which means every RIA is now inside the rule regardless of size. Covered firms need a written incident response program, a documented process for reviewing the third-party vendors that touch customer information, and a notification clock. Firms generally have to tell affected individuals about a breach as soon as practical, and within 30 days once they learn sensitive customer information was exposed. The disposal side of the same rule matters just as much. Firms have to dispose of customer information securely once it's no longer needed, and that duty doesn't disappear just because a copy sits on a vendor's server instead of the firm's own drive. An AI vendor that receives client data is the kind of service provider that review was built for, and whether a firm's current AI use fits its own vendor-review process is a question compliance officers are now being asked to answer.
 
 ### The SEC's exam priorities for fiscal year 2026
 
-The SEC's Division of Examinations released its 2026 priorities in November 2025, and artificial intelligence made the list as an area of increased focus. Examiners are checking whether a firm's actual use of AI matches what it discloses to clients and regulators, reviewing the security controls firms use to manage AI-related risk, and running sweep exams of firms most likely to have adopted AI early, including robo-advisers and algorithmic trading funds. The priorities also expect firms to have an AI policy in their compliance manual, whether that's a standalone document or a section added to an existing one.
+The SEC's Division of Examinations released its 2026 priorities in November 2025, and artificial intelligence made the list as an area of increased focus. Examiners are checking whether a firm's actual use of AI matches what it discloses to clients and regulators, reviewing the security controls firms use to manage AI-related risk, and running sweep exams of firms most likely to have adopted AI early, including robo-advisers and algorithmic trading funds. The priorities also expect firms to have an AI policy in their compliance manual, whether that's a standalone document or a section added to an existing one. A firm whose advisors picked up ChatGPT or Claude on their own, with nothing written down about it, is a plausible finding in exactly the kind of review the SEC has said it plans to run.
 
 ### FINRA's 2026 regulatory oversight report
 
-FINRA published its 2026 Annual Regulatory Oversight Report in December 2025 with a dedicated section on generative AI for the first time. The report expects member firms to assess their regulatory obligations before deploying a GenAI tool, build a governance framework around how it gets supervised, and test for hallucinations and bias rather than trust the output. The most common use FINRA observed among member firms was summarizing documents and pulling information out of large volumes of text, close to what an advisor is doing when they paste a client email into ChatGPT to redraft it.
+FINRA published its 2026 Annual Regulatory Oversight Report in December 2025 with a dedicated section on generative AI for the first time. The report expects member firms to assess their regulatory obligations before deploying a GenAI tool, build a governance framework around how it gets supervised, and test for hallucinations and bias rather than trust the output. The most common use FINRA observed among member firms was summarizing documents and pulling information out of large volumes of text, which is close to what an advisor is doing when they paste a client email into ChatGPT to redraft it. The report treats that use case as one to govern, not one to ignore.
 
 ### The AI-washing enforcement actions, and why there's no "SEC-approved AI"
 
-In March 2024 the SEC fined two investment advisers, Delphia and Global Predictions, a combined $400,000, $225,000 from Delphia and $175,000 from Global Predictions, for overstating the role artificial intelligence played in how they managed money, the industry's first enforcement action for what regulators now call AI-washing. No AI vendor, not ChatGPT's maker, not Claude's maker, not Briefly, carries an SEC seal of approval, because that seal doesn't exist.
+In March 2024 the SEC fined two investment advisers, Delphia and Global Predictions, a combined $400,000, $225,000 from Delphia and $175,000 from Global Predictions, for overstating the role artificial intelligence played in how they managed money. It was the industry's first enforcement action for what regulators now call AI-washing. The lesson outlasts those two firms. No AI vendor, not ChatGPT's maker, not Claude's maker, not Briefly, carries an SEC seal of approval, because that seal doesn't exist. Any product marketed as SEC-compliant AI or SEC-approved AI is making a claim the SEC has already shown it will investigate and fine.
 
 Put together, these four things point to the same short list of questions firms are working through with their compliance officers. Which AI tools are advisors actually using, beyond the ones the firm officially licenses? Does an AI vendor that receives client data get the same review as any other vendor? Does a written policy name the approved tools and the boundaries around them? And does a vendor's compliance-sounding language hold up against the actual rule text?
 
-## Six questions worth putting to any AI vendor
+### Six questions worth putting to any AI vendor
 
-- Where do client files or details go once the tool processes them? The disposal rule under Reg S-P still applies even when a copy sits on a vendor's server instead of your own drive.
-- Whose agreement governs the processing, a business contract or a personal consumer account? A real vendor review needs a data processing agreement on file, not a terms-of-service click.
-- Does the vendor train future models on your conversations, and can that be turned off? Free and Plus-tier defaults can differ from what a business plan commits to in writing.
-- What does the vendor keep after you delete a conversation or opt out of training? The safeguards rule's disposal duty means your firm needs to know what a vendor holds onto, not just what it promises to delete.
-- Is there a written incident-response commitment behind this vendor relationship? The amended Reg S-P rule requires a written incident response program and a notification clock, not an assumption that the vendor has one.
-- Can your firm archive this tool's conversations the way it archives other client communications? FINRA's books-and-records duty covers an AI-assisted client conversation the same as any other correspondence.
+Ask the vendor
 
-The checklist above works for any AI vendor your firm is weighing. See how Briefly answers these questions on the security page, since that's the one vendor Briefly can speak to firsthand.
+What the rule requires
+
+Where do client files or details go once the tool processes them?
+
+The disposal rule under Reg S-P still applies even when a copy sits on a vendor's server instead of your own drive.
+
+Whose agreement governs the processing, a business contract or a personal consumer account?
+
+The amended rule calls for documented oversight of service providers, and a data processing agreement is what that file usually holds.
+
+Does the vendor train future models on your conversations, and can that be turned off?
+
+Free and Plus-tier defaults can differ from what a business plan commits to in writing.
+
+What does the vendor keep after you delete a conversation or opt out of training?
+
+The safeguards rule's disposal duty turns on what a vendor actually holds onto, not just what it promises to delete.
+
+Is there a written incident-response commitment behind this vendor relationship?
+
+The amended Reg S-P rule requires a written incident response program and a notification clock, not an assumption that the vendor has one.
+
+Can your firm archive this tool's conversations the way it archives other client communications?
+
+FINRA's books-and-records rules cover business correspondence broadly, and firms are asking whether AI-assisted conversations fall inside that.
+
+The checklist above works for any AI vendor your firm is weighing. See how Briefly answers these questions, since that's the one vendor we can speak to firsthand. Prefer to talk it through instead? Book a demo.
 
 ## What about Claude?
 
@@ -493,7 +666,7 @@ On the business side, Anthropic's commercial terms state it plainly. Anthropic m
 
 Personal accounts on the Free, Pro, or Max plan work differently. Since Anthropic's August 2025 consumer terms change, those conversations train future models unless the user turns training off in privacy settings, and conversations used for training are kept for up to five years. Anthropic's July 2026 privacy policy update added a detail worth knowing. Even with training turned off, a conversation that Anthropic's automated systems flag for safety review can still be used for model improvement, and flagged content is retained for up to two years. The opt-out is real, and it has a ceiling.
 
-The practical starting point is which plan you're on. Many firms keep client work on a business plan, where the no-training commitment is contractual and the retention terms are written down. Either way, the Reg S-P vendor-oversight question from the last section still applies, because Anthropic processes whatever enters the conversation, training or not.
+The practical starting point is which plan you're on. Many firms keep client work on a business plan, where the no-training commitment is contractual and the retention terms are written down, and an advisor on a personal account can at least turn training off in settings and read what that setting does and does not cover. Either way, the Reg S-P vendor-oversight question from the last section still applies, because Anthropic processes whatever enters the conversation, training or not.
 
 Claude for Work and Claude Enterprise also add administrative controls Anthropic markets toward regulated industries, including configurable data retention windows and activity logs an admin can review. None of that is a compliance certification by itself. It's infrastructure a firm's compliance program still has to evaluate, document, and monitor, the same as it would for any other vendor with access to anything client-related.
 
@@ -501,89 +674,91 @@ A solo advisor paying for Claude Pro out of pocket is on exactly the plan that t
 
 ## What advisors use instead
 
-Advisors who want the research and drafting benefit of a large language model without creating a new compliance exposure are moving toward a structure with a vendor review behind it. Broadly, advisors evaluating AI tools are choosing between three structures. The first is a consumer AI tool used directly. The second is a hosted private AI platform, where the vendor runs the environment under a contract the firm has reviewed, so the same vendor-oversight and breach-notification questions apply, with better paperwork behind them. The third keeps client files on the advisor's own computer and has the AI read them there.
+Advisors who want the research and drafting benefit of a large language model without a new compliance exposure are moving toward one vendor their firm has reviewed, in place of a personal chat window each advisor opened on their own. The model underneath can be similar. What changes is who signed the agreement, where the client data sits, and whether a compliance officer can see the data path written down.
 
-**The common path.**
+Broadly, advisors evaluating AI tools are choosing between three structures. The first is a consumer AI tool used directly, the path on the left below. The second is a general business AI plan the firm licenses, which settles the training question but leaves client documents in whatever chats and folders advisors paste them into. The third is a purpose-built advisor platform from a single vendor the firm reviews once, with client data held in a private environment set up for that firm. The diagram compares the first structure with the third, since that is the comparison advisors ask about most.
 
-### Cloud AI tools
+### Personal chat window
 
-You paste a file, or type client details, into the chat.
+- You paste a file, or type client details, into the chat
 
-The text travels to the vendor's servers.
+- The text travels to the vendor's servers
 
-The vendor's own policy decides what happens to it next.
+- The vendor's own policy decides what happens to it next
 
-From a regulator's view, it's now an undocumented service provider holding your client's data.
+- From a regulator's view, it's now an undocumented service provider holding your client's data
 
-**What Briefly does instead.**
+### One vendor your firm reviewed
 
-### The Briefly web app
+- Advisors sign in to Briefly in a browser and link Salesforce and Outlook in a few minutes
 
-Your firm signs in from a browser.
+- Client data stays in a private environment for your firm on AWS
 
-Your client data stays in a private environment for your firm on AWS.
+- The AI models that read it run on zero-retention terms and never train on it
 
-The AI models that read it run on zero-retention terms and never train on it.
+- Nothing goes into Salesforce until an advisor approves it, and the advisor makes every decision
 
-Nothing goes into Salesforce until an advisor approves it.
+The left side is what happens with a consumer AI tool used directly. The right side is the same kind of work run through a single vendor the firm has reviewed, with the data path written down.
 
-The left side is what happens with a consumer AI tool used directly. The right side is what happens with AI software for wealth advisors that your firm has reviewed as a vendor.
+Briefly is built around the right-hand path. It's AI software that a firm signs into from a browser. Advisors sign in, link Salesforce and Outlook, and it keeps a current picture of each client, with every line linked back to its source. Advisors use it for the brief before a meeting, the follow-up after, and a review of a prospect's statements before the first call. Briefly makes suggestions for the advisor to review, and the advisor makes every decision and every recommendation. Briefly is advisory-workflow software only and never touches accounts, trading, or custody.
 
-Briefly is a web app advisors sign into, with Salesforce and Outlook linked in a few minutes. It makes suggestions for the advisor to review, and the advisor makes every decision and every recommendation. Briefly is advisory-workflow software only, and it never touches accounts, trading, or custody. For teams that already work in Claude Desktop, Briefly also comes as a connector where client files stay in a folder on the advisor's computer.
+That's why the Reg S-P questions from earlier on this page get shorter. Your compliance officer reviews one vendor, and the security page lays out the data path. Client data stays in a private environment for your firm on AWS, the AI models that read it run on zero-retention terms and never train on it, and nothing goes into Salesforce until an advisor approves it. Your firm has ninety days after leaving to export its files in a standard format, and after that window we delete them. Whether the whole setup fits your compliance program is still your compliance officer's call.
 
-That's why the Reg S-P questions from earlier in this page narrow to a vendor review your firm can document. Briefly is a service provider that holds client information for your firm, so your firm reviews it like any other, and the security page lays out the environment, the model terms, and the ninety-day export window. Your firm also has ninety days after leaving to export its files in a standard format, and after that window we delete them.
-
-This page covers the most common paths. For a full comparison of what Claude can and can't see out of the box, and how advisors are giving it secure access to client files, see Claude for financial advisors.
+Teams that already work in Claude Desktop can also use Briefly as a connector for Claude, and the compare page explains how the options differ. For a fuller look at what Claude can and can't see out of the box, see Claude for financial advisors.
 
 ## Frequently asked questions
 
-Q: Can financial advisors put client data into ChatGPT?
+### Can financial advisors put client data into ChatGPT?
 
 Typing a client's name, account number, or portfolio detail into ChatGPT sends that data to OpenAI's servers under a consumer agreement the firm never reviewed. The amended Reg S-P rule requires firms to oversee the service providers that handle customer information, and few firms have any oversight arrangement with OpenAI on file.
 
-Q: Is ChatGPT compliant with SEC and FINRA rules for financial advisors?
+### What are the main compliance issues with ChatGPT for financial advisors?
+
+Three come up most. Client data leaves your firm for OpenAI's servers, and consumer plans may train on it unless that's turned off. Your firm still has to review OpenAI as a vendor under Reg S-P. And AI-assisted client messages still need to be saved in your firm's archive.
+
+### Is ChatGPT compliant with SEC and FINRA rules for financial advisors?
 
 ChatGPT itself isn't approved or rejected by the SEC or FINRA, and how an advisor uses it is what compliance programs look at. Pasting client information into the consumer chat window raises Reg S-P and recordkeeping questions firms are bringing to their compliance officers. General research or drafting with no client specifics raises far fewer of them.
 
-Q: Does Regulation S-P apply to AI tools advisors use with client data?
+### Does Regulation S-P apply to AI tools advisors use with client data?
 
 The amended Reg S-P safeguards rule, in force for all RIAs since June 3, 2026, requires firms to oversee the third-party service providers that touch customer information, and an AI vendor receiving client data matches the kind of service provider the rule describes. The rule also calls for a written incident response program and a documented vendor review process.
 
-Q: Can financial advisors use Claude for client work?
+### Can financial advisors use Claude for client work?
 
 Yes, and the plan is what matters. Claude for Work, Enterprise, and API accounts fall under Anthropic's commercial terms, which state that Anthropic may not train models on customer content. Personal Free, Pro, and Max accounts train on conversations unless the user opts out, and safety-flagged chats can be used even after opting out. Many firms keep client work on a business plan for that reason.
 
-Q: Does my firm need a written policy on AI tools like ChatGPT and Claude?
+### Does my firm need a written policy on AI tools like ChatGPT and Claude?
 
 Many firms are writing one now. FINRA's 2026 oversight report says firms should assess and supervise their use of generative AI, and the SEC's 2026 exam priorities look at whether a firm's actual AI use matches what it discloses. Both reviews get easier to answer with a written policy naming which tools are approved, and what yours should say is a question for your compliance officer.
 
-Q: Do advisors need to archive AI chat conversations under FINRA rules?
+### Do advisors need to archive AI chat conversations under FINRA rules?
 
-FINRA's books-and-records rules cover business correspondence broadly, and firms are asking their compliance officers whether an AI chat that drafts a client email or discusses an account functions as business correspondence under them. Most consumer AI chat tools were not built with archiving in mind.
+FINRA's books-and-records rules cover business correspondence broadly, and firms are asking their compliance officers whether an AI chat that drafts a client email or discusses an account functions as business correspondence under them. Most consumer AI chat tools were not built with archiving in mind, which is part of the gap compliance teams are mapping.
 
-Q: Is there an SEC-approved AI tool for financial advisors?
+### Is there an SEC-approved AI tool for financial advisors?
 
 No, and no vendor can honestly claim that certification exists. The SEC fined two investment advisers, Delphia and Global Predictions, a combined $400,000 in 2024 for overstating their AI capabilities to clients. The lesson for advisors evaluating any AI tool, including Briefly, is to verify specific claims rather than trust a compliance label.
 
-Q: What's the safest way for advisors to use AI with client information?
+### What's the safest way for advisors to use AI with client information?
 
-Use a vendor your firm has reviewed under written terms, with client data kept in a private environment and models that never train on it. Briefly, AI software for wealth advisors, is built that way. Your client data stays in a private environment for your firm on AWS, the AI models that read it run on zero-retention terms, and nothing goes into Salesforce until an advisor approves it. The advisor makes every decision and every recommendation.
+Use one vendor your firm has reviewed instead of a personal chat window, with the data path written down. Briefly, AI software for wealth advisors, works that way. Your client data stays in a private environment for your firm on AWS, the AI models that read it run on zero-retention terms and never train on it, and nothing goes into Salesforce until an advisor approves it. The advisor makes every decision and every recommendation, and whether the setup fits your compliance program is your compliance officer's call.
 
 ## Sources
 
-SEC Press Release 2024-58, "SEC Adopts Rule Amendments to Regulation S-P to Enhance Protection of Customer Information" (May 16, 2024).
+- SEC Press Release 2024-58, "SEC Adopts Rule Amendments to Regulation S-P to Enhance Protection of Customer Information" (May 16, 2024)
 
-SEC, Small Entity Compliance Guide, Regulation S-P.
+- SEC, Small Entity Compliance Guide, Regulation S-P
 
-SEC Division of Examinations, 2026 Examination Priorities (November 17, 2025).
+- SEC Division of Examinations, 2026 Examination Priorities (November 17, 2025)
 
-FINRA, 2026 Annual Regulatory Oversight Report (December 9, 2025).
+- FINRA, 2026 Annual Regulatory Oversight Report (December 9, 2025)
 
-SEC Press Release 2024-36, "SEC Charges Two Investment Advisers with Making False and Misleading Statements About Their Use of Artificial Intelligence" (March 18, 2024).
+- SEC Press Release 2024-36, "SEC Charges Two Investment Advisers with Making False and Misleading Statements About Their Use of Artificial Intelligence" (March 18, 2024)
 
-OpenAI, Data Controls FAQ.
+- OpenAI, Data Controls FAQ
 
-Anthropic, Consumer Terms of Service.
+- Anthropic, Consumer Terms of Service
 
 None of this is legal advice. Regulations change, and your firm's specific obligations depend on facts a general article can't know. Talk with your compliance officer or securities counsel before changing how your firm uses ChatGPT, Claude, or any other AI tool.
 
@@ -593,262 +768,1420 @@ Founder of Briefly. Before Briefly, he worked as a private wealth analyst on a t
 
 ## See how Briefly handles client data.
 
-Briefly is a web app advisors sign into, with client data in a private environment and AI models on zero-retention terms. Book a demo to see it.
-
+Briefly is a web app your firm signs into. Client data stays in a private environment for your firm, and an advisor approves everything before it reaches Salesforce.
 
 ---
-# Claude for Financial Advisors | Briefly
+# Claude for Financial Advisors: Cost, Schwab and Connectors
 Source: https://www.brieflywealth.com/claude-for-financial-advisors
 ---
 
-**Claude for Financial Advisors**
+A disclosure before we get into it. Briefly is AI software for wealth advisors, and it also comes as a connector for Claude, so we're not a neutral party on this topic. Everything below is written to hold up whether or not you ever use Briefly, and the comparison further down scores our own product the same way it scores everyone else's.
 
-# What Claude can do for financial advisors, and what it still can't see.
+## How much does Claude for Financial Advisors cost?
 
-By Connor Florczyk. Published July 23, 2026. Last verified August 5, 2026.
+The plugin itself has no separate price. You pay for the Claude plan it runs on. Anthropic says the plugin works on paid Claude plans and recommends Enterprise for registered investment advisers, because only Enterprise includes audit logs. Its install page describes the Cowork route as needing an Enterprise license.
 
-A plain look at what Claude handles out of the box, why your client files aren't part of that by default, and four ways to close the gap, ranked by where your data actually ends up.
+- Enterprise costs $20 per seat per month, billed annually, with a 20 seat minimum. Usage is billed on top at API rates, so the final bill depends on how much your team uses it.
 
-A disclosure before this gets into it. Briefly makes AI software for wealth advisors and also offers a connector for Claude, so this page isn't a neutral party on this topic. Everything below is written to hold up whether or not you ever use Briefly, and the comparison further down scores Briefly's own product the same way it scores everyone else's.
+- Team costs $20 per seat per month billed annually, or $25 billed monthly, with pooled usage credits included.
+
+- Pro costs $17 per month billed annually, or $20 billed monthly. Max starts at $100 per month.
+
+Source: Anthropic's pricing page and the Claude for Financial Advisors page, last checked December 4, 2026. Connectors from other companies may carry their own fees, so ask each vendor.
+
+## Does Claude for Financial Advisors connect to Schwab?
+
+Yes. Charles Schwab is one of the launch connectors. Anthropic's announcement says it connects Claude to Schwab Advisor Services custodial data, including balances, positions, transactions, cost basis, alerts and money-movement status. An advisor can use it to review a client, find clients who need attention and prepare for a review.
+
+Your firm still has to be set up with Schwab Advisor Services, and Claude only sees what your own access allows. Last checked December 4, 2026.
+
+## Which connectors does Claude for Financial Advisors have?
+
+Anthropic lists these partner connectors on its launch page. Advisors pick which ones to turn on during setup.
+
+- Custodians and portfolio systems include Charles Schwab, Orion, Addepar, Envestnet and SS&C Black Diamond.
+
+- Asset managers include BlackRock, Vanguard, Franklin Templeton, Invesco, J.P. Morgan Asset Management and iCapital.
+
+- Planning, CRM and other tools include Wealthbox, Wealth.com, Zocks, Jump, Conquest Planning, Nevis, FINNY and Flourish.
+
+- Data and research include FactSet, MSCI, CAIS, S&P Global and Morningstar.
+
+- Everyday tools include Microsoft 365, Salesforce, DocuSign and Box.
+
+Source: Anthropic, last checked December 4, 2026. Availability varies by partner. For how connectors work, see Claude connectors in plain English below, and for other tools in this space see AI assistants for financial advisors and the best AI tools for financial advisors. If you only want to start with prompts, try these prompts for financial advisors.
 
 ## Why this question keeps coming up
 
-Anthropic has been shipping finance-focused features on a fast clock, close to every ten weeks, and wealth firms keep getting pulled into the update cycle whether they asked for it or not. A sourced version of that timeline:
+Anthropic has shipped a finance release every few months since July 2025, and wealth firms keep getting pulled into the update cycle whether they asked for it or not. Here's a sourced version of that timeline.
 
-July 15, 2025. Anthropic launches Claude for Financial Services, with data connections to providers including S&P Global, Morningstar, and FactSet.
+- July 15, 2025 Anthropic launches Claude for Financial Services, with data connections to providers including S&P Global, Morningstar, and FactSet.
 
-October 27, 2025. Anthropic adds a Claude for Excel plugin and new data connectors, including Moody's, aimed at teams that live in spreadsheets.
+- October 27, 2025 Anthropic adds a Claude for Excel plugin and new data connectors, including Moody's, aimed at teams that live in spreadsheets.
 
-February 24, 2026. LPL Financial expands its partnership with Anthropic, bringing Claude to LPL's network of more than 30,000 affiliated advisors.
+- February 24, 2026 LPL Financial expands its partnership with Anthropic, bringing Claude to LPL's network of more than 30,000 affiliated advisors.
 
-May 5, 2026. Anthropic ships ten ready-to-use agent templates for financial services plus full Microsoft 365 integration, adding still more data partners.
+- May 5, 2026 Anthropic ships ten ready-to-use agent templates for financial services plus full Microsoft 365 integration, adding still more data partners.
 
-None of these releases close the client-file gap on their own. They put Claude in front of institutions and large broker-dealer networks like LPL's rather than in front of a solo advisor's desktop, which is exactly why the access methods further down this page exist.
+- September 14, 2026 Anthropic releases Claude for Financial Advisors, a plugin with eight workflow skills and connectors to BlackRock, Charles Schwab, Addepar, Envestnet, iCapital, Orion, Wealthbox, Wealth.com and Zocks.
 
-## What Claude can already do for an advisor
+Earlier releases were aimed at institutions and big broker-dealer networks like LPL's. Anthropic describes the September plugin as configured "for an independent practice," and its connectors reach client data in the systems a firm already runs.
 
-Sign up for Claude and you get a capable general-purpose model with no advisor-specific features and no memory of your book of business. Inside that plain account, it's still useful for a lot of the writing and thinking work that fills an advisor's week.
+## What the advisor plugin does
 
-Drafting client emails, letters, and meeting follow-ups from notes you type or paste in.
+The plugin comes in two parts. Connectors let Claude read from the custodians, asset managers and wealth platforms a firm uses, and skills turn what Claude reads into a specific piece of work. Anthropic lists eight skills.
 
-Summarizing a document you upload for that conversation, a fund prospectus or a financial plan.
+- Pre-meeting prep, which pulls the connected systems into one brief for the advisor to review.
 
-Explaining a tax, estate, or planning concept in language you can hand to a client.
+- Post-meeting notes and follow-up, which turns a transcript into a client summary, a recap email and CRM tasks.
 
-Checking the math on a projection or comparing two scenarios you describe.
+- Portfolio rebalance review.
 
-Drafting notes ahead of a client meeting, if you paste the relevant background in yourself.
+- Prospect intake.
 
-Brainstorming language for compliance-reviewed marketing copy or a client newsletter.
+- Advisor onboarding.
 
-All of it works from what you type or paste into that one conversation. None of it involves Claude reaching out to your computer, your CRM, or your inbox unless you set that up separately.
+- An estate and tax brief.
 
-## What Claude can't see, and why most comparisons skip it
+- An alternative investments brief.
 
-Every new Claude conversation starts with nothing. No memory of a client from last week's chat, no access to the CRM record, no read on the plan you built in March. Claude only knows what you put in front of it, unless you've connected an outside source.
+- A compliance and AI policy workflow that helps a firm document its use of AI under SEC rules.
 
-Most articles that compare Claude to other AI tools stop at capability, what it can write, summarize, or calculate, and skip the harder question of what it can reach. That's the decision an advisor actually has to make. Not whether Claude is smart enough, but how, and whether, to let it near client records at all.
+Each advisor picks which connectors to turn on during a guided setup. Claude stages CRM updates and client emails for the advisor to review and approve. Anthropic recommends its Enterprise plan for registered investment advisers, because it includes the audit logs that support recordkeeping, and Enterprise costs $20 per seat per month plus usage billed at API rates.
+
+Without the plugin, a plain Claude account still handles everyday writing, like a client email drafted from your notes or a tax concept explained in words a client can follow.
+
+## What can't Claude do for advisors?
+
+Claude with the plugin covers a lot of the work around a meeting. Based on Anthropic's pages, these are the gaps, last checked December 4, 2026.
+
+- It records only Google Meet calls, and that recording is in beta. Other meetings need a pasted transcript or notes.
+
+- It does not keep records for you. Enterprise audit logs support your recordkeeping, but Claude is not a compliance archive.
+
+- It does not open accounts or fill in account forms.
+
+- It does not send stock alerts or required withdrawal (RMD) alerts across your book.
+
+- It holds every CRM update and client email for your approval. That is a safeguard, and it also means an advisor reviews each one.
+
+## How Briefly works with Claude
+
+Briefly runs as a Claude add-on (a Claude connector), so an advisor can ask Claude about a client and get Briefly's answer, with a source on every line. It adds what Claude does not cover, which is stock and required withdrawal alerts and a full client picture. Anthropic's pages do not describe a client record that the whole firm keeps and corrects together.
+
+Briefly keeps a current picture of each client from statements, inboxes, meeting notes and Salesforce. When one advisor corrects a fact, the whole team's next brief follows the fix. Briefly reviews the whole book on a schedule and flags idle cash and money movement from Orion, and each client's brief is ready before the meeting without anyone asking.
+
+For firms that want to stay in Claude, Briefly also comes as a Claude connector for $100 per seat per month, and the compare page shows how it differs from the web app. The assistants comparison shows how it stacks up against Jump, Zocks and Hazel.
 
 ## Claude connectors, in plain English
 
-Claude can read from and act on other pieces of software through something called a connector, a small program that tells Claude how to talk to a particular system, whether that's Google Drive, a CRM, or a program running on your own computer. Most connectors, including the one Briefly offers, are built on the same open standard for how a model talks to outside tools and data. What matters is where the other end of the connector lives, on a vendor's server somewhere, or on your own machine.
+Claude can read from and act on other pieces of software through something called a connector, a small program that tells Claude how to talk to a particular system, whether that's Google Drive, a CRM, or a program running on your own computer. Most connectors, including the one Briefly offers, are built on the same open standard for how a model talks to outside tools and data. You don't need to understand that standard any more than you need to understand how the postal system routes mail to use your mailbox. What matters is where the other end of the connector lives, on a vendor's server somewhere, or on your own machine.
 
-## ChatGPT, Claude, and Briefly
+## Claude vs ChatGPT for financial advisors
 
-Here's what that looks like in practice. ChatGPT and Claude as they ship, next to Briefly, the web app advisors sign into. Briefly also comes as a connector for Claude Desktop, noted where it differs.
+ChatGPT on a business plan and Claude with the advisor plugin, next to the Briefly web app. Claude facts come from Anthropic's pages, last checked December 4, 2026. ChatGPT facts come from OpenAI's pages, last checked October 2026. For ready-made prompts, see ChatGPT prompts for financial advisors.
 
-Data access
+Feature
 
-Whatever you paste into the chat, plus files you upload for that one session, on ChatGPT.
+ChatGPTBusiness plans
 
-Whatever you paste into the chat, plus any connected apps you've approved, like Drive or Gmail, on Claude.
+ClaudeWith the advisor plugin
 
-With Briefly, Salesforce and Outlook connected during setup, plus the documents your firm already has. With the connector, the folder you point Briefly at on your computer.
+BrieflyWeb app
 
-Remembers the client between sessions
+Connects to Salesforce and Outlook
 
-Partly, on ChatGPT. Its memory can carry details between chats, but it lives in one person's account, with nothing your firm can review or cite.
+PartlyOutlook on paid plans. Salesforce needs Salesforce's Agentforce add-on.
 
-No, not on its own, on Claude. You'd need to paste the background in again or keep a connector active.
+YesPlus Orion, Schwab, Wealthbox and more.
 
-Yes, with Briefly. It keeps a current picture of each client with every line linked to its source, so the next brief or follow-up starts from the same record for every advisor.
+YesAdvisors link both in a few minutes.
 
-Where data lives
+Built for advisor work
 
-On OpenAI's servers for that conversation, and potentially longer depending on your plan and settings, on ChatGPT.
+No or not describedA general assistant.
 
-With whichever vendor hosts the connector, Google or Microsoft in most cases, plus Anthropic's infrastructure while it's serving the connection, on Claude.
+YesEight advisor skills, from meeting prep to follow-up.
 
-With Briefly, in a private environment for your firm on AWS, read by AI models on zero-retention terms that never train on it. With the connector, in the folder you chose on your computer.
+YesBriefs, agendas, follow-ups, market briefs and prospect analyses.
 
-Compliance posture
+Shows where each answer came from
 
-You're relying on OpenAI's data policies and your own recordkeeping on ChatGPT. No features built for advisor compliance.
+PartlyCites connected apps on business plans.
 
-You're relying on Anthropic's data policies on Claude. Business plans are barred from training on your content by contract, and the recordkeeping question is still yours to answer.
+PartlyCites sources in meeting prep.
 
-With Briefly, nothing goes into Salesforce until an advisor approves it, and the advisor makes every decision and every recommendation. See the security page for the full accounting.
+YesEvery line links to its source.
 
-Setup effort
+One client record the whole firm shares
 
-None on ChatGPT. Sign up and start typing.
+No or not describedMemory stays in one person's account.
 
-Low on Claude. Sign up, connect an app or two if you want to.
+No or not describedNot described on Anthropic's pages.
 
-With Briefly, you sign in and link Salesforce and Outlook. With the connector, one download, pick a folder, sign in.
+YesEvery advisor works from the same record, and corrections stick.
 
-ChatGPT still wins in a few places worth naming honestly. It plugs into more outside tools today, its Code Interpreter is genuinely useful for one-off spreadsheet math, and most staff have already used it at home, so training time is close to zero. If those three things matter more to your firm than where client data ends up, that's a reasonable call.
+Alerts across the whole book
+
+No or not describedNot described on OpenAI's pages.
+
+PartlyCash drag one household at a time.
+
+YesIdle cash and money on the move, once Orion is linked.
+
+CRM updates wait for advisor approval
+
+YesStaged for the advisor to approve.
+
+YesNothing reaches Salesforce until an advisor approves it.
+
+Doesn't train on client data
+
+YesBusiness plans don't train on it by default.
+
+YesCommercial plans don't train on it by default.
+
+YesThe AI models run on zero-retention terms.
+
+Ready in minutes
+
+YesSign up and start typing.
+
+PartlyAnthropic recommends Enterprise, then a guided setup.
+
+YesSign in from a browser and link your accounts.
+
+The compliance page covers how Briefly handles client data in full.
+
+ChatGPT still wins in a few places worth naming honestly. It plugs into more outside tools today, its Code Interpreter is genuinely useful for one-off spreadsheet math, and most of your staff have already used it at home, so training time is close to zero. If those three things matter more to your firm than where client files end up, that's a reasonable call.
 
 ## How to give Claude access to client files securely
 
 There are four common ways advisors connect Claude to something resembling client information, and they aren't equally safe. The list below is ranked from the least contained to the most.
 
-### Pasting into the chat
+- Pasting into the chat You copy a client's situation, notes, or numbers directly into the conversation. It's the fastest way to get an answer, and also the method with the least oversight. That text becomes part of the conversation on Anthropic's servers, and depending on your plan, may be used to improve their models. Fine for a hypothetical or an already de-identified question. Risky for anything a client would recognize as their own.
 
-You copy a client's situation, notes, or numbers directly into the conversation. It's the fastest way to get an answer, and also the method with the least oversight. That text becomes part of the conversation on Anthropic's servers, and depending on your plan, may be used to improve their models. Fine for a hypothetical or an already de-identified question. Risky for anything a client would recognize as their own.
+- Claude's built-in connectors Claude Desktop has a menu of connectors to apps you probably already use, Google Drive and Gmail among them. Anthropic's own infrastructure handles the connection, so your files stay wherever Google or Microsoft already stores them, but Claude, and by extension Anthropic, reads them during the conversation. No extra install, and one more company sitting in the data path.
 
-### Claude's built-in connectors
+- A vendor's own connector Some financial software companies run their own connector into Claude the same way Anthropic does. In practice, this usually means the vendor holds a copy of your client data on their own servers so the connector has something to serve up when Claude asks for it. You're now trusting that company's security and retention practices on top of Anthropic's. Our compliance page goes deeper on the vendor-oversight questions a setup like this raises before you turn one on.
 
-Claude Desktop has a menu of connectors to apps you probably already use, Google Drive and Gmail among them. Anthropic's own infrastructure handles the connection, so your files stay wherever Google or Microsoft already stores them, but Claude, and by extension Anthropic, reads them during the conversation. No extra install, and one more company sitting in the data path.
-
-### A vendor's own connector
-
-Some financial software companies run their own connector into Claude the same way Anthropic does. In practice, this usually means the vendor holds a copy of your client data on their own servers so the connector has something to serve up when Claude asks for it. You're now trusting that company's security and retention practices on top of Anthropic's.
-
-### A local connector that reads files from your machine
-
-The connector runs on your own computer and reads files from a folder you choose. Claude asks it a question, the connector reads the answer off your machine's disk, and Anthropic processes what Claude reads under the firm's own Claude plan, the same model call every method on this list involves. The difference is storage, since this is the only one of the four where client files never end up copied onto a vendor's infrastructure, and it's the approach Briefly built its connector around. Client files never reach Briefly's servers. Only your sign-in, a seat check, de-identified preference rules, and a short usage record for each tool call do.
+- A local connector that reads files from your machine The connector runs on your own computer and reads files from a folder you choose. Claude asks it a question, the connector reads the answer off your machine's disk, and Anthropic processes what Claude reads under your firm's own Claude plan, the same model call every method on this list involves. The difference is storage, since client files never end up copied onto a vendor's infrastructure. The limit is that Claude only sees what sits in that folder, and the firm has no shared record of what it learned. Briefly also comes as a connector for Claude, and the compare page lists how it differs from the web app.
 
 ## What Claude handles well once it can see your files
 
-The five examples below show up every week once Claude can read a client's files instead of relying on whatever an advisor remembered to type in. Each one assumes a local connector that reads whatever sits in the folder you point it at and cites the specific file behind every number.
+The five examples below show up every week once an AI tool can read a client's files instead of relying on whatever an advisor remembered to type in. Each one assumes the tool cites the specific document behind every number, rather than giving a generic answer about what a typical client's situation looks like. Ask Claude for a client's current allocation and it can either guess from general knowledge of how portfolios tend to look, or read the actual statement in front of it and say which document the number came from. Everything below assumes the second version.
 
 ### Meeting prep from a folder of statements
 
-Drop the last two or three custodian statements for a client into an intake folder and ask for a meeting brief. Claude reads each PDF, pulls the account values, contribution or withdrawal activity, and anything that changed since the last statement, then writes a short brief with every number cited back to the specific statement it came from. An advisor meeting a client Tuesday can drop Friday's statements in over the weekend and have a brief waiting Monday morning.
+Drop the last two or three custodian statements for a client into an intake folder and ask for a meeting brief. Claude reads each PDF, pulls the account values, contribution or withdrawal activity, and anything that changed since the last statement, then writes a short brief with every number cited back to the specific statement it came from. The advisor still reads it over before the meeting and fixes anything that looks off. An advisor meeting a client Tuesday can drop Friday's statements in over the weekend and have a brief waiting Monday morning. A brief that used to mean opening the CRM plus three or four PDF tabs turns into a file drop and one question.
 
 ### Drafting a client email from a plan document
 
-Point Claude at a financial plan already sitting in the folder and ask for a follow-up email explaining one recommendation in plain language, a Roth conversion amount, a new savings rate, a change to the glide path. Because it's reading the actual plan, the numbers in the draft match the document the client received.
+Point Claude at a financial plan already sitting in the folder and ask for a follow-up email explaining one recommendation in plain language, a Roth conversion amount, a new savings rate, a change to the glide path. Because it's reading the actual plan rather than guessing at what a typical plan recommends, the numbers in the draft match the document the client received. The advisor is editing a real first draft instead of staring at a blank compose window, and still runs it through the firm's normal compliance review before sending, the same as any other client communication.
 
 ### Summarizing a custodian PDF
 
-A forty-page brokerage statement is not something anyone wants to read cover to cover before a call. Ask Claude to summarize holdings, cash flows, and anything that changed since the prior statement, and it comes back with a short summary citing the source PDF next to each figure.
+A forty-page brokerage statement is not something anyone wants to read cover to cover before a call. Ask Claude to summarize holdings, cash flows, and anything that changed since the prior statement. It comes back with a short summary, for example that a client's equity allocation drifted three points higher after a rally and their cash position doubled after a required distribution, and cites the source PDF next to each figure so the advisor can click through and check any number against the original before repeating it to a client.
 
 ### Checking concentration across accounts
 
-A client holding the same stock in a taxable account, an IRA, and a 401(k) held away at a different custodian usually means opening three statements and adding the position up by hand. Claude can total that position across every statement on file and flag what share of the household's assets sit in one name, with the source statement cited for each account the number came from.
+A client holding the same stock in a taxable account, an IRA, and a 401(k) held away at a different custodian usually means opening three statements and adding the position up by hand. Claude can total that position across every statement on file and flag what share of the household's assets sit in one name, whether that's 12 percent or 40, with the source statement cited for each account the number came from, so the advisor isn't taking the total on faith.
 
 ### Quarterly review notes
 
-Ahead of a quarterly review, ask Claude to pull performance numbers, the notes from the last meeting, and any open follow-ups into one outline, with every figure in the outline traced back to the statement or note it came from.
+Ahead of a quarterly review, ask Claude to pull performance numbers, the notes from the last meeting, and any open follow-ups into one outline. It reads what's already sitting in the folder instead of the advisor reconstructing the quarter from memory or old email threads, so the advisor walks into the review already knowing what changed and why. Every figure in the outline traces back to the statement or note it came from.
 
-The mechanism is the same in every example above. The connector hands Claude the actual file, and every answer points back to the line the number came from, instead of a fluent-sounding paragraph nobody can trace to anything.
+The mechanism is the same in every example above. The tool reads the actual document, and every answer points back to the line the number came from, instead of a fluent-sounding paragraph nobody can trace to anything. Briefly's web app does this across the firm's records. It also writes the follow-up after each meeting, reviews a prospect's statements before the first call, and flags idle cash, drift and money movement across the book from Orion.
 
 ## Getting started
 
-Pick a Claude plan that matches how you'll use it. Anthropic's commercial terms bar training on customer content for Work, Enterprise, and API accounts, while personal plans train on conversations unless you opt out. Many firms keep client work on a business plan for that reason, and your compliance officer can weigh in on the right setup for yours.
+If you're picking this up for the first time, start simple and add access only as you need it.
 
-Start with pasting or a built-in connector for occasional use.
+- Pick a Claude plan that matches how you'll use it. Anthropic's commercial terms bar training on customer content for Work, Enterprise, and API accounts, while personal plans train on conversations unless you opt out. Many firms keep client work on a business plan for that reason, and Anthropic recommends Enterprise for the advisor plugin. Your compliance officer can weigh in on the right setup for yours.
 
-If you want Claude reading your files regularly, decide between a vendor's own connector and a local connector based on where you're comfortable having that data sit.
+- Start with pasting or a built-in connector for occasional use, methods one or two above.
 
-If a local connector is what you want, Briefly offers one for Claude Desktop that reads from a folder on your computer. Most firms will want more than a connector. Briefly's main product is a web app your firm signs into, set up with Salesforce and Outlook connected, with a current picture of each client, briefs before meetings, follow-ups after, and prospect analyses, at $150 per seat per month.
+- If you want Claude reading your files regularly, decide between a vendor's own connector and a local connector based on where you're comfortable having that data sit.
 
-Its agents can run on a schedule and email each finished report with a PDF attached, and it adds a market brief agent, a firm view built from your CIO's notes, and your firm's logo and two colors on every agent output. The compare page lists what each option includes.
+- If you would rather not assemble this yourself, Briefly is AI software for wealth advisors that your firm signs into from a browser. You sign in and link Salesforce and Outlook in a few minutes. See what Briefly does before deciding anything.
+
+Briefly also comes as a connector for Claude, for firms that want to work in Claude Desktop. The compare page lists what each option includes. The web app's agents can run on a schedule and email each finished report with a PDF attached, and it adds a market brief agent, a firm view built from your CIO's notes, and your firm's logo and two colors on every agent output.
 
 ## Frequently asked questions
 
-Q: Can I use Claude for financial advisor work today?
+### How much does Claude for Financial Advisors cost?
 
-Yes. Claude works like any general AI chat tool out of the box, drafting emails, summarizing documents you paste in, and explaining planning or tax concepts. It has no special financial advisor mode and no access to your client files unless you connect something yourself.
+The plugin is free, but it needs a paid Claude plan. Anthropic recommends Enterprise for advisory firms, which costs $20 per seat per month billed annually with a 20 seat minimum, plus usage billed at API rates. Team costs $20 per seat per month billed annually, and Pro costs $17 per month billed annually. Prices last checked December 4, 2026 on Anthropic's pricing page.
 
-Q: What can Claude do without any extra setup?
+### Does Claude for Financial Advisors connect to Schwab?
+
+Yes. Charles Schwab is one of the launch connectors. It connects Claude to Schwab Advisor Services custodial data, including balances, positions, transactions, cost basis, alerts and money-movement status. Last checked December 4, 2026.
+
+### Is Claude for Financial Advisors free?
+
+The plugin has no separate fee, but it runs on a paid Claude plan, so a firm pays for the plan and the usage. A free Claude account does not include it.
+
+### Can I use Claude for financial advisor work today?
+
+Yes. Since September 14, 2026, Anthropic has offered a Claude for Financial Advisors plugin with eight workflow skills, including meeting prep, follow-up and rebalance review, plus connectors to systems such as Orion, Schwab and Wealthbox. Anthropic recommends its Enterprise plan for advisory firms because of its audit logs.
+
+### What can Claude do without any extra setup?
 
 Draft client communication, summarize a document you paste in, check math, explain a concept in plain language, and help write compliance-reviewed marketing copy. All of this works inside a plain Claude account. None of it involves Claude reading anything from your computer or your CRM on its own.
 
-Q: Can Claude see my client files automatically?
+### Can Claude see my client files automatically?
 
-No. A new Claude conversation starts with nothing about your clients unless you paste details in or connect a source yourself. Claude does not browse your computer, your CRM, or your email on its own.
+Only what you connect. Claude does not browse your computer or your email on its own. With the advisor plugin it reads the systems an advisor turns on during setup, like a CRM or portfolio platform, and anything else it knows about a client came from a chat, its memory feature, or another approved connector.
 
-Q: What is a Claude connector?
+### What is a Claude connector?
 
-A Claude connector is a small program that lets Claude read and act on a firm's own systems and files, whether that's a calendar, a CRM, or a program running on your own computer. What matters is where the other end of the connector lives, a vendor's server or your own machine.
+A Claude connector is a small program that lets Claude read and act on a firm's own systems and files, whether that's a calendar, a CRM, or a program running on your own computer. You don't need to understand how it works under the hood. What matters is where the other end of the connector lives, a vendor's server or your own machine.
 
-Q: Is it safe to paste client information directly into Claude?
+### Is it safe to paste client information directly into Claude?
 
 It depends on your plan. On Claude for Work, Enterprise, and API accounts, Anthropic's commercial terms bar training on customer content. A personal account trains on conversations unless you opt out in settings, and safety-flagged chats can be used even then. There's also a recordkeeping question, since what you paste may count as business correspondence under your firm's own rules, which is worth confirming with your compliance officer.
 
-Q: What's the difference between Claude's built-in connectors and a vendor's own connector?
+### What's the difference between Claude's built-in connectors and a vendor's own connector?
 
 Claude's built-in connectors, like Google Drive or Gmail, route through Anthropic's own infrastructure to reach an app you already use. A vendor's own connector works differently, and it often means the vendor has copied your data onto their servers so there's something for Claude to read.
 
-Q: Does Claude remember a client from one conversation to the next?
+### Does Claude remember a client from one conversation to the next?
 
-Partly. Claude's memory is on by default now and carries context between conversations, so a client you discussed last week can come up again. That memory lives in one person's account though, where the firm can't review it, correct it, or cite it, and nobody else on the team inherits it. Briefly keeps what gets learned about a client in a record your firm owns, so every advisor's next conversation starts from the same picture, with citations.
+Partly. Claude's memory is on by default now and carries context between conversations, so a client you discussed last week can come up again. That memory lives in one person's account though, where the firm can't review it, correct it, or cite it, and nobody else on the team inherits it. Briefly keeps what gets learned about a client in a record your firm owns, so every advisor's next conversation starts from the same place, with citations.
 
-Q: How is Briefly different from just using Claude on its own?
+### How is Briefly different from just using Claude on its own?
 
-Claude on its own starts every conversation with nothing about your clients. Briefly is AI software for wealth advisors, a web app your firm signs into, set up with Salesforce and Outlook connected. It keeps a current picture of each client with every line linked to its source, and it writes briefs and follow-ups from that record. Briefly also comes as a connector for Claude Desktop.
+Briefly is AI software for wealth advisors. Advisors sign into a web app, link Salesforce and Outlook, and it keeps a current picture of each client with every line linked back to its source. It drafts client briefs, agendas, follow-ups, market briefs and prospect analyses, and sends approved updates to your CRM. Briefly also comes as a connector for Claude.
+
+This page describes products and regulatory background for information only. It is not legal or compliance advice. Talk with your compliance officer or counsel about your firm's own obligations.
 
 ### Connor Florczyk
 
 Founder of Briefly. Before Briefly, he worked as a private wealth analyst on a top-performing team at Morgan Stanley, where he saw firsthand how much advisor time gets lost hunting for a client's own files.
 
-## Want a current picture of every client?
+## Want AI that works from your actual client records?
 
-Briefly is AI software for wealth advisors. Book a demo to see it on your firm's own records.
-
+Briefly is AI software for wealth advisors. You sign in from a browser, link Salesforce and Outlook, and every line links back to its source.
 
 ---
-# Sample Deliverables | Briefly
-Source: https://www.brieflywealth.com/sample-deliverables
+# Jump vs Zocks vs Hazel vs Briefly (2026 Comparison)
+Source: https://www.brieflywealth.com/ai-assistants-for-financial-advisors
 ---
 
-Every sample below is a produced deliverable. Names, firms, and identifying details are fictionalized.
+# Jump vs Zocks vs Hazel vs Briefly
 
-# See what Briefly actually produces.
+Jump and Zocks are best for advisors who want an AI note taker, scheduling and account opening in one tool. Hazel, from Altruist, is best for advisors who want it to draft financial plans and tax plans. Briefly is best for advisors who want a daily "who needs attention" page, stock and required withdrawal alerts, and a full client picture, and it works from notes and transcripts you bring, so it does not record meetings.
 
-Six real deliverables, generated by Briefly from a firm's own files. Names, firms, and identifying details are fictionalized. The layout, the numbers, and the citations are what an advisor receives.
+Last checked December 4, 2026. A check means the company's own site says it, and the small numbers link to the sources. Claude plugin means Anthropic's Claude for Financial Advisors. For more tools see the best AI tools for financial advisors and Jump AI alternatives.
 
-Ask Briefly for a document and one like these comes back with the sources attached.
+Swipe to see all five.
 
-Your client data stays in a private environment for your firm on AWS. The AI models that read it run on zero-retention terms and never train on it. Nothing goes into Salesforce until an advisor approves it.
+Feature
 
-**Prospect analysis**
+Briefly
 
-## A prospect, read before the call
+Hazel
 
-The Kesslers arrive as a referral with two statements and a five-question intake. What comes back is what's worth raising first, what's still an open question, and which checks were skipped because the accounts they'd need haven't come in yet.
+Zocks
 
-**Quarterly review**
+Jump
 
-## A family's quarter, reviewed
+Claude plugin
 
-The Calloway family calls the morning their quarterly review is due. Performance for the quarter, allocation drift against policy, and the conversation worth having next, all cited back to the source files.
+What everyone does
 
-**Goal analysis**
+Meeting prep
 
-## A household's goals, priced
+YesBrief before every meeting
 
-The Ashfords want a straight answer on whether the plan still works. Each goal is priced against their real accounts, with the funding gap named and every figure traceable to a statement.
+Yes26
 
-**Month-end commentary**
+Yes12
 
-## A month-end letter, ready to send
+Yes7
 
-The Novaks' month-end letter reaches them ahead of the account statement. Household totals, what moved them since last month, and the market backdrop, written for the client and cited for the advisor.
+Yes20
 
-**Deal summary**
+Follow-up and recap email
 
-## A private deal, on one page
+Yes
 
-The investment committee needs the deal on one page before Thursday's meeting. Terms, traction, and the three biggest risks of the round, condensed into a brief the committee can act on.
+Yes16
 
-**Correction loop**
+Yes9
 
-## A correction, remembered
+Action items to your CRM
 
-An advisor mentions on a call that a household goes by their middle names and wants every brief to open on the 529 balances. The next brief gets both right, tagged back to the call that set the rule.
+YesOnly after advisor approval
 
-Every sample above was produced by Briefly and lightly edited only to fictionalize identity.
+PartlyCRM not named26
+
+Yes11
+
+Yes2, 4
+
+YesStaged for approval29
+
+Ask anything about a client
+
+YesAnswers traced to the client file
+
+Not listed on the pages we read
+
+Yes17
+
+Yes2
+
+PartlyThrough connectors20
+
+Automations
+
+PartlyCustom workflows on Ultimate12
+
+PartlyScheduled tasks21
+
+Auto-filing documents
+
+YesFiled to the right client
+
+PartlyReads and syncs documents14
+
+PartlyParses and syncs documents2
+
+Where Briefly goes further
+
+Stock alerts
+
+YesWhich holdings moved clients most
+
+Required withdrawal (RMD) alerts
+
+YesChecks the cash covers it
+
+PartlyScheduled RMD queries17
+
+PartlyInside prep and rebalance review25
+
+Market news tied to holdings
+
+Full client money picture
+
+YesHoldings, outside assets, goals, tax, estate, insurance
+
+Tax opportunities
+
+YesIncludes wash sales
+
+YesReads 1040s27
+
+PartlyEstate and tax brief20
+
+Estate and beneficiary check
+
+Not listed on the pages we readComing early 202726, 28
+
+Insurance premium reminders
+
+Client opportunity alerts
+
+PartlyStock and RMD alerts cover part
+
+YesClient Signals17
+
+YesSignals2
+
+What rivals have that Briefly does not
+
+Builds a financial plan
+
+Records meetings
+
+PartlyCapture method not described26
+
+PartlyLive notes, says it never records11
+
+YesAudio, video or transcript only2
+
+Email replies in your voice
+
+PartlyDrafts for approval26
+
+YesOn Ultimate12
+
+YesEmail assistant2
+
+PartlyDrafts for approval29
+
+Books meetings
+
+Account opening and forms
+
+YesOnboard add-on3
+
+Compliance controls
+
+YesDashboard on Enterprise3
+
+PartlyReview steps and audit trails29
+
+### Setup, data and price
+
+How each company describes itself, where client data goes, whether there is a free trial and what it costs.
+
+What you're comparing
+
+What it is, in their words
+
+AI software that automates the day-to-day work independent wealth advisors do to serve clients and win new ones.
+
+Hazel is offered through Altruist and says it handles advisor admin, financial plans and tax plans.26
+
+"The AI Assistant for financial advisors"11
+
+"enterprise-grade AI platform purpose-built for financial professionals"1
+
+A bundle of skills and connectors installed from Claude's plugin directory.29
+
+Where client data goes
+
+A private environment for your firm on AWS. Model calls run on zero-retention terms and are never used for training.
+
+Hazel says it offers the same security features and encryption as Altruist.26
+
+SOC 2 Type 2 certification. Zocks says it never records client conversations, and data is never used for model training.13
+
+SOC 2 Type II, encryption at rest and in transit, no training on customer data, SSO and SCIM.4
+
+Anthropic does not train on commercial inputs or outputs by default, and recommends Enterprise for advisers because it includes audit logs.22, 29
+
+Free trial
+
+A demo with the advisor in the room.
+
+A 14-day free trial is listed.26
+
+A free trial is offered. The 14-day length is listed on the homepage.11
+
+Meet has a free trial. Onboard and Grow are by demo.3
+
+Not listed on the pages we read.
+
+Published price
+
+$150 per seat per month for the web app. Firms already on Claude can add Briefly as a connector at $100 per seat per month.
+
+Annual plans are $67, $117 and $184 per user per month. Monthly plans are $80, $140 and $220.12
+
+Meet is $100 per advisor per month. Onboard and Grow are $50 per advisor per month each as add-ons. Enterprise is contact sales.3
+
+No plugin price is listed. It works on paid Claude plans.29
+
+## Who is each AI tool for?
+
+### Briefly
+
+Briefly is AI software that automates the day-to-day work independent wealth advisors do to serve clients and win new ones. It builds a morning page of who needs attention, flags stock moves and required withdrawals, and preps and follows up on every meeting with a source on each line. It works from notes and transcripts you bring and does not record meetings, schedule them or open accounts. It also works as a Claude add-on. Compliance review is covered on its AI compliance page.
+
+### Hazel
+
+Hazel is offered through Altruist and is built around planning. It drafts first-pass financial plans and tax plans, and since February 2026 it reads client documents such as 1040s.26, 27 An estate planning module is tentatively set for early 2027.28 It fits advisors who want an AI that produces plans, especially firms already on Altruist. It does not list book-wide alerts.
+
+### Zocks
+
+Zocks publishes its prices, with annual plans at $67, $117 and $184 per user per month and unlimited meetings on all three.12 It says it never records client conversations, and the Ultimate tier adds account opening, meeting scheduling and automatic replies to client emails.11, 12 It fits advisors who want a lower published price and a broad admin tool.
+
+### Jump
+
+Jump says 45,000+ advisors across 11,500+ firms use it.1 Its Meet plan covers the notetaker, pre-meeting prep, follow-up and CRM sync at $100 per advisor per month, and the Onboard add-on handles account opening.3 It can record audio, video or transcript only, books meetings and has a compliance dashboard on Enterprise.2, 3 It fits firms that want meeting capture and account opening on one platform.
+
+### Claude plugin
+
+Claude for Financial Advisors adds eight skills, among them pre-meeting prep, post-meeting notes and follow-up, and prospect intake.20 It connects to custodians, planning tools and CRMs, and stages CRM updates and client drafts for advisor approval.29 It fits firms that already work in Claude. See Claude for financial advisors.
+
+Looking for more options? Read Jump AI alternatives and the best AI tools for financial advisors.
+
+## Why firms pick Briefly.
+
+- Every line has a source. Each line in a brief, answer or prospect analysis links to the page it came from, so a reviewer can check it against the original.
+
+- Corrections stick. A correction an advisor makes once becomes a standing rule for the whole team.
+
+- Client data stays private. Each firm gets a private environment on AWS, model calls run on zero-retention terms and are never used for training, and nothing goes into Salesforce until an advisor approves it.
+
+## How to choose.
+
+- If you mainly want a notetaker, scheduling and account opening in one tool, look at Jump or Zocks.3, 12
+
+- If you want an AI that drafts financial and tax plans, look at Hazel.26
+
+- If you want a daily list of who needs attention, stock and required withdrawal alerts, and briefs from your whole client record, look at Briefly.
+
+- If your firm already works in Claude, look at the Claude plugin, or add Briefly as a Claude connector.
+
+## Jump, Zocks, Hazel and Briefly questions.
+
+### What is the difference between Jump and Zocks?
+
+Jump and Zocks both prep meetings, draft follow-ups, sync to your CRM, book meetings and open accounts. Jump can record audio, video or a transcript, and lists $100 per advisor per month for its Meet plan. Zocks says it never records client conversations and lists annual plans from $67 to $184 per user per month.
+
+### Is Hazel better than Zocks?
+
+It depends on the job. Hazel drafts financial plans and tax plans and reads documents such as 1040s, which Zocks does not list. Zocks lists scheduling, account opening, automatic email replies and published prices, which Hazel does not list on the pages we read.
+
+### What are the best Zocks alternatives?
+
+The closest alternatives are Jump for meeting capture and account opening, Hazel for AI-drafted plans, and Briefly for a daily needs-attention page, stock and required withdrawal alerts, and briefs from the whole client record. Firms already on Claude can also use the Claude for Financial Advisors plugin.
+
+### What are the best Jump alternatives?
+
+Zocks is the nearest match on features and lists its prices. Hazel fits advisors who want plan drafting, and Briefly fits advisors who want alerts across the book. See the page on Jump AI alternatives for a longer list.
+
+### Does Briefly record meetings?
+
+No. Briefly works from notes and transcripts you bring, such as a transcript from your meeting tool. It turns them into follow-ups, action items and a recap email draft. If you want a tool that records, look at Jump.
+
+### How much do Jump and Zocks cost?
+
+Jump lists Meet at $100 per advisor per month, with Onboard and Grow at $50 per advisor per month each as add-ons. Zocks lists annual plans at $67, $117 and $184 per user per month, or $80, $140 and $220 billed monthly. Both have an enterprise tier with custom pricing. Prices last checked December 4, 2026.
+
+## See Briefly on your own book.
+
+Twenty minutes, with the advisor in the room.
+
+## Sources
+
+- jump.ai/llms.txt
+
+- jump.ai
+
+- jump.ai/pricing
+
+- jump.ai/security
+
+- jump.ai/integrations
+
+- jump.ai/operating-system/ai-associate
+
+- jump.ai/products/meet/pre-meeting-prep
+
+- jump.ai/products/meet/agendas
+
+- jump.ai/products/meet/follow-up
+
+- jump.ai/products/grow/signals
+
+- zocks.io
+
+- zocks.io/pricing
+
+- zocks.io/platform/privacy-security
+
+- zocks.io/features/document-intelligence
+
+- zocks.io/features/meeting-preparation
+
+- zocks.io/features/client-email
+
+- zocks.io/features/client-queries
+
+- zocks.io/features/scheduling
+
+- zocks.io/platform/zocks-mcp
+
+- claude.com/blog/claude-for-financial-advisors
+
+- claude.com/pricing
+
+- privacy.claude.com, is my data used for model training
+
+- privacy.claude.com, what certifications has Anthropic obtained
+
+- github.com/anthropics/claude-for-financial-advisors, pre-meeting skill
+
+- github.com/anthropics/claude-for-financial-advisors, rebalance review skill
+
+- hazel.ai (altruist.com/hazel)
+
+- investmentnews.com, Altruist expands Hazel with tax planning
+
+- investmentnews.com, Hazel to add Vanilla estate planning
+
+- claude.com/solutions/financial-advisors
+
+Last checked December 4, 2026. Competitor and Anthropic pages were read on that date, and anything we could not confirm on a vendor page is left out. Briefly facts come from the Briefly product itself.
+
+---
+# Jump AI Alternatives for Financial Advisors (2026)
+Source: https://www.brieflywealth.com/jump-ai-alternatives
+---
+
+The closest alternatives to Jump are Zocks, Zeplyn and the Wealthbox AI Notetaker for meeting work, Hazel if you want AI that drafts financial plans, and Briefly if you want a tool that watches the whole book for who needs attention. Jump and Zocks are close to even on notes, follow-up and CRM updates, and both also cover account opening and scheduling. Briefly does not record meetings or open accounts, so it fits best as the tool that watches your clients, next to a notetaker if you want one.
+
+## Which tool is the best Jump alternative?
+
+It depends on the job you hire the tool for. If you want a notetaker that also opens accounts and schedules, Zocks is the nearest like-for-like swap and the two come out about even. If you already live in Wealthbox, its own notetaker is the lowest-friction choice. If you want plans and recaps drafted for you, look at Hazel. If your pain is knowing which clients moved, which have a required withdrawal coming and what changed since the last meeting, look at Briefly.
+
+For a side-by-side table of features, see the Jump vs Zocks vs Briefly page and the compare page. If you plan to use Claude, read Claude for financial advisors. Before you buy anything that touches client data, read AI compliance for financial advisors.
+
+## How do Jump, Zocks, Hazel, Briefly and the others compare?
+
+Each entry lists what the tool does best, what it lacks and the price if the vendor publishes one. Facts come from each vendor's own page, linked under every entry.
+
+### Jump
+
+Does best. Meeting work and onboarding in one product. It takes notes, preps the advisor, drafts follow-up tasks and emails, syncs to your CRM or planning tools, schedules meetings, and has add-ons for account opening and for finding growth opportunities. Its site also stresses compliance, with optional recording, audit trails and review before anything is used.
+
+Lacks. Its pricing page lists meeting, onboarding and growth features. It does not list stock alerts, required withdrawal alerts, or a full picture of a household's net worth, tax and estate documents.
+
+Price. $100 per advisor per month for the Meet plan, plus $50 per advisor per month for each of the Onboard and Grow add-ons. Enterprise pricing is custom.
+
+Source jump.ai/pricing, jump.ai. Last checked December 4, 2026.
+
+### Zocks
+
+Does best. The closest match to Jump. It handles meeting prep, notes, CRM and planning-tool updates, follow-up emails, form filling and account opening, and it lists scheduling and a mobile app. It also connects to Claude, ChatGPT and Copilot through its own MCP connector, and it publishes data retention controls.
+
+Lacks. Its site does not list market news tied to what a household holds, or a combined view of outside assets, tax, estate and insurance. The lower plans leave out account opening, scheduling and automated email replies.
+
+Price. $67, $117 or $184 per user per month on annual billing, or $80, $140 or $220 billed monthly. Enterprise is custom.
+
+Source zocks.io, zocks.io/pricing. Last checked December 4, 2026.
+
+### Hazel (from Altruist)
+
+Does best. Drafting. Hazel writes financial plans, follow-ups and meeting recaps in the firm's voice for advisor review, and it has separate tax planning and financial planning agents. Altruist plans to add estate planning in early 2027. Nothing reaches a client without human approval.
+
+Lacks. Its page does not list stock alerts or required withdrawal alerts for the book, and the estate planning product has not shipped yet.
+
+Price. No price is shown on the Hazel page. It offers a 14-day free trial.
+
+Source hazel.ai. Last checked December 4, 2026.
+
+### Briefly
+
+Does best. Watching the whole book. Briefly gives advisors a morning page of who needs attention, stock alerts that show which holdings moved clients' money most this week and how many clients hold each, and required withdrawal (RMD) alerts that check whether the account's cash covers the amount. It also does sourced meeting prep, follow-up with a recap email draft, a full client picture, documents filed to the right client, and action items pushed to Salesforce after the advisor approves. It works as a Claude add-on too.
+
+Lacks. Briefly does not record meetings, so advisors paste or upload transcripts and notes. It does not schedule meetings, open accounts, or archive communications for compliance. If you want one tool that also records the call, Jump, Zocks, Hazel or Zeplyn fit that need better.
+
+Price. Not published. Ask for a demo to see the price for your firm.
+
+Source Briefly's comparison page, the compare page. Last checked December 4, 2026.
+
+### Claude for Financial Advisors (Anthropic plugin)
+
+Does best. Flexibility inside tools you may already pay for. The plugin covers meeting prep, follow-up, portfolio reviews, proposals and a compliance pre-check of client-facing drafts against the SEC Marketing Rule. It connects to custodian, planning and CRM systems such as Orion, Wealthbox, Schwab and Zocks, and nothing is written to a CRM until you approve it.
+
+Lacks. It does not give investment advice, place trades, move money or send client emails on its own. It is a toolkit you set up, not a finished daily workflow, and its page does not list book-wide alerts.
+
+Price. The plugin runs on paid Claude plans and the page lists no plugin price. Anthropic recommends the Enterprise plan for RIAs.
+
+Source claude.com/solutions/financial-advisors. Last checked December 4, 2026.
+
+### Zeplyn
+
+Does best. Meeting notes, prep and unified client profiles, plus a feature that flags planning signals such as required minimum distributions, idle cash and overdue check-ins. It also offers advisor coaching, onboarding and document analysis, and it lists SOC 2 Type II and zero data retention.
+
+Lacks. Its site does not show a price on the main page, and the list of signals it flags is shorter than a full book-wide alert page.
+
+Price. Trade press reports the Agent Nexus upgrade starts at $195 per advisor seat per month. The main page shows no price.
+
+Source zeplyn.ai, WealthManagement.com on Zeplyn. Last checked December 4, 2026.
+
+### Wealthbox AI Notetaker
+
+Does best. Simplicity for firms already on Wealthbox CRM. It prepares an advisor from the last 12 months of the client record, joins video calls or records in-person meetings, writes a summary, and drafts the follow-up email and CRM note. Everything stays in the Wealthbox system.
+
+Lacks. It is a meeting tool. Its page does not list book-wide alerts, a full client picture, or account opening.
+
+Price. Not shown on the product page. It offers a free trial.
+
+Source wealthbox.com/products/ai-notetaker. Last checked December 4, 2026.
+
+## What are the best Zocks alternatives?
+
+The same list works. Jump is the closest match because it also covers notes, onboarding and scheduling. Zeplyn and the Wealthbox AI Notetaker are the meeting-first options. Hazel is the drafting-first option. Briefly is the option for alerts and the full client picture, and it can sit beside Zocks, since Zocks lists a connector for Claude and Briefly works as a Claude add-on.
+
+## How much does Jump cost compared with Zocks?
+
+Jump lists $100 per advisor per month for its Meet plan, with $50 add-ons for onboarding and for growth tools (jump.ai/pricing). Zocks lists $67, $117 and $184 per user per month on annual billing (zocks.io/pricing). The tiers are not identical, because Zocks puts account opening and scheduling in its top tier, so compare the features you need and not the first number. Hazel, Zeplyn and Briefly do not publish a full price list, so ask each for a quote.
+
+## What should you check before switching away from Jump?
+
+Check four things. First, which CRM and planning tools the new tool writes to. Second, whether you need the tool to record meetings or whether pasting a transcript is fine. Third, whether anything is sent or filed before an advisor approves it. Fourth, how the vendor handles client data under Reg S-P and where your firm archives messages. The compliance page has a vendor question list.
+
+## Frequently asked questions
+
+### What is the best alternative to Jump AI?
+
+It depends on the job. Zocks is the closest like-for-like match, Zeplyn and the Wealthbox AI Notetaker focus on meetings, Hazel focuses on drafting plans and recaps, and Briefly focuses on watching the whole book for alerts and a full client picture.
+
+### What are the best Zocks alternatives?
+
+Jump, Zeplyn and the Wealthbox AI Notetaker for meeting work, Hazel for drafting, and Briefly for stock alerts, required withdrawal alerts and a full client picture. Which one fits depends on whether you need recording, account opening or book-wide alerts.
+
+### How much does Jump cost?
+
+Jump's pricing page lists $100 per advisor per month for the Meet plan, plus $50 per advisor per month each for the Onboard and Grow add-ons, with enterprise pricing set through sales.
+
+### How much does Zocks cost?
+
+Zocks lists $67, $117 and $184 per user per month on annual billing for Essentials, Professional and Ultimate, or $80, $140 and $220 billed monthly. Enterprise pricing is custom.
+
+### Does Briefly replace Jump?
+
+Not fully. Briefly does not record meetings, schedule them or open accounts, which Jump does. It adds alerts, a full client picture and sourced meeting prep, and some firms use it next to a notetaker.
+
+### Can I use Claude instead of Jump?
+
+Anthropic offers a Claude plugin for financial advisors covering meeting prep, follow-up and compliance pre-checks. It is a toolkit you set up on a paid Claude plan, and it does not send client emails on its own. Briefly also works as a Claude add-on.
+
+## Sources
+
+- Jump, Pricing
+
+- Jump, home page
+
+- Zocks, home page
+
+- Zocks, Pricing
+
+- Hazel by Altruist, home page
+
+- Anthropic, Claude for Financial Advisors
+
+- Zeplyn, home page
+
+- WealthManagement.com, Zeplyn launches AI advisor coaching feature
+
+- Wealthbox, AI Notetaker
+
+None of this is legal advice. Features and prices change, so confirm them with each vendor, and talk with your compliance officer before changing how your firm uses AI.
+
+## See Briefly on your own book.
+
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Financial advisors managing $1B+ in client assets pay for it.
+
+---
+# Best AI Tools for Financial Advisors (2026)
+Source: https://www.brieflywealth.com/best-ai-tools-for-financial-advisors
+---
+
+The best AI tool depends on the job. For meeting notes and follow-up, Jump, Zocks, Zeplyn and the Wealthbox AI Notetaker are the main choices. For alerts across a whole book, Briefly and Zeplyn fit best. For drafting and research, Claude's advisor plugin and Hazel lead. Many firms use one tool for the call and a second for the book.
+
+## How were these AI tools chosen?
+
+Each tool is a real product aimed at advisors, with facts taken from the vendor's own page and linked under the entry. Tools are grouped by the job they do, because no one tool wins every job. Briefly is our own product, so weigh that when you read its entries, and where a rival does something better, the entry says so.
+
+For a side-by-side table of features, see the Jump vs Zocks vs Briefly page and the compare page. If you plan to use Claude, read Claude for financial advisors. Before you buy anything that touches client data, read AI compliance for financial advisors.
+
+## What are the best AI tools for meeting notes and follow-up?
+
+Four tools cover this job well, and the choice mostly comes down to your CRM and whether you want account opening and scheduling in the same product.
+
+### Jump
+
+Does best. Notes, prep, follow-up tasks and emails, CRM sync, scheduling, and optional onboarding and growth add-ons.
+
+Lacks. Does not list stock or required withdrawal alerts.
+
+Price. $100 per advisor per month for Meet, $50 each for the add-ons.
+
+Source jump.ai/pricing. Last checked December 4, 2026.
+
+### Zocks
+
+Does best. Notes, prep, CRM and planning-tool updates, form filling, and a connector to Claude, ChatGPT and Copilot.
+
+Lacks. Account opening and scheduling sit in the top tier.
+
+Price. $67, $117 or $184 per user per month on annual billing.
+
+Source zocks.io, zocks.io/pricing. Last checked December 4, 2026.
+
+### Wealthbox AI Notetaker
+
+Does best. Joins calls or records in-person meetings, writes the summary, and drafts the follow-up email and CRM note inside Wealthbox.
+
+Lacks. A meeting tool, and it lives inside the Wealthbox system.
+
+Price. Not shown on its product page. Free trial offered.
+
+Source wealthbox.com/products/ai-notetaker. Last checked December 4, 2026.
+
+### Zeplyn
+
+Does best. Meeting notes, prep and client profiles, with coaching, onboarding and document analysis.
+
+Lacks. No public price on its main page.
+
+Price. Trade press reports the Agent Nexus upgrade starts at $195 per advisor seat per month.
+
+Source zeplyn.ai, WealthManagement.com on Zeplyn. Last checked December 4, 2026.
+
+## What are the best AI tools for client alerts and monitoring a book?
+
+This job is newer. Most meeting tools start from the call. These start from the book.
+
+### Briefly
+
+Does best. A morning page of who needs attention, stock alerts that show which holdings moved clients' money most this week and how many clients hold each, and required withdrawal (RMD) alerts that check whether the account's cash covers the amount. It also keeps a full client picture with holdings, outside assets, plan goals, tax including wash sales, estate documents and insurance premium dates.
+
+Lacks. Does not record meetings, schedule them, open accounts or archive communications. Its alerts for client opportunities such as life events are lighter than Finny's prospecting tools or Jump's Grow add-on.
+
+Price. Not published. Ask for a demo.
+
+Source Briefly comparison page. Last checked December 4, 2026.
+
+### Zeplyn
+
+Does best. Flags planning signals such as required minimum distributions, idle cash and overdue check-ins from its client profiles.
+
+Lacks. Its page does not say it checks whether an account's cash covers a required withdrawal.
+
+Price. No public price on its main page.
+
+Source zeplyn.ai. Last checked December 4, 2026.
+
+### Finny
+
+Does best. Prospecting and growth. It scans households for signals such as a new home, job change or inheritance and drafts campaigns in the advisor's voice.
+
+Lacks. Aimed at winning new clients, so it is not a book-wide monitoring page for existing ones.
+
+Price. Not shown on its page.
+
+Source finny.com. Last checked December 4, 2026.
+
+## What are the best AI tools for research and drafting?
+
+Here the options are broad assistants and planning drafters.
+
+### Claude for Financial Advisors
+
+Does best. Meeting prep, follow-up, portfolio reviews, proposals and drafting, with connectors to custodian, planning and CRM systems and a review step before anything is written.
+
+Lacks. A toolkit you set up on a paid plan, and it does not send client emails or place trades.
+
+Price. Runs on paid Claude plans. No plugin price is listed.
+
+Source claude.com/solutions/financial-advisors. Last checked December 4, 2026.
+
+### Hazel
+
+Does best. Drafts financial plans, follow-ups and recaps in the firm's voice, with tax planning and financial planning agents.
+
+Lacks. Estate planning is listed for early 2027, and its page lists no book-wide alerts.
+
+Price. No price shown. 14-day free trial.
+
+Source hazel.ai. Last checked December 4, 2026.
+
+### Briefly
+
+Does best. Sourced meeting prep, a market brief that ties news to what each household holds, and Ask Briefly, a chat whose answers trace back to the client's files. It also works as a Claude add-on.
+
+Lacks. Does not draft full financial plans. Hazel does that.
+
+Price. Not published.
+
+Source Briefly and Claude page. Last checked December 4, 2026.
+
+## Which AI tools help with compliance?
+
+No AI tool makes a firm compliant on its own. The Claude plugin includes a pre-check that reviews client-facing drafts against the SEC Marketing Rule (claude.com/solutions/financial-advisors). Jump says it offers optional recording, audit trails and review before use (jump.ai), and Zocks lists customizable data retention policies (zocks.io). None of these replaces your archive for client communications or your own review of the vendor. Start with AI compliance for financial advisors.
+
+## How should an advisor choose between them?
+
+Start with the job that costs you the most time. If it is writing up calls, pick a notetaker that writes to your CRM. If it is not knowing which clients need a call this week, pick a tool built on the whole book. Then check three things with every vendor, where client data goes, whether an advisor approves before anything is sent or filed, and what the tool leaves out. Many firms end up with two tools, one for the call and one for the book.
+
+## Frequently asked questions
+
+### What is the best AI tool for financial advisors?
+
+No single tool wins every job. Jump and Zocks are strong for meeting notes and CRM updates, Briefly and Zeplyn for alerts across the book, and Claude's advisor plugin and Hazel for drafting and research.
+
+### What is the best AI notetaker for financial advisors?
+
+Jump, Zocks, Zeplyn and the Wealthbox AI Notetaker all take notes, prep the advisor and draft follow-up. Zocks is the nearest match to Jump, and the Wealthbox tool is easiest if your firm already uses Wealthbox.
+
+### Which AI tools alert advisors about client changes?
+
+Briefly shows stock alerts, required withdrawal (RMD) alerts with a cash check, and a morning needs-attention page. Zeplyn flags signals such as required minimum distributions, idle cash and overdue check-ins.
+
+### Can financial advisors use ChatGPT or Claude?
+
+Yes, with care. Plan type, vendor review under Reg S-P and message archiving all matter. Anthropic also offers a Claude plugin built for advisors on paid Claude plans.
+
+### Do any AI tools replace compliance archiving?
+
+No. The tools here may offer review steps, retention settings or audit trails, but your firm still needs its own archive for client communications and its own vendor review.
+
+### Is Briefly the best AI tool for advisors?
+
+It is the best fit for alerts and a full client picture. It does not record meetings, schedule them or open accounts, so tools like Jump and Zocks are better for those jobs.
+
+## Sources
+
+- Jump, Pricing
+
+- Jump, home page
+
+- Zocks, home page
+
+- Zocks, Pricing
+
+- Wealthbox, AI Notetaker
+
+- Zeplyn, home page
+
+- WealthManagement.com, Zeplyn launches AI advisor coaching feature
+
+- Finny, home page
+
+- Hazel by Altruist, home page
+
+- Anthropic, Claude for Financial Advisors
+
+None of this is legal advice. Features and prices change, so confirm them with each vendor, and talk with your compliance officer before changing how your firm uses AI.
+
+## See Briefly on your own book.
+
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Financial advisors managing $1B+ in client assets pay for it.
+
+---
+# AI for RIAs: What Independent Advisors Use It For
+Source: https://www.brieflywealth.com/ai-for-rias
+---
+
+Independent advisors use AI today for meeting prep and follow-up, alerts that watch the whole book, filing documents to the right client, and agents that run a task on a schedule. Before you buy, check how the vendor handles client data under Reg S-P, how your firm archives messages, and whether an advisor approves everything before it is sent. Briefly covers the alerts, client picture and meeting work, and it leaves recording, scheduling and archiving to other tools.
+
+## What does AI do at an independent advisory firm today?
+
+Four jobs show up most often.
+
+- Meeting work. Prep before the call, an agenda, notes or a transcript after it, a recap email draft, and action items for the CRM.
+
+- Alerts. Watching the book for the things an advisor would want to know, such as a holding that moved clients' money, a required withdrawal (RMD) coming due, or idle cash.
+
+- Document filing. Reading statements, tax forms and estate documents and putting them in the right client's file.
+
+- Agents that run on a schedule. Automations that do a task every morning or every week without being asked.
+
+Tools in this space include Jump, Zocks, Zeplyn and Hazel, and each is compared on the best AI tools page and the Jump alternatives page.
+
+## What are AI agents for RIAs?
+
+An AI agent is a task the software does on its own, on a schedule or when something changes, and then hands to a person to approve. For an RIA that can be a weekly list of clients to call, a check on every account with a required withdrawal due, or a draft recap after each meeting. Good agents show their sources and stop for approval before anything is sent or written to a CRM.
+
+Vendors use the word in different ways. Hazel describes a workforce of AI agents that advisors assign across the team, with human approval before anything reaches clients (hazel.ai). Jump lists automations on every plan (jump.ai/pricing). Briefly has automations too, and its agents work from the full client picture. Ask any vendor what the agent can read, what it can change, and who approves.
+
+## What should an RIA check before buying an AI tool?
+
+Check five things, and write the answers down for your compliance file.
+
+- Reg S-P. The amended rule expects firms to oversee the service providers that handle customer information, and an AI vendor that receives client data fits that description. Ask where data is stored, who can see it and whether it trains models.
+
+- Archiving. If the tool drafts or sends client messages, your firm still has to keep those records. Ask whether the tool saves them or whether your archive must capture them.
+
+- Approval before anything is sent. An advisor should review every email, CRM write and filed document before it goes out.
+
+- Sources. Each claim in a brief should link back to the file it came from, so an advisor can check it in seconds.
+
+- What it leaves out. Ask what the tool does not do, such as recording, scheduling or archiving, so you do not pay twice or leave a gap.
+
+The AI compliance page goes through the rules and a longer vendor question list, and the security page shows how Briefly handles client data.
+
+## How does Briefly fit an RIA?
+
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. It keeps a full client picture with holdings, outside assets, plan goals, tax, estate documents and insurance. On top of that it runs a morning needs-attention page, stock alerts, RMD alerts with a cash check, sourced meeting prep, follow-up with a recap email draft, documents auto-filed to the right client, and automations. Action items go to Salesforce only after the advisor approves. Financial advisors managing $1B+ in client assets pay for it.
+
+Briefly does not record meetings, so advisors paste or upload a transcript or notes. It does not schedule meetings, open accounts or archive communications. Firms that want those pair it with a notetaker or keep their current archive. Briefly also works as an add-on inside Claude, and the Claude page explains how that compares with the Claude plugin from Anthropic. See Jump vs Zocks vs Briefly for a feature table.
+
+## How should a small RIA start?
+
+Pick one job, run it with a few advisors for a month, and count the hours saved. Meeting follow-up and morning alerts are common first picks because an advisor reviews every output. Get your compliance officer's sign-off on the vendor before client data goes in, and keep the approval step on from the first day.
+
+## Frequently asked questions
+
+### What do RIAs use AI for?
+
+Meeting prep and follow-up, alerts that watch the whole book, filing documents to the right client, and agents that run tasks on a schedule. An advisor reviews the output before it goes anywhere.
+
+### What are AI agents for RIAs?
+
+An AI agent does a task on its own, on a schedule or when something changes, and hands the result to a person to approve. Examples are a weekly list of clients to call or a check on accounts with a required withdrawal due.
+
+### Does Reg S-P apply to AI tools?
+
+The amended Reg S-P safeguards rule expects firms to oversee the service providers that handle customer information, and an AI vendor that receives client data fits that description. Ask your compliance officer how it applies to your firm.
+
+### Do RIAs need to archive AI-drafted client messages?
+
+RIAs have recordkeeping duties for client communications, so firms are asking whether AI-assisted drafts need to be captured. Ask your compliance officer, and ask each vendor whether it saves drafts or whether your archive must.
+
+### Can AI send emails to clients without approval?
+
+It should not. Look for tools that stop for advisor approval before any email is sent or any change is written to a CRM.
+
+### Does Briefly record meetings or archive communications?
+
+No. Briefly does not record meetings or provide compliance archiving. Advisors paste or upload transcripts and notes, and firms keep their existing archive.
+
+## Sources
+
+- Hazel by Altruist, home page
+
+- Jump, Pricing
+
+- SEC Press Release 2024-58, SEC Adopts Rule Amendments to Regulation S-P (May 16, 2024)
+
+- SEC, Small Entity Compliance Guide, Regulation S-P
+
+None of this is legal advice. Features and prices change, so confirm them with each vendor, and talk with your compliance officer before changing how your firm uses AI.
+
+## See Briefly on your own book.
+
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Financial advisors managing $1B+ in client assets pay for it.
+
+---
+# ChatGPT Prompts for Financial Advisors (Copy and Paste)
+Source: https://www.brieflywealth.com/chatgpt-prompts-for-financial-advisors
+---
+
+Below are 18 prompts you can copy into ChatGPT or Claude, grouped by meeting prep, follow-up emails, explaining a market move, required withdrawal (RMD) reminders and prospect research. Replace each bracket with a detail that cannot identify a client, and review every answer before you use it. Never paste names, account numbers or statements into a chat tool your firm has not reviewed.
+
+## What are good ChatGPT prompts for meeting prep?
+
+Paste a short, anonymized description of the situation. Replace the brackets with details that cannot identify a client.
+
+1. Meeting agenda
+
+Act as a senior financial advisor's assistant. I have a 45 minute review meeting with a [age 62] married client who plans to retire in [3] years. Their goals are [retire at 65, help with a grandchild's tuition]. Write a timed agenda with the five topics I should cover, in order of importance, and one question to ask for each.
+
+2. Questions to ask
+
+I am meeting a client in their [early 50s] who recently [received an inheritance]. List 10 open-ended questions that help me understand what the money should do for them, grouped by goals, risk, taxes and family.
+
+3. Pre-meeting checklist
+
+Create a pre-meeting checklist for an annual review. Include documents to gather, account items to check, and life events to ask about. Format it as a table with a column for who is responsible.
+
+4. Plain-English talking points
+
+Explain [required minimum distributions] to a client with no finance background. Use one short analogy, three bullet points, and one question I can ask to check they understood.
+
+## What are good ChatGPT prompts for follow-up emails?
+
+Paste your own notes in a form that has no names or account numbers, and add them back by hand when you send.
+
+5. Recap email
+
+Write a warm, plain recap email to a client after our review. Keep it under 150 words. Cover these decisions [list decisions], who owes what [list tasks with owners] and the next meeting date [date]. Do not give investment advice and do not promise returns.
+
+6. Gentle nudge
+
+Write a short, friendly follow-up to a client who has not returned a signed form. Mention that it is needed by [date] and offer to walk through it on a 10 minute call. Two sentences, no pressure.
+
+7. Thank-you after a referral
+
+Write a thank-you note to a client who introduced a friend. Keep it under 80 words, sound personal, and do not mention anything about the friend's finances.
+
+8. Tighten my draft
+
+Here is my draft email [paste draft without names or numbers]. Shorten it by a third, keep a warm tone, use short sentences and remove any wording that sounds like a promise or a guarantee.
+
+## What are good ChatGPT prompts for explaining a market move?
+
+Ask for plain language, and check every fact against a source you trust before you send it.
+
+9. Client-ready explanation
+
+Draft a 120 word note for clients explaining why [the stock market fell 3 percent this week]. Use calm, plain language, name two possible reasons without claiming certainty, remind them of their long-term plan, and add no predictions.
+
+10. Talking points for a call
+
+A client is worried about [rising interest rates]. Give me five talking points I can use on a call, each with one sentence of reassurance and one question that brings the talk back to their own plan.
+
+11. Fact-check list
+
+Here is a market summary I wrote [paste it]. List every factual claim in it as a bullet so I can verify each one against a primary source. Flag any claim that sounds like a prediction.
+
+## What are good ChatGPT prompts for RMD reminders?
+
+Required minimum distributions (RMDs) are required withdrawals from certain retirement accounts. Use these for wording, and take the amounts from your own systems.
+
+12. RMD reminder email
+
+Write a short email reminding a client that a required minimum distribution from their retirement account is due by [December 31]. Say that I will confirm the amount from their custodian statement, ask them to tell me if they want taxes withheld, and invite them to reply with questions. No dollar amounts.
+
+13. RMD checklist
+
+Create a checklist an advisory firm can use each fall to prepare for required minimum distributions. Include steps for confirming the amount, checking that the account has enough cash, deciding on tax withholding and recording the client's choice.
+
+14. Explain the rule simply
+
+Explain to a client in plain English why a required withdrawal from a retirement account is needed after a certain age and what happens if it is missed. Under 120 words, and tell the reader to check the details with their advisor and tax professional.
+
+## What are good ChatGPT prompts for prospect research?
+
+Use public information only. Do not paste anything a prospect told you in confidence.
+
+15. Questions for a first call
+
+I am meeting a prospect who is [a physician in their 40s with a young family]. List 12 discovery questions in order, from rapport building to money goals to current advisor relationships.
+
+16. Public-profile summary
+
+Here is public text from a prospect's company website [paste the text]. Summarize in five bullets what the business does, and suggest three planning topics that might matter to its owner. Mark anything you are guessing.
+
+17. First outreach note
+
+Write a four sentence first note to [a small business owner] introducing me as an independent advisor. Open with one useful point about [planning for a business sale], ask for a 20 minute call, and keep the tone warm and plain.
+
+18. Objection practice
+
+Play a prospect who says [I already have an advisor]. Give me three calm, honest replies I could use, and then ask me to practice by answering as the prospect.
+
+## How do you keep client data safe when using ChatGPT prompts?
+
+- Leave out names, account numbers and addresses. Use ages, rough situations and placeholders such as [client].
+
+- Check your plan. Personal ChatGPT and Claude plans can use chats to train models unless you turn that off, and business plans are treated differently.
+
+- Get your compliance officer's yes. Reg S-P expects firms to oversee vendors that handle customer information.
+
+- Archive what you send. A client email drafted with AI is still a client communication your firm has to keep.
+
+- Review every word. You are responsible for the final message, so check each fact and each promise.
+
+Read AI compliance for financial advisors for the rules and a vendor question list.
+
+## Do these prompts work in Claude?
+
+Yes. The same prompts work in Claude, and in other chat assistants. Anthropic also offers a plugin for financial advisors that adds connectors to your CRM and planning tools, which is covered on Claude for financial advisors.
+
+If you are copying prompts like these every week, a tool built for the job removes the pasting. Briefly pulls the client facts from your own files, so meeting prep, follow-up drafts and alerts start from sourced information and not from a blank chat box. Compare options on the best AI tools page.
+
+## Frequently asked questions
+
+### What are the best ChatGPT prompts for financial advisors?
+
+The most useful ones cover meeting agendas, recap emails, plain-English market explanations, required withdrawal (RMD) reminders and first-call questions for prospects. This page gives 18 you can copy.
+
+### Can financial advisors put client data into ChatGPT?
+
+Avoid it. Client data sent to a chat tool leaves your firm's systems, and Reg S-P expects firms to oversee vendors that handle customer information. Use placeholders and ask your compliance officer first.
+
+### Do these prompts work in Claude?
+
+Yes. The same prompts work in Claude and in other chat assistants. Anthropic also offers a Claude plugin built for advisors.
+
+### How do I write a good prompt for a client email?
+
+Say who the reader is, the length, the tone, the decisions and tasks to include, and what to leave out, such as advice or promises. Paste notes without names or numbers.
+
+### Do I need to archive emails written with ChatGPT?
+
+A client email drafted with AI is still a client communication, and RIAs have recordkeeping duties. Ask your compliance officer how your firm captures it.
+
+### Is there a tool that does this without copy and paste?
+
+Yes. Tools such as Briefly, Jump and Zocks work from your own client files and CRM, so you do not paste details into a chat box. They differ in what they cover, and the best AI tools page compares them.
+
+## Sources
+
+- SEC Press Release 2024-58, SEC Adopts Rule Amendments to Regulation S-P (May 16, 2024)
+
+- OpenAI, Data Controls FAQ
+
+- Anthropic, Claude for Financial Advisors
+
+None of this is legal advice. Features and prices change, so confirm them with each vendor, and talk with your compliance officer before changing how your firm uses AI.
+
+## See Briefly on your own book.
+
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Financial advisors managing $1B+ in client assets pay for it.
+
+---
+# What's new | AI Software for Wealth Advisors
+Source: https://www.brieflywealth.com/whats-new
+---
+
+# Recent updates to Briefly.
+
+A running list of what shipped, newest first. Each note says what changed and what it means for your day.
+
+## September 2026
+
+### Orion portfolio data
+
+Briefly can show Orion values in the client header, held-away accounts, and a line that reconciles Orion against the uploaded statements. The Clients list gets a Needs attention column, and Today shows portfolio alerts with an Add to Salesforce button. It turns on once a firm links Orion.
+
+### Security hardening
+
+Tasks that Ask creates now wait for your approval before they reach Salesforce. Uploads are checked for size and file type before the app opens them, connected inboxes must belong to your firm, and dependencies are updated. The full list is on the security page.
+
+### A notice when schedules are paused
+
+If your calendar connection stops working, the Schedules tab now says so. A banner explains that briefs and emails are paused, the next run reads Paused, and a Reconnect calendar button takes you to Integrations.
+
+### Reports emailed after every scheduled run
+
+When a scheduled run finishes, you get an email with the full report in the body and the same report attached as a PDF. You can copy up to three colleagues at your own firm, and replies come back to you. A card called “Turn on morning briefs” sets up the first rule in one click.
+
+### Schedule rules with cadences and client scopes
+
+Rules now live in a table on the Agents tab, and you can keep several. A rule can run before every meeting, every week on a day and time, or every month. Each one covers all clients, only some, or all except some.
+
+### Firm view
+
+Your CIO's notes become a dated timeline and one shared summary of what the firm thinks now, with the CIO's own words quoted behind each stance. The summary also appears as a Firm view section in briefs and client statuses, and it is cited in the market brief.
+
+## August 2026
+
+### Star the agents you use most
+
+Star your favorite agents on the Agents page and they stay at the front.
+
+### Market brief agent
+
+The market brief reads the statements on file, then researches the web for the household's top positions, industry news, and analyst views. It also shows statement activity and the banks' published house views, and lists every web source in a numbered footer.
+
+### Your brand on every agent output
+
+Your firm's logo and two colors now appear on every agent output, on screen, in the saved PDF, and when you copy the report into an email. You set them once in Preferences.
+
+### Searchable Ask history
+
+Ask now opens a new chat each time, and past chats sit in a history panel you can search. A client filter narrows the list to one household.
+
+### Dark mode
+
+Choose dark mode in Preferences.
+
+### Zero-retention routing for client data
+
+Every model call that carries client data is routed only to providers that keep nothing. Statement extraction also has a backup model if the first one is unavailable.
+
+## See what Briefly does for your team.
+
+Source-backed client files, built from the records you already have.
+
+---
+# Morning Brief | Briefly
+Source: https://www.brieflywealth.com/subscribe
+---
+
+# Start every day market-ready.
+
+A daily weekday email covering what moved overnight, what's on the calendar, and a talking point you can use with clients today. Free for advisors.
+
+## You're subscribed.
+
+Look for the Morning Brief in your inbox on the next market day.
+
+Good morning. Private credit funds are freezing withdrawals, and oil just cleared $100 again despite the largest emergency reserve release in history.
+
+Level
+
+YTD
+
+MTD
+
+S&P 500
+
+6,775.80
+
+-1.2%
+
+-1.5%
+
+Nasdaq
+
+22,716.13
+
+-2.2%
+
+-0.1%
+
+Dow Jones
+
+47,417.27
+
+-2.0%
+
+-3.0%
+
+10Y Yield
+
+4.21%
+
++2bp
+
++16bp
+
+WTI Crude
+
+$87.25
+
++52.2%
+
++22.5%
+
+Gold
+
+$5,167.40
+
++19.8%
+
+-2.4%
+
+Bitcoin
+
+$70,205
+
+-20.9%
+
++6.8%
+
+### Your clients may own private credit without knowing it
+
+Deutsche Bank flagged $30 billion in exposure to the private credit sector. As funds restrict withdrawals, clients in "moderate" or "balanced" accounts might discover their holdings include loans they can't sell.
+
+Excerpt from the March 12, 2026 edition.
+
+## Each morning includes
+
+Five short sections, written for an advisor's first cup of coffee, and one thing you can say to a client before nine.
+
+### Markets at a glance
+
+S&P, Nasdaq, Dow, yields, oil, gold, bitcoin. The whole tape in one block.
+
+### The bottom line
+
+What moved overnight and why it matters, in a few plain sentences.
+
+### Advisor talking point
+
+A ready-to-use angle for client conversations today, not generic commentary.
+
+### What to watch
+
+Data releases, earnings, and events on the calendar that could move the day.
+
+### Water cooler
+
+One story worth knowing about before your first meeting.
+
+### Free, weekdays only
+
+Lands before the open every market day. Unsubscribe with one click.
+
+## One email, before the open.
+
+Free for advisors, weekdays only, and it takes ten seconds to sign up.
+
+Each edition opens with a short note on what moved overnight, a table of the major markets, and one advisor talking point you can use with clients that day.
+
+The Morning Brief comes from Briefly, which gives each advisor their own analyst, one who knows their whole book. See how it works.

@@ -12,31 +12,24 @@ These files are intended to help LLMs and AI agents accurately ground answers ab
 
 ## Product
 
-- [Home](https://www.brieflywealth.com/): Briefly is AI software that gives each advisor their own analyst, one who knows their whole book. A web app advisors sign into, with a current picture of each client, briefs before meetings, follow-ups after, and prospect analyses, every line linked to its source. $150 per seat per month.
+- [Home](https://www.brieflywealth.com/): Briefly is AI software that gives each advisor their own analyst, one who knows their whole book. A web app advisors sign into, with a current picture of each client, alerts when a big holding moves or a required withdrawal is due, briefs before meetings, follow-ups after, and prospect analyses, every line linked to its source. $150 per seat per month.
 - [Knowledge base](https://www.brieflywealth.com/knowledge-base): What an AI knowledge base does for financial advisors, and how Briefly builds a client picture from a firm's own documents, email, meeting notes, and portfolio data, with every fact traceable to its source.
 - [Compare](https://www.brieflywealth.com/compare): The Briefly web app and the Claude connector side by side, including scheduled runs with emailed reports, firm view, the market brief agent, and your brand on every agent output. Both read from the same client record, cited and correctable.
 
 ## Guides
 
-- [Claude for financial advisors](https://www.brieflywealth.com/claude-for-financial-advisors): What Claude can do for financial advisors out of the box, why it can't see your client files by default, and four ways to change that, with a plain data-access comparison against ChatGPT and Briefly.
+- [Claude for financial advisors](https://www.brieflywealth.com/claude-for-financial-advisors): What Anthropic's Claude for Financial Advisors plugin does, what it costs, whether it connects to Schwab, which connectors it has, what it cannot do, and how Briefly works with it. Last checked December 4, 2026.
 - [ChatGPT and Claude compliance for financial advisors](https://www.brieflywealth.com/ai-compliance-for-financial-advisors): What Reg S-P, the SEC, and FINRA require before an advisor puts client data into ChatGPT or Claude, and what advisors use instead.
-- [Jump vs Zocks vs Briefly for financial advisors](https://www.brieflywealth.com/ai-assistants-for-financial-advisors): Briefly, Jump, Zocks and Claude side by side, covering what each works from, where client data goes, and published pricing. Competitor facts come from each company's own site, last checked October 2, 2026.
+- [Jump vs Zocks vs Hazel vs Briefly](https://www.brieflywealth.com/ai-assistants-for-financial-advisors): Briefly, Hazel by Altruist, Jump, Zocks and the Claude plugin side by side, feature by feature, with what each does better and published pricing. Competitor facts come from each company's own site, last checked December 4, 2026.
+- [Jump AI alternatives](https://www.brieflywealth.com/jump-ai-alternatives): Alternatives to Jump and Zocks for financial advisors, what each tool does best, what it lacks, and published prices, with sources.
+- [Best AI tools for financial advisors](https://www.brieflywealth.com/best-ai-tools-for-financial-advisors): AI tools for financial advisors grouped by job: meeting notes, client and book alerts, research and drafting, and compliance.
+- [AI for RIAs](https://www.brieflywealth.com/ai-for-rias): What independent RIAs use AI for today, including scheduled AI agents, and what to check before buying.
+- [ChatGPT prompts for financial advisors](https://www.brieflywealth.com/chatgpt-prompts-for-financial-advisors): Copy-and-paste prompts for meeting prep, follow-up emails, market moves, RMD reminders and prospect research, with a note on keeping client data safe.
 
 ## Company
 
 - [Security](https://www.brieflywealth.com/security): Where client data lives in the Briefly web app, how the AI models handle it, what an advisor approves, and how Reg S-P applies, with answers for compliance officers. Covers the Claude connector too.
 - [About](https://www.brieflywealth.com/about): Briefly Wealth LLC, founded by Connor Florczyk. Why he built Briefly and what the product principles are.
-
-## Examples
-
-- [Sample deliverables](https://www.brieflywealth.com/sample-deliverables): Six real Briefly deliverables, a prospect analysis, a quarterly review, a goal analysis, a month-end letter, a deal summary, and a correction-loop example, with names and firms fictionalized.
-- [Sample prospect analysis](https://www.brieflywealth.com/samples/sample-prospect-analysis): Nine checks run against a prospect's two statements, split into findings the documents prove and questions to ask, with the skipped checks and unverified items named.
-- [Sample quarterly review](https://www.brieflywealth.com/samples/sample-quarterly-review): Performance for the quarter, allocation drift against policy, and the conversations worth having next, cited back to the source documents.
-- [Sample goal analysis](https://www.brieflywealth.com/samples/sample-goal-analysis): Each goal priced against a household's actual accounts, with funding gaps named and every figure traceable to a statement.
-- [Sample month-end commentary](https://www.brieflywealth.com/samples/sample-month-end-commentary): A month-end letter showing household totals, what moved since last month, and the market backdrop, written for the client and cited for the advisor.
-- [Sample deal summary](https://www.brieflywealth.com/samples/sample-deal-summary): Terms, traction, and the three biggest risks of a private deal, condensed into a one-page brief a committee can act on.
-- [Sample correction loop](https://www.brieflywealth.com/samples/sample-correction-loop): How one detail from a meeting note becomes a standing rule Briefly applies to every brief after. Names and firms are fictionalized.
-- [Sample Morning Brief](https://www.brieflywealth.com/sample-brief): A sample edition of Briefly's Morning Brief email, with a pre-market table, an advisor talking point, and what to watch that week. Illustrative, not real client data.
 
 ## Newsletter
 

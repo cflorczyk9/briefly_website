@@ -128,6 +128,11 @@
     },
     {
       "@type": "Question",
+      "name": "Can Briefly analyze a prospect before they sign on?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, and you supply everything it works from. Answer five questions about their goals and situation, then attach whatever statements they've shared. Briefly runs up to nine checks against what's actually in those documents, the allocation, the all-in fee, and concentration among them, and hands back findings it can prove alongside questions worth asking at the next meeting. It doesn't make recommendations, and every analysis ends with a plain list of what it could not verify. Book a demo to see one run on your own book." }
+    },
+    {
+      "@type": "Question",
       "name": "What happens if I leave?",
       "acceptedAnswer": { "@type": "Answer", "text": "Your firm has ninety days after leaving to export its files in a standard format, and after that window we delete them." }
     }
@@ -563,6 +568,43 @@
     .hero-ctas .btn { text-align: center; }
     .custody-links { gap: 14px; }
   }
+
+/* What Briefly does (wbd-) */
+.wbd-intro{max-width:620px}
+.wbd-block{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:64px;align-items:center;padding:56px 0;border-top:1px solid var(--hairline)}
+.wbd-block:first-of-type{margin-top:40px}
+.wbd-copy h3{font-size:20px;margin:0 0 10px}
+.wbd-copy p{margin:0;color:var(--ink-soft);font-size:17px;line-height:1.55;max-width:420px}
+.wbd-card{background:#fff;border:var(--card-border);border-radius:var(--card-radius);box-shadow:var(--card-shadow);font-size:13px;line-height:1.4;color:var(--ink)}
+.wbd-head{display:flex;align-items:center;justify-content:space-between;height:48px;padding:0 20px;border-bottom:1px solid var(--hairline)}
+.wbd-title{font-size:14px;font-weight:600}
+.wbd-meta{font-size:12px;color:var(--ink-muted)}
+.wbd-row{display:grid;align-items:center;gap:12px;min-height:44px;padding:8px 20px;border-top:1px solid var(--hairline);font-variant-numeric:tabular-nums}
+.wbd-head+.wbd-row{border-top:0}
+.wbd-stock{grid-template-columns:64px 72px 1fr auto}
+.wbd-rmd{grid-template-columns:1fr auto auto}
+.wbd-prep{grid-template-columns:1fr auto}
+.wbd-tk{font-weight:600}
+.wbd-neg{color:#C4281C;font-weight:500}
+.wbd-pos{color:#1E7F38;font-weight:500}
+.wbd-mut{color:var(--ink-muted);font-size:12px}
+.wbd-r{text-align:right}
+.wbd-chip{display:inline-block;font-size:12px;font-weight:500;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.wbd-ok{background:#EAF7EE;color:#1E7F38}
+.wbd-warn{background:#FFF4E5;color:#9A4500}
+.wbd-lab{padding:10px 20px 4px;font-size:12px;font-weight:600;color:var(--ink-soft);border-top:1px solid var(--hairline)}
+.wbd-foot{padding:10px 20px;background:var(--paper-2);border-top:1px solid var(--hairline);border-radius:0 0 14px 14px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink-muted)}
+.wbd-btn{background:var(--ink);color:#fff;border-radius:8px;padding:6px 12px;font-size:12px;font-weight:500}
+.wbd-cap{margin:8px 0 0;font-size:12px;color:var(--ink-muted)}
+.wbd-more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;padding-top:56px;border-top:1px solid var(--hairline)}
+.wbd-more h3{font-size:17px;margin:0 0 8px}
+.wbd-more p{margin:0;color:var(--ink-soft);font-size:15px;line-height:1.55}
+@media (max-width:820px){
+  .wbd-block{grid-template-columns:1fr;gap:28px;padding:40px 0}
+  .wbd-more{grid-template-columns:1fr;gap:28px}
+  .wbd-stock{grid-template-columns:52px 60px 1fr auto;gap:8px;padding:8px 14px}
+  .wbd-row,.wbd-head,.wbd-lab,.wbd-foot{padding-left:14px;padding-right:14px}
+}
 </style>
 </head>
 <body>
@@ -576,7 +618,6 @@
       <div class="nav-panel" id="navPanel">
         <div class="nav-links">
           <a href="#how">How it works</a>
-          <a href="/sample-deliverables">Samples</a>
           <a href="/security">Security</a>
           <a href="/about">About</a>
         </div>
@@ -598,7 +639,7 @@
     <div>
       <div class="eyebrow">AI software for wealth advisors</div>
       <h1>Know every client like they&rsquo;re your only client.</h1>
-      <p class="lede">Briefly gives you an analyst who knows your whole book.<span class="lede-more"> It handles your meeting prep and pings you when a big holding moves.</span></p>
+      <p class="lede">Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones.<span class="lede-more"> It is AI for RIAs that preps your meetings and flags when a big holding moves.</span></p>
       <div class="hero-ctas">
         <a class="btn" href="#" onclick="openDemoModal();return false;">Book a demo</a>
       </div>
@@ -640,6 +681,38 @@
 <section class="proofline band-paper2" aria-label="Proof">
   <div class="container reveal">
     <p class="proof-fill">Advisors use Briefly to <span class="proof-cycle" id="proofCycle"><span class="pc is-on">remember a client's thoughts on NVIDIA.</span><span class="pc">compare their fee to a prospective client's.</span><span class="pc">create quarterly reports.</span><span class="pc">find every household that mentioned selling a business.</span><span class="pc">remember how a client feels about the oil industry.</span><span class="pc">build the brief before a client review.</span><span class="pc">read a prospect's statements before the first meeting.</span><span class="pc">find the beneficiary form from last March.</span><span class="pc">draft month-end commentary in the firm's voice.</span><span class="pc">remember who asked about Roth conversions.</span></span></p>
+  </div>
+</section>
+
+<!-- ==================== WHAT BRIEFLY DOES ==================== -->
+<section class="pad band-white" id="what-briefly-does" aria-label="What Briefly does">
+  <div class="container">
+    <div class="wbd-intro">
+      <h2>What Briefly does</h2>
+      <p class="lede">Briefly handles the daily work around your clients, from spotting what needs attention to writing up what happened after the meeting.</p>
+    </div>
+    <div class="wbd-block">
+      <div class="wbd-copy"><h3>Stock alerts</h3><p>See which holdings moved your clients&rsquo; money the most this week, and how many clients hold each one.</p></div>
+      <div><div class="wbd-card" role="img" aria-label="Stock alerts for the week. Four holdings with price move, households holding each and dollars moved. Illustrative example, not real client data."><div class="wbd-head"><span class="wbd-title">Stock alerts</span><span class="wbd-meta">This week</span></div><div class="wbd-row wbd-stock"><span class="wbd-tk">NVDA</span><span class="wbd-neg">-8.4%</span><span class="wbd-mut">23 households hold it</span><span class="wbd-r">$1.9M</span></div><div class="wbd-row wbd-stock"><span class="wbd-tk">AAPL</span><span class="wbd-pos">+5.1%</span><span class="wbd-mut">41 households hold it</span><span class="wbd-r">$1.2M</span></div><div class="wbd-row wbd-stock"><span class="wbd-tk">XOM</span><span class="wbd-neg">-4.7%</span><span class="wbd-mut">17 households hold it</span><span class="wbd-r">$640K</span></div><div class="wbd-row wbd-stock"><span class="wbd-tk">MSFT</span><span class="wbd-pos">+3.2%</span><span class="wbd-mut">38 households hold it</span><span class="wbd-r">$590K</span></div></div></div>
+    </div>
+    <div class="wbd-block">
+      <div class="wbd-copy"><h3>Required withdrawal alerts</h3><p>Briefly flags clients who still owe a required minimum distribution (RMD) and checks whether the account holds enough cash to cover it.</p></div>
+      <div><div class="wbd-card" role="img" aria-label="Required withdrawal alerts for three households, with a check on whether cash covers each one. Illustrative example, not real client data."><div class="wbd-head"><span class="wbd-title">Required withdrawals</span><span class="wbd-meta">Whole book</span></div><div class="wbd-row wbd-rmd"><span><b>Harper</b> household<br><span class="wbd-mut">Ruth Harper, IRA</span></span><span class="wbd-r">$12,200 left</span><span class="wbd-chip wbd-ok">Cash covers it</span></div><div class="wbd-row wbd-rmd"><span><b>Lindqvist</b> household<br><span class="wbd-mut">Paul Lindqvist, IRA</span></span><span class="wbd-r">$8,900 left</span><span class="wbd-chip wbd-warn">Short by $3,100</span></div><div class="wbd-row wbd-rmd"><span><b>Brennan</b> household<br><span class="wbd-mut">Ann Brennan, IRA</span></span><span class="wbd-r">$21,500 left</span><span class="wbd-chip wbd-ok">Cash covers it</span></div></div></div>
+    </div>
+    <div class="wbd-block">
+      <div class="wbd-copy"><h3>Meeting prep</h3><p>A brief is ready before every meeting. Each line points back to the email, note or statement it came from.</p></div>
+      <div><div class="wbd-card" role="img" aria-label="Pre-meeting brief for the Harper household with a source on every line. Illustrative example, not real client data."><div class="wbd-head"><span class="wbd-title">Brief &middot; Harper household</span><span class="wbd-meta">Thu 10:00</span></div><div class="wbd-row wbd-prep"><span>Daughter starts college this fall. They want to help with tuition.</span><span class="wbd-mut">Email, Mar 12</span></div><div class="wbd-row wbd-prep"><span>Asked about selling the rental property in the next two years.</span><span class="wbd-mut">Call notes, Feb 3</span></div><div class="wbd-row wbd-prep"><span>Roth conversion came up and was left open.</span><span class="wbd-mut">Meeting notes, Nov 18</span></div><div class="wbd-row wbd-prep"><span>$85,000 sits in cash at the custodian.</span><span class="wbd-mut">Portfolio data</span></div></div></div>
+    </div>
+    <div class="wbd-block">
+      <div class="wbd-copy"><h3>Meeting follow-up</h3><p>Paste in your notes or transcript. Briefly pulls out the decisions and who owes what, and drafts the recap email.</p></div>
+      <div><div class="wbd-card" role="img" aria-label="Follow-up for the Harper household with decisions, owners and a recap email draft. Illustrative example, not real client data."><div class="wbd-head"><span class="wbd-title">Follow-up &middot; Harper household</span><span class="wbd-meta">Thu 11:00</span></div><div class="wbd-lab">Decisions</div><div class="wbd-row wbd-prep"><span>Move $40,000 of cash into the bond fund.</span><span class="wbd-mut"></span></div><div class="wbd-lab">Who owes what</div><div class="wbd-row wbd-prep"><span>You send the updated plan.</span><span class="wbd-mut">Friday</span></div><div class="wbd-row wbd-prep"><span>Harpers sign the transfer form.</span><span class="wbd-mut">Next week</span></div><div class="wbd-foot"><span>Recap email draft is ready</span><span class="wbd-btn">Review draft</span></div></div></div>
+    </div>
+    <p class="wbd-cap">Illustrative examples with made-up households, not real client data.</p>
+    <div class="wbd-more">
+      <div><h3>Ask Briefly</h3><p>Ask a question about one client or the whole book. Each answer traces back to the client&rsquo;s own documents.</p></div>
+      <div><h3>Documents filed for you</h3><p>Statements, notes and emails land under the right client without anyone sorting them.</p></div>
+      <div><h3>The full client picture</h3><p>Holdings, net worth, plan goals, taxes, estate documents and insurance in one place for each household.</p></div>
+    </div>
   </div>
 </section>
 
@@ -1418,7 +1491,7 @@
   </script>
 </section>
 
-<section class="pad band-paper2" id="how" aria-label="What Briefly does">
+<section class="pad band-paper2" id="how" aria-label="How it works">
   <style>
     #how .chip { display: inline-flex; align-items: center; gap: 7px; padding-left: 8px; }
     #how .chip .cm { flex: none; }
@@ -1442,7 +1515,7 @@
     }
   </style>
   <div class="container reveal">
-    <div class="eyebrow">What Briefly does</div>
+    <div class="eyebrow">How it works</div>
     <h2>Every line traces back to where it came from.</h2>
     <p class="lede">Briefly reads your Outlook, Salesforce, transcripts, call notes, statements, Orion data and plans, and files each one under the right client. Ask about one client or the whole book, and every answer comes with its sources, so you can check it in a click.</p>
     <div class="mess-grid">
@@ -1607,7 +1680,7 @@
       </details>
       <details>
         <summary>Can Briefly analyze a prospect before they sign on?</summary>
-        <p>Yes, and you supply everything it works from. Answer five questions about their goals and situation, then attach whatever statements they've shared. Briefly runs up to nine checks against what's actually in those documents, the allocation, the all-in fee, and concentration among them, and hands back findings it can prove alongside questions worth asking at the next meeting. It doesn't make recommendations, and every analysis ends with a plain list of what it could not verify. <a class="textlink" href="/samples/sample-prospect-analysis">Read a full sample</a>.</p>
+        <p>Yes, and you supply everything it works from. Answer five questions about their goals and situation, then attach whatever statements they've shared. Briefly runs up to nine checks against what's actually in those documents, the allocation, the all-in fee, and concentration among them, and hands back findings it can prove alongside questions worth asking at the next meeting. It doesn't make recommendations, and every analysis ends with a plain list of what it could not verify. Book a demo to see one run on your own book.</p>
       </details>
       <details>
         <summary>What happens if I leave?</summary>
@@ -1641,7 +1714,6 @@
       <h2>Product</h2>
       <a href="/#contact" onclick="openDemoModal();return false;">Book a demo</a>
       <a href="/#how">How it works</a>
-      <a href="/sample-deliverables">Sample deliverables</a>
       <a href="/security">Security</a>
       <a href="/#platform">Platform</a>
       <a href="/compare">Compare</a>
@@ -1649,7 +1721,11 @@
       <a href="/knowledge-base">Knowledge base</a>
       <a href="/ai-compliance-for-financial-advisors">AI compliance for advisors</a>
       <a href="/claude-for-financial-advisors">Claude for financial advisors</a>
-      <a href="/ai-assistants-for-financial-advisors">Jump vs Zocks vs Briefly</a>
+      <a href="/ai-assistants-for-financial-advisors">Jump vs Zocks vs Hazel</a>
+      <a href="/jump-ai-alternatives">Jump AI alternatives</a>
+      <a href="/best-ai-tools-for-financial-advisors">Best AI tools for advisors</a>
+      <a href="/ai-for-rias">AI for RIAs</a>
+      <a href="/chatgpt-prompts-for-financial-advisors">ChatGPT prompts for advisors</a>
     </div>
     <div>
       <h2>Company</h2>

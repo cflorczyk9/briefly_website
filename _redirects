@@ -11,20 +11,15 @@
 /privacy-policy.html /privacy-policy 301!
 /terms-of-service.html /terms-of-service 301!
 /subprocessors.html /subprocessors 301!
-/sample-brief.html /sample-brief 301!
 /unsubscribe.html /unsubscribe 301!
 /knowledge-base.html    /knowledge-base    301!
+/eula.html /eula 301!
+/whats-new.html /whats-new 301!
 /claude-for-financial-advisors.html    /claude-for-financial-advisors    301!
 /ai-compliance-for-financial-advisors.html    /ai-compliance-for-financial-advisors    301!
-/sample-deliverables.html    /sample-deliverables    301!
 /blog/jobs-ai-wont-replace.html    /blog/jobs-ai-wont-replace    301!
 /blog/your-brain-doesnt-have-enough-ram.html    /blog/your-brain-doesnt-have-enough-ram    301!
 /blog/great-wealth-transfer-trap.html    /blog/great-wealth-transfer-trap    301!
-/samples/sample-quarterly-review.html    /samples/sample-quarterly-review    301!
-/samples/sample-goal-analysis.html    /samples/sample-goal-analysis    301!
-/samples/sample-month-end-commentary.html    /samples/sample-month-end-commentary    301!
-/samples/sample-deal-summary.html    /samples/sample-deal-summary    301!
-/samples/sample-correction-loop.html    /samples/sample-correction-loop    301!
 
 # Retired V2-era pages, folded into /knowledge-base.
 # The .html forms go straight to the destination: routing them through the
@@ -36,3 +31,15 @@
 /meeting-briefs /knowledge-base 301!
 /relationship-intelligence /knowledge-base 301!
 /ai-assistants-for-financial-advisors.html /ai-assistants-for-financial-advisors 301!
+
+# Retired sample pages. Direct targets, no chains.
+/sample-deliverables.html /#what-briefly-does 301!
+/sample-deliverables /#what-briefly-does 301!
+/samples/* /#what-briefly-does 301!
+/sample-brief.html /subscribe 301!
+/sample-brief /subscribe 301!
+/sample-brief-email-preview.html /subscribe 301!
+/jump-ai-alternatives.html    /jump-ai-alternatives    301!
+/best-ai-tools-for-financial-advisors.html    /best-ai-tools-for-financial-advisors    301!
+/ai-for-rias.html    /ai-for-rias    301!
+/chatgpt-prompts-for-financial-advisors.html    /chatgpt-prompts-for-financial-advisors    301!
