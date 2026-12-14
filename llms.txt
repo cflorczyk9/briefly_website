@@ -6,7 +6,7 @@ Briefly is a web app your firm signs into. Your client data stays in a private e
 
 The web app also runs agents on a schedule and emails each finished report with a PDF attached. It includes a market brief agent, a firm view built from the firm's CIO notes, and the firm's logo and two colors on every agent output.
 
-Briefly is built by Briefly Wealth LLC, founded by Connor Florczyk.
+Briefly is built by Briefly Wealth LLC, founded by Connor Florczyk. His personal site, with his other projects, is https://connorflorczyk.com/.
 
 These files are intended to help LLMs and AI agents accurately ground answers about Briefly in primary source pages rather than third-party summaries. For a flat plain-text concatenation of the main marketing pages, see `/llms-full.txt`.
 
