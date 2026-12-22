@@ -7,7 +7,7 @@ Source: https://www.brieflywealth.com/
 
 Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. It is AI for RIAs that preps your meetings and flags when a big holding moves.
 
-Used every day by advisors managing over $1B.
+Used every day by advisors managing over $2B.
 
 Wednesday, September 30 · 14 meetings this week, 14 briefs ready to review
 
@@ -1561,7 +1561,7 @@ None of this is legal advice. Features and prices change, so confirm them with e
 
 ## See Briefly on your own book.
 
-Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Financial advisors managing $1B+ in client assets pay for it.
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Advisors managing $2B+ in client assets use it.
 
 ---
 # Best AI Tools for Financial Advisors (2026)
@@ -1748,7 +1748,7 @@ None of this is legal advice. Features and prices change, so confirm them with e
 
 ## See Briefly on your own book.
 
-Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Financial advisors managing $1B+ in client assets pay for it.
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Advisors managing $2B+ in client assets use it.
 
 ---
 # AI for RIAs: What Independent Advisors Use It For
@@ -1795,7 +1795,7 @@ The AI compliance page goes through the rules and a longer vendor question list,
 
 ## How does Briefly fit an RIA?
 
-Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. It keeps a full client picture with holdings, outside assets, plan goals, tax, estate documents and insurance. On top of that it runs a morning needs-attention page, stock alerts, RMD alerts with a cash check, sourced meeting prep, follow-up with a recap email draft, documents auto-filed to the right client, and automations. Action items go to Salesforce only after the advisor approves. Financial advisors managing $1B+ in client assets pay for it.
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. It keeps a full client picture with holdings, outside assets, plan goals, tax, estate documents and insurance. On top of that it runs a morning needs-attention page, stock alerts, RMD alerts with a cash check, sourced meeting prep, follow-up with a recap email draft, documents auto-filed to the right client, and automations. Action items go to Salesforce only after the advisor approves. Advisors managing $2B+ in client assets use it.
 
 Briefly does not record meetings, so advisors paste or upload a transcript or notes. It does not schedule meetings, open accounts or archive communications. Firms that want those pair it with a notetaker or keep their current archive. Briefly also works as an add-on inside Claude, and the Claude page explains how that compares with the Claude plugin from Anthropic. See Jump vs Zocks vs Briefly for a feature table.
 
@@ -1843,7 +1843,7 @@ None of this is legal advice. Features and prices change, so confirm them with e
 
 ## See Briefly on your own book.
 
-Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Financial advisors managing $1B+ in client assets pay for it.
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Advisors managing $2B+ in client assets use it.
 
 ---
 # ChatGPT Prompts for Financial Advisors (Copy and Paste)
@@ -2002,7 +2002,7 @@ None of this is legal advice. Features and prices change, so confirm them with e
 
 ## See Briefly on your own book.
 
-Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Financial advisors managing $1B+ in client assets pay for it.
+Briefly is AI software that automates the day-to-day work independent (RIA) wealth advisors do to serve clients and win new ones. Advisors managing $2B+ in client assets use it.
 
 ---
 # What's new | AI Software for Wealth Advisors
