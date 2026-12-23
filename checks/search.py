@@ -37,6 +37,10 @@ for tag in ('name="description"', 'property="og:description"', 'name="twitter:de
     m = re.search(r'<meta %s\s+content="([^"]*)"' % re.escape(tag), read["index.html"])
     if not m or LINE not in m.group(1): fail.append(f"index.html: the {tag} tag lost the one-line description")
 if LINE not in next((l for l in read["llms.txt"].splitlines() if l.startswith(">")), ""): fail.append("llms.txt: the summary lost the one-line description")
+for p in pages:   # 12/22 (Connor): the closing line on every page matches the one-line description
+    if "<p>Briefly gives each advisor their own analyst" in read[p]: fail.append(f"{p}: the closing line is the old one")
+if read["download.html"].count("No. Briefly is a web app you sign into from your browser.") != 2:
+    fail.append("download.html: the Claude question must say Claude is not needed, on the page and in its label")
 rules = open("_redirects").read()
 if not re.search(r"^/checks/\*\s+/\s+301!", rules, re.M): fail.append("_redirects: the checks folder is public")
 if not re.search(r"^/DESIGN\.md\s+/\s+301!", rules, re.M): fail.append("_redirects: /DESIGN.md is public again")
