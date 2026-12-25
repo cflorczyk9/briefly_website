@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pick a look</title>
+<style>
+  :root { --ink:#16181D; --soft:#5B606B; --line:#E3E5EA; --bg:#FFFFFF; --pick:#C2261F; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Avenir Next", Avenir, "Helvetica Neue", sans-serif; color:var(--ink); background:#F6F7F9; }
+  header { display:flex; align-items:baseline; gap:24px; padding:20px 32px 12px; }
+  h1 { font-size:22px; font-weight:600; margin:0; }
+  header p { margin:0; color:var(--soft); font-size:14px; }
+  .bar { display:flex; gap:6px; padding:0 32px 16px; align-items:center; flex-wrap:wrap; }
+  .bar button { font:inherit; font-size:14px; border:1px solid var(--line); background:#fff; color:var(--ink); padding:7px 14px; border-radius:7px; cursor:pointer; }
+  .bar button[aria-pressed="true"] { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .bar .sp { flex:1; }
+  .grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; padding:0 32px 32px; }
+  .view { background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; }
+  .vhead { display:flex; align-items:center; gap:14px; padding:10px 14px; border-bottom:1px solid var(--line); }
+  .letter { font-size:20px; font-weight:700; width:28px; }
+  .vhead a { font-size:13px; color:var(--soft); }
+  .frame { display:block; width:100%; background:#fff; }
+  .frame img { display:block; width:100%; height:auto; border-bottom:1px solid var(--line); }
+  .try { white-space:nowrap; font-size:13px; font-weight:600; color:#fff !important; background:var(--ink); padding:5px 12px; border-radius:6px; text-decoration:none; }
+  .score { display:flex; align-items:center; gap:4px; margin-left:auto; }
+  .score span { font-size:13px; color:var(--soft); margin-right:4px; }
+  .score button { font:inherit; font-size:13px; width:28px; height:28px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; }
+  .score button[aria-pressed="true"] { background:var(--pick); color:#fff; border-color:var(--pick); }
+  textarea { font:inherit; font-size:14px; border:0; border-top:1px solid var(--line); padding:10px 14px; resize:vertical; min-height:56px; width:100%; }
+  .single .grid { grid-template-columns:1fr; }
+  .single .view { display:none; }
+  .single .view.on { display:flex; }
+  #out { margin:0 32px 32px; padding:14px; background:#fff; border:1px solid var(--line); border-radius:10px; white-space:pre-wrap; font-size:14px; display:none; }
+</style>
+</head>
+<body>
+<header><h1>Round 3: Briefly in Mercury's structure</h1><p>Three versions built on the page structure you liked on Mercury, filled with Briefly's app look. They differ on one thing each. Each shows the first screen, the pinned product section, and the light section after it. Scroll the live page to feel the motion. Click Try it live to use the sample book. Score 1 to 10 and add a note.</p></header>
+<div class="bar" role="group" aria-label="View">
+  <button type="button" data-view="all" aria-pressed="true">Side by side</button>
+  <button type="button" data-view="A" aria-pressed="false">A full size</button>
+  <button type="button" data-view="B" aria-pressed="false">B full size</button>
+  <button type="button" data-view="C" aria-pressed="false">C full size</button>
+  
+  <span class="sp"></span>
+  <button type="button" id="copy">Copy my scores</button>
+</div>
+<div class="grid" id="grid"></div>
+<pre id="out"></pre>
+<script>
+  var VIEWS = [
+    { k:'A', src:'/redesign/r3-b.html' },
+    { k:'B', src:'/redesign/r3-a.html' },
+    { k:'C', src:'/redesign/r3-c.html' }
+  ];
+  var store = JSON.parse(localStorage.getItem('look-scores-r3') || '{}');
+  var grid = document.getElementById('grid');
+  VIEWS.forEach(function (v) {
+    var s = store[v.k] || {};
+    var el = document.createElement('section'); el.className = 'view'; el.dataset.k = v.k;
+    var btns = ''; for (var i = 1; i <= 10; i++) btns += '<button type="button" data-n="' + i + '" aria-pressed="' + (s.n == i) + '">' + i + '</button>';
+    el.innerHTML = '<div class="vhead"><span class="letter">' + v.k + '</span><a class="try" href="' + v.src + '" target="_blank" rel="noopener">Try it live</a><div class="score" role="group" aria-label="Score for ' + v.k + '"><span>Score</span>' + btns + '</div></div>' +
+      '<div class="frame"><img src="/redesign/img/r3-' + v.k + '-top.jpg" alt="Look ' + v.k + ', first screen"><img src="/redesign/img/r3-' + v.k + '-pin.jpg" alt="Look ' + v.k + ', pinned product"><img src="/redesign/img/r3-' + v.k + '-light.jpg" alt="Look ' + v.k + ', light section"></div>' +
+      '<textarea placeholder="Notes on ' + v.k + ' (what you like, what feels off)">' + (s.note || '') + '</textarea>';
+    grid.appendChild(el);
+    el.querySelectorAll('.score button').forEach(function (b) { b.onclick = function () {
+      el.querySelectorAll('.score button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      (store[v.k] = store[v.k] || {}).n = +b.dataset.n; save(); }; });
+    el.querySelector('textarea').oninput = function (e) { (store[v.k] = store[v.k] || {}).note = e.target.value; save(); };
+  });
+  function save() { localStorage.setItem('look-scores-r3', JSON.stringify(store)); }
+  function fit() {}
+  document.querySelectorAll('[data-view]').forEach(function (b) { b.onclick = function () {
+    document.querySelectorAll('[data-view]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    var k = b.dataset.view; document.body.classList.toggle('single', k !== 'all');
+    document.querySelectorAll('.view').forEach(function (v) { v.classList.toggle('on', v.dataset.k === k); });
+    fit(); }; });
+  document.getElementById('copy').onclick = function () {
+    var t = VIEWS.map(function (v) { var s = store[v.k] || {}; return v.k + ': ' + (s.n || '-') + '/10' + (s.note ? '  ' + s.note : ''); }).join('\n');
+    var o = document.getElementById('out'); o.style.display = 'block'; o.textContent = t;
+    if (navigator.clipboard) navigator.clipboard.writeText(t).catch(function () {});
+  };
+  addEventListener('resize', fit); fit();
+</script>
+</body>
+</html>
